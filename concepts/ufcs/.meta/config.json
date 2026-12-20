@@ -1,0 +1,7 @@
+{
+  "blurb": "Uniform function call syntax: calling f(x, y) as x.f(y), leaving out empty parentheses, chaining calls into a pipeline, and how a member function takes precedence.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

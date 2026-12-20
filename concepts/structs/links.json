@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://dlang.org/spec/struct.html",
+    "description": "Structs and unions, in the D Language Specification"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/struct.html",
+    "description": "Structs, in Programming in D"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/member_functions.html",
+    "description": "Member functions, in Programming in D"
+  },
+  {
+    "url": "https://tour.dlang.org/tour/en/basics/structs",
+    "description": "Structs, in the Dlang Tour"
+  }
+]

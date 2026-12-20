@@ -1,0 +1,7 @@
+{
+  "blurb": "Overloading: several functions with one name and different parameters, how the compiler picks one, and how it reports ambiguity.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

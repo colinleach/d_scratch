@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://dlang.org/spec/function.html#function-overloading",
+    "description": "Function overloading, in the D Language Specification"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/function_overloading.html",
+    "description": "Function overloading, in Programming in D"
+  }
+]

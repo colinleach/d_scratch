@@ -1,0 +1,7 @@
+{
+  "blurb": "Default parameters: giving a parameter a default value, leaving out arguments at the end of a call, default values that are worked out on each call, and naming arguments.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

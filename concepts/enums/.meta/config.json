@@ -1,0 +1,7 @@
+{
+  "blurb": "Enums: named types with a fixed set of members, their values, min, max and init, converting between an enum and its integer, and final switch.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

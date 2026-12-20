@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://dlang.org/spec/function.html#function-default-args",
+    "description": "Function default arguments, in the D Language Specification"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/function_parameters.html",
+    "description": "Function parameters, in Programming in D"
+  },
+  {
+    "url": "https://tour.dlang.org/tour/en/basics/functions",
+    "description": "Functions, in the Dlang Tour"
+  }
+]

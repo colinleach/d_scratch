@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://dlang.org/spec/function.html#pseudo-member",
+    "description": "Function call syntax as a pseudo member, in the D Language Specification"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/ufcs.html",
+    "description": "Universal function call syntax, in Programming in D"
+  },
+  {
+    "url": "https://tour.dlang.org/tour/en/gems/uniform-function-call-syntax-ufcs",
+    "description": "Uniform function call syntax, in the Dlang Tour"
+  }
+]

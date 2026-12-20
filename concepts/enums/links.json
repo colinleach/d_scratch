@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://dlang.org/spec/enum.html",
+    "description": "Enums, in the D Language Specification"
+  },
+  {
+    "url": "https://dlang.org/spec/statement.html#FinalSwitchStatement",
+    "description": "The final switch statement, in the D Language Specification"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/enum.html",
+    "description": "enum, in Programming in D"
+  }
+]

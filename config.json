@@ -1003,6 +1003,31 @@
       "uuid": "53391c7e-894f-46b1-8a21-afc3bc4c9f63",
       "slug": "functions",
       "name": "Functions"
+    },
+    {
+      "uuid": "9ea376a4-4bc6-480d-9950-55abbea8ebf5",
+      "slug": "default-parameters",
+      "name": "Default Parameters"
+    },
+    {
+      "uuid": "570814c1-9bf3-449c-a2dc-3f323cf672cc",
+      "slug": "ufcs",
+      "name": "UFCS"
+    },
+    {
+      "uuid": "0fbb71b3-1c9e-4456-a23d-43cf57bb6dbf",
+      "slug": "enums",
+      "name": "Enums"
+    },
+    {
+      "uuid": "6034a61e-17d5-4fbe-a4c4-c9cecc729b10",
+      "slug": "structs",
+      "name": "Structs"
+    },
+    {
+      "uuid": "afe81060-9b2c-4a51-96db-7c31498f5fd5",
+      "slug": "overloading",
+      "name": "Overloading"
     }
   ],
   "key_features": [

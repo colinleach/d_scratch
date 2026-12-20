@@ -1,0 +1,7 @@
+{
+  "blurb": "Structs: declaring a struct, fields with default values, struct literals, constructors, member functions, and structs as values that are copied when assigned and passed.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}
