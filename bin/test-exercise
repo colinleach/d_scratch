@@ -12,7 +12,8 @@ fi
 cd "$1"
 
 src=$(jq -r '.files.solution[0]' .meta/config.json)
-example=$(jq -r '.files.example[0]' .meta/config.json)
+# A practice exercise has an example solution, a concept exercise an exemplar.
+example=$(jq -r '(.files.example // .files.exemplar)[0]' .meta/config.json)
 
 testdir=$(mktemp -d)
 trap 'rm -r "$testdir"' EXIT
@@ -22,7 +23,7 @@ mkdir "$testdir/source"
 {
     cat "$example"
     sed -nE '
-        /unittest/,$ {
+        /^unittest/,$ {
             s/(int allTestsEnabled =).*/\1 1;/
             p
         }

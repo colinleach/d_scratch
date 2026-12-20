@@ -25,12 +25,13 @@ required_tool docker
 splice_example_with_tests() {
     local src example
     src=$(jq -r '.files.solution[0]' .meta/config.json)
-    example=$(jq -r '.files.example[0]' .meta/config.json)
+    # A practice exercise has an example solution, a concept exercise an exemplar.
+    example=$(jq -r '(.files.example // .files.exemplar)[0]' .meta/config.json)
 
     {
         cat "$example"
         sed -nE '
-            /unittest/,$ {
+            /^unittest/,$ {
                 s/(int allTestsEnabled =).*/\1 1;/
                 p
             }

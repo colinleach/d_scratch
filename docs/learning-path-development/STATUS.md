@@ -1,0 +1,47 @@
+# Status, decisions and deferred work
+
+This document records where the concept syllabus stands, what was decided outside the roadmap, and what is left to do.
+Like the roadmap, it is for maintainers, and is not shown on the Exercism website.
+It was started on 2026-12-20.
+
+## Where things stand
+
+- The fork has its `CLAUDE.md`, skills and `bin/check-prerequisites`, adapted from the Free Pascal fork, which adapted them from the Ballerina fork.
+- There is no roadmap yet: the `syllabus-design` skill writes `LEARNING_PATH_ROADMAP.md` once the user agrees to a proposal.
+- There are no concepts or concept exercises yet.
+
+## Decisions
+
+These were made on 2026-12-20, when the skills were adapted, and are provisional until `lasagna` has been written and tried in the real test runner.
+
+- **Concept exercise files**: as for practice exercises, `dub.sdl` and `source/<snake>.d`, which holds both the stub and the tests, as `files.solution` and `files.test` in `config.json` say; the exemplar is `.meta/exemplar.d`, with the code and no tests.
+- **Splicing**: the tests are everything in `source/<snake>.d` from its first line that starts with `unittest`.
+  `bin/test-exercise` and `bin/verify-exercises-in-docker` were changed on 2026-12-20 to splice a concept exercise's exemplar (`files.exemplar`) with its tests, and to split the file only at a `unittest` in column 1, as `generators/generate` already did; every practice exercise splits at the same line as before.
+- **Stubs**: every function the tests call is declared, with the body `assert(false, "Please implement the <name> function");`.
+  That compiles in any function, including `pure` and `nothrow` ones, needs no `return`, and makes the tests stop at the first function not yet written, with a message that names it.
+  The practice stubs are no model: some do not compile, and some declare nothing.
+- **Tests**: one `unittest` block per task, starting with a `// Task N: Title` comment, with a comment above each `assert` that says what it checks.
+  No `allTestsEnabled` or `static if`: every test is enabled, as the runner would enable them anyway, and a student working task by task is stopped by the stub's message, not by a failing test.
+  The alternative is the practice exercises' `allTestsEnabled` workflow; revisit this if the first exercises show a need.
+
+## The test runner
+
+Read from `exercism/d-test-runner` on GitHub on 2026-12-20 (`Dockerfile` and `bin/run.sh`), and run in Docker on a trial `lasagna` in the scratchpad:
+
+- The image is Debian with DMD 2.113.1 and `dub`, and no network.
+- It changes `allTestsEnabled = 0` to `allTestsEnabled = 1`, runs `dub test`, and writes `results.json` **version 1**: one `status` for the whole exercise, with no result per test.
+- `fail` when the tests ran and failed, `error` when the output contains `failed with exit code` (a compile error), and `pass` otherwise.
+  For `fail` and `error`, `message` is the output of `dub test` without stack-trace lines, the `----------------` line and `dub`'s progress lines.
+- A stub stopped as expected: `status` `fail`, `message` ending `core.exception.AssertError@source/lasagna.d(5): Please implement the expectedMinutesInOven function`, `1/1 modules FAILED unittests`, `Error Program exited with code 1`.
+- A failing `assert` with no message shows only `unittest failure` and its line number.
+  With `dflags "-checkaction=context"` added to `dub.sdl`, the runner showed `41 != 40` instead: see **Open questions**.
+
+## Open questions
+
+- **Showing values in failures**: a third line in `dub.sdl`, `dflags "-checkaction=context"`, makes a failing `assert(a == b)` print both values, which would help students a great deal.
+  It works when the runner is given the exercise's `dub.sdl`; check that the website passes it to the runner (and that students who download the exercise get it) before relying on it, and decide whether practice exercises get it too.
+
+## Deferred work
+
+- **Results per test**: the runner would need to report each `unittest` block, or each `assert`, and give each a `task_id`, before the website can show tests under their tasks.
+- **Verifying all concept exercises**: `bin/test-all-exercises` covers only practice exercises; concept exercises are checked one at a time with `bin/test-exercise exercises/concept/<slug>`, or all at once with `bin/verify-exercises-in-docker`.
