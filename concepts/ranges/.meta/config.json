@@ -1,0 +1,7 @@
+{
+  "blurb": "Ranges: the idea behind D's loops and algorithms, lazy evaluation, and building pipelines with iota, map, filter, sort, sum, count and canFind from std.algorithm and std.range.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

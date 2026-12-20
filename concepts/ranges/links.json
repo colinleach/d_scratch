@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://dlang.org/phobos/std_algorithm.html",
+    "description": "std.algorithm, in the Phobos library reference"
+  },
+  {
+    "url": "https://dlang.org/phobos/std_range.html",
+    "description": "std.range, in the Phobos library reference"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/ranges.html",
+    "description": "Ranges, in Programming in D"
+  },
+  {
+    "url": "https://tour.dlang.org/tour/en/basics/ranges",
+    "description": "Ranges, in the Dlang Tour"
+  },
+  {
+    "url": "https://tour.dlang.org/tour/en/gems/range-algorithms",
+    "description": "Range algorithms, in the Dlang Tour"
+  }
+]

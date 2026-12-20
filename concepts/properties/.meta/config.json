@@ -1,0 +1,7 @@
+{
+  "blurb": "Properties: member functions called like fields, read-only properties, and setters that check the values they are given.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

@@ -1,0 +1,7 @@
+{
+  "blurb": "Exceptions: throwing with throw and enforce, handling with try, catch and finally, Exception compared with Error, and scope guards for cleaning up.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

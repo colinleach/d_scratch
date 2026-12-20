@@ -1,0 +1,7 @@
+{
+  "blurb": "Nullable: the Nullable type from std.typecons for a value that may be missing, with isNull, get and nullify, and where null itself applies in D.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

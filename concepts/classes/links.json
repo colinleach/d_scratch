@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://dlang.org/spec/class.html",
+    "description": "Classes, in the D Language Specification"
+  },
+  {
+    "url": "https://dlang.org/spec/garbage.html",
+    "description": "Automatic memory management, in the D Language Specification"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/class.html",
+    "description": "Classes, in Programming in D"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/encapsulation.html",
+    "description": "Encapsulation and protection attributes, in Programming in D"
+  },
+  {
+    "url": "https://tour.dlang.org/tour/en/basics/classes",
+    "description": "Classes, in the Dlang Tour"
+  }
+]

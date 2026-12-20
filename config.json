@@ -1078,6 +1078,31 @@
       "uuid": "c47a194e-238b-4b22-8cc5-d838ab92f0cc",
       "slug": "higher-order-functions",
       "name": "Higher-order Functions"
+    },
+    {
+      "uuid": "006a38e2-cfa9-41b9-a788-936534ba2757",
+      "slug": "ranges",
+      "name": "Ranges"
+    },
+    {
+      "uuid": "cc8d9230-41ce-43b7-a9b6-e19325d736e9",
+      "slug": "nullable",
+      "name": "Nullable"
+    },
+    {
+      "uuid": "4027caa8-2a47-41b2-be97-c28bee59acea",
+      "slug": "exceptions",
+      "name": "Exceptions"
+    },
+    {
+      "uuid": "edd76779-a121-480f-bf5d-c0da28e19fe1",
+      "slug": "classes",
+      "name": "Classes"
+    },
+    {
+      "uuid": "ebf75c0d-cdf0-4dd6-99fd-af6369902b50",
+      "slug": "properties",
+      "name": "Properties"
     }
   ],
   "key_features": [

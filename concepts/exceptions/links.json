@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://dlang.org/spec/errors.html",
+    "description": "Errors, in the D Language Specification"
+  },
+  {
+    "url": "https://dlang.org/spec/statement.html#TryStatement",
+    "description": "The try statement, in the D Language Specification"
+  },
+  {
+    "url": "https://dlang.org/spec/statement.html#ScopeGuardStatement",
+    "description": "Scope guard statements, in the D Language Specification"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/exceptions.html",
+    "description": "Exceptions, in Programming in D"
+  },
+  {
+    "url": "https://tour.dlang.org/tour/en/basics/exceptions",
+    "description": "Exceptions, in the Dlang Tour"
+  },
+  {
+    "url": "https://tour.dlang.org/tour/en/gems/scope-guards",
+    "description": "Scope guards, in the Dlang Tour"
+  }
+]

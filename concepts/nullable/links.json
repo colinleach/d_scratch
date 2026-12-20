@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://dlang.org/phobos/std_typecons.html#Nullable",
+    "description": "Nullable, in the Phobos library reference"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/null_is.html",
+    "description": "The null value and the is operator, in Programming in D"
+  }
+]
