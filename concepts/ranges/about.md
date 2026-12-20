@@ -35,6 +35,8 @@ struct Countdown
 }
 ```
 
+`const` after a method's parameters promises that the method does not change the struct; the [Immutability concept][concept-immutability] covers it.
+
 ```d
 foreach (x; Countdown(3))
 {
@@ -146,6 +148,7 @@ Use `.array` when you need to index the result, to keep it, or to change it.
 A range of `int` values that is summed can overflow, as the [Integer Types concept][concept-integer-types] describes.
 
 [concept-higher-order-functions]: https://exercism.org/tracks/d/concepts/higher-order-functions
+[concept-immutability]: https://exercism.org/tracks/d/concepts/immutability
 [concept-integer-types]: https://exercism.org/tracks/d/concepts/integer-types
 [concept-loops]: https://exercism.org/tracks/d/concepts/loops
 [concept-structs]: https://exercism.org/tracks/d/concepts/structs

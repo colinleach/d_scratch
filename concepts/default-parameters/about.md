@@ -29,7 +29,7 @@ int f(int a, int b = 1, int c)
 {
     return a + b + c;
 }
-// f(1, 2) does not compile: c is missing
+// f(1, 2) does not compile: 1 is a and 2 is b, so c is missing
 ```
 
 ## Named arguments

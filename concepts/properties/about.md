@@ -35,6 +35,7 @@ Two functions share the name `speed`, as in [overloading][concept-overloading]:
 - the *getter* has no parameters and returns the value, and is used when `car.speed` is read;
 - the *setter* has one parameter, and is used when `car.speed = x` is written.
 
+`const` after the parameters of the getter promises that it does not change the object; the [Immutability concept][concept-immutability] covers it.
 By convention, the private field has the same name with an underscore in front, `_speed`.
 The [Classes concept][concept-classes] covers `private`.
 
@@ -107,5 +108,6 @@ It is most used in classes, whose private data should not be reached from outsid
 
 [concept-classes]: https://exercism.org/tracks/d/concepts/classes
 [concept-exceptions]: https://exercism.org/tracks/d/concepts/exceptions
+[concept-immutability]: https://exercism.org/tracks/d/concepts/immutability
 [concept-overloading]: https://exercism.org/tracks/d/concepts/overloading
 [ref-spec-property]: https://dlang.org/spec/function.html#property-functions

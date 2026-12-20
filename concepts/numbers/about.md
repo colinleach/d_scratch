@@ -119,7 +119,7 @@ When an operation has an `int` and a `double`, the `int` is converted to a `doub
 
 So `7 / 2` is `3`, but `7 / 2.0` is `3.5`.
 
-D converts a number to a type that holds all its values without being asked, such as an `int` to a `double` or a `long`.
+D converts an integer to a larger integer type, such as a `long`, or to a `double`, without being asked, though a very large integer may lose its last digits as a `double`.
 It refuses to convert to a smaller type, because information could be lost:
 
 ```d

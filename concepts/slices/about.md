@@ -56,7 +56,8 @@ a[0] // is unchanged
 ```
 
 `.idup` does the same for an array of characters, and gives an `immutable` one, which is a `string` for an array of `char`.
-Use it to turn a `char[]` that you have been changing into a `string`, and `.dup` to get a `char[]` that you may change out of a `string`:
+Use it to turn a `char[]` that you have been changing into a `string`, and `.dup` to get a `char[]` that you may change out of a `string`.
+The [Strings concept][concept-strings] covers `string`, and the [Chars concept][concept-chars] covers `char`:
 
 ```d
 string s = "abc";
@@ -114,5 +115,7 @@ So it can change the elements, and the caller sees that, but cannot change the l
 The [Functions concept][concept-functions] has examples.
 
 [concept-arrays]: https://exercism.org/tracks/d/concepts/arrays
+[concept-chars]: https://exercism.org/tracks/d/concepts/chars
 [concept-functions]: https://exercism.org/tracks/d/concepts/functions
+[concept-strings]: https://exercism.org/tracks/d/concepts/strings
 [ref-phobos-remove]: https://dlang.org/phobos/std_algorithm_mutation.html#remove

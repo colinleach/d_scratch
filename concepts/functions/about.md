@@ -29,7 +29,7 @@ A *storage class* before the type changes how the parameter works.
 | Storage class | The function...                                                               |
 | ------------- | ----------------------------------------------------------------------------- |
 | `const`       | may read the parameter, but not change it                                     |
-| `in`          | may read the parameter, but not change it or keep it after it has returned    |
+| `in`          | may read the parameter, but not change it; also a promise not to keep it      |
 | `ref`         | works on the caller's own variable, not a copy                                |
 | `out`         | works on the caller's own variable, which starts as its type's initial value  |
 
@@ -50,7 +50,8 @@ int total(in int[] values)
 ```
 
 `in int[]` is a good way to say "a collection that this function reads".
-It is nearly the same as `const`, and the [Immutability concept][concept-immutability] explains both.
+It is `const`, with a promise not to keep the value after the function returns, which the compiler checks only with an extra option.
+The [Immutability concept][concept-immutability] explains `const`.
 
 ### `ref`
 

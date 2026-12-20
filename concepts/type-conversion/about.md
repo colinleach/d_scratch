@@ -5,8 +5,8 @@ D has three tools for this: conversions that the compiler makes by itself, `cast
 
 ## Conversions the compiler makes
 
-The compiler converts without being asked when no information can be lost: an `int` to a `long` or a `double`, a `char` to an `int`.
-It refuses the rest:
+The compiler converts without being asked from a smaller integer type to a larger one, such as an `int` to a `long`, and from any integer to a `double`, though a very large integer may lose its last digits when it becomes a `double`.
+It refuses the rest, since information could be lost:
 
 ```d
 int small = 5;

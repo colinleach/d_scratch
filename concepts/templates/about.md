@@ -42,8 +42,9 @@ If the arguments do not fit one `T`, the compiler says so:
 larger(1, "a") // Error: template `larger` is not callable using argument types `!()(int, string)`
 ```
 
-A template may be given a type that has no `>`, which is an error in the body, found when it is instantiated.
-So what the body needs can be written as a constraint.
+A call can also fail inside the body, when the type does not support what the body does.
+For a struct `S` with no `>`, `larger(S(), S())` gives `no operator > for type S`.
+A constraint, below, turns that into a clearer error at the call.
 
 ## Constraints
 

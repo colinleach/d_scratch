@@ -95,6 +95,8 @@ foreach (c; EnumMembers!Color)
 }
 ```
 
+`foreach`, from the [Loops concept][concept-loops], visits each member in turn.
+
 The `!` passes the enum to `EnumMembers` as an argument at compile time; the [Templates concept][concept-templates] explains it.
 
 ## `switch` and `final switch`
@@ -138,6 +140,7 @@ The name is camelCase, as for any other value.
 
 [concept-basics]: https://exercism.org/tracks/d/concepts/basics
 [concept-integer-types]: https://exercism.org/tracks/d/concepts/integer-types
+[concept-loops]: https://exercism.org/tracks/d/concepts/loops
 [concept-switch-statements]: https://exercism.org/tracks/d/concepts/switch-statements
 [concept-templates]: https://exercism.org/tracks/d/concepts/templates
 [concept-type-conversion]: https://exercism.org/tracks/d/concepts/type-conversion

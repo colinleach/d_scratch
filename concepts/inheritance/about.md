@@ -130,6 +130,8 @@ class Square : Shape
 }
 ```
 
+`const` after a method's parameters promises that the method does not change the object; the [Immutability concept][concept-immutability] covers it.
+
 ## `final`
 
 A method marked `final` cannot be overridden, and a `final class` cannot have subclasses.
@@ -153,3 +155,4 @@ override string toString() const
 ```
 
 [concept-classes]: https://exercism.org/tracks/d/concepts/classes
+[concept-immutability]: https://exercism.org/tracks/d/concepts/immutability

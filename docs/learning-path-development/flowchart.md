@@ -105,6 +105,7 @@ exceptions -->|contracts| contracts["safety-harness"]
 ranges -->|regular-expressions| regular-expressions["regular-chatbot"]
 
 string-formatting -->|randomness| randomness["captains-log"]
+arrays -->|randomness| randomness["captains-log"]
 
 exceptions -->|dates-times| dates-times["booking-up-for-beauty"]
 ```

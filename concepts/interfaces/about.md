@@ -31,6 +31,7 @@ class Car : Drivable
 ```
 
 The names of interfaces are in PascalCase, as for classes.
+`const` after a method's parameters promises that the method does not change the object; the [Immutability concept][concept-immutability] covers it.
 Unlike a method that overrides one in a base class, a method that implements an interface does not need `override`.
 
 ## Using an interface
@@ -115,5 +116,6 @@ Use a base class to share code between related classes.
 Use an interface to say that unrelated classes can do the same thing.
 The two work together: a class may extend one class and implement several interfaces.
 
+[concept-immutability]: https://exercism.org/tracks/d/concepts/immutability
 [concept-operator-overloading]: https://exercism.org/tracks/d/concepts/operator-overloading
 [ref-spec-interface]: https://dlang.org/spec/interface.html

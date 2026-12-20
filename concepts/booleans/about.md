@@ -60,7 +60,8 @@ Parentheses are free, and often make an expression easier to read, even where th
 - in `a && b`, if `a` is false, the result is false, and `b` is not evaluated;
 - in `a || b`, if `a` is true, the result is true, and `b` is not evaluated.
 
-This matters when evaluating the right operand has an effect, such as printing:
+This matters when evaluating the right operand has an effect, such as printing.
+(`"checked"` is a string, which the [Strings concept][concept-strings] covers; here it is only text to print.)
 
 ```d
 import std.stdio;
@@ -93,4 +94,5 @@ The [Numbers concept][concept-numbers] covers the comparison operators, such as 
 [concept-bitwise-operations]: https://exercism.org/tracks/d/concepts/bitwise-operations
 [concept-conditionals]: https://exercism.org/tracks/d/concepts/conditionals
 [concept-numbers]: https://exercism.org/tracks/d/concepts/numbers
+[concept-strings]: https://exercism.org/tracks/d/concepts/strings
 [ref-spec-basic-types]: https://dlang.org/spec/type.html#basic-data-types

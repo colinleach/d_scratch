@@ -136,10 +136,12 @@ assertThrown!Exception(withdraw(5, 10));
 collectExceptionMsg(withdraw(5, 10)) // => "not enough money"
 ```
 
+The `!` passes a template argument, as the [Templates concept][concept-templates] explains.
 `assertThrown!T(expression)` fails unless `expression` throws a `T`, and `assertNotThrown` is the opposite.
 
 [concept-classes]: https://exercism.org/tracks/d/concepts/classes
 [concept-inheritance]: https://exercism.org/tracks/d/concepts/inheritance
+[concept-templates]: https://exercism.org/tracks/d/concepts/templates
 [concept-type-conversion]: https://exercism.org/tracks/d/concepts/type-conversion
 [ref-phobos-enforce]: https://dlang.org/phobos/std_exception.html#enforce
 [ref-spec-try]: https://dlang.org/spec/statement.html#TryStatement

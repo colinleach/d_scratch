@@ -92,7 +92,7 @@ The [Classes concept][concept-classes] describes classes and methods.
 
 ## In parameters
 
-A parameter marked `in`, from the [Functions concept][concept-functions], is `const`, with a promise not to keep the value after the function returns.
+A parameter marked `in`, from the [Functions concept][concept-functions], is `const`, with a promise not to keep the value after the function returns, which the compiler checks only with an extra option.
 A parameter marked `const` accepts a mutable, a `const` and an `immutable` argument alike, which a parameter of an `immutable` type does not.
 
 ## Constants

@@ -18,6 +18,7 @@ int function(int) f = &twice;
 f(4) // => 8
 ```
 
+`&` takes the address of the function, as the [Pointers concept][concept-pointers] explains for variables.
 A function can take one as a parameter, and call it as if it were the function itself:
 
 ```d
@@ -141,6 +142,7 @@ int sumOf(int function(int) op, int[] values)
 sumOf(x => x * x, [1, 2, 3]) // => 14
 ```
 
+[concept-pointers]: https://exercism.org/tracks/d/concepts/pointers
 [concept-ranges]: https://exercism.org/tracks/d/concepts/ranges
 [concept-templates]: https://exercism.org/tracks/d/concepts/templates
 [ref-spec-delegates]: https://dlang.org/spec/type.html#delegates
