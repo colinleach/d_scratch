@@ -1,0 +1,38 @@
+#!/usr/bin/env bash
+
+if (( $# == 0 )) || [[ ! -d "$1" ]]; then
+  cat <<END_HELP >&2
+usage: $0 exercise_path
+
+example: $0 ./exercises/practice/two-bucket
+END_HELP
+  exit 1
+fi
+
+cd "$1"
+
+src=$(jq -r '.files.solution[0]' .meta/config.json)
+example=$(jq -r '.files.example[0]' .meta/config.json)
+
+testdir=$(mktemp -d)
+trap 'rm -r "$testdir"' EXIT
+
+cp ./dub.sdl "$testdir"
+mkdir "$testdir/source"
+{
+    cat "$example"
+    sed -nE '
+        /unittest/,$ {
+            s/(int allTestsEnabled =).*/\1 1;/
+            p
+        }
+    ' "$src"
+} > "${testdir}/${src}"
+
+cd "$testdir"
+
+dub test
+status=$?
+
+((status == 0))  || echo "$1 test has failed" >&2
+exit $status
