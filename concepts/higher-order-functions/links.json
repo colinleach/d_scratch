@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://dlang.org/spec/expression.html#function_literals",
+    "description": "Function literals, in the D Language Specification"
+  },
+  {
+    "url": "https://dlang.org/spec/function.html#closures",
+    "description": "Delegates and closures, in the D Language Specification"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/lambda.html",
+    "description": "Function pointers, delegates and lambdas, in Programming in D"
+  },
+  {
+    "url": "https://tour.dlang.org/tour/en/basics/delegates",
+    "description": "Delegates, in the Dlang Tour"
+  }
+]

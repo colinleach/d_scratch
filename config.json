@@ -1053,6 +1053,31 @@
       "uuid": "3b28cb06-2418-46c1-b139-6d7e842f8760",
       "slug": "bitwise-operations",
       "name": "Bitwise Operations"
+    },
+    {
+      "uuid": "b9a85b6e-afa9-4f09-b863-755d26b147f4",
+      "slug": "recursion",
+      "name": "Recursion"
+    },
+    {
+      "uuid": "729d114f-3a90-4c71-b035-516481bc3bbe",
+      "slug": "associative-arrays",
+      "name": "Associative Arrays"
+    },
+    {
+      "uuid": "353c7830-2621-402f-9648-7b4e7167e9fe",
+      "slug": "tuples",
+      "name": "Tuples"
+    },
+    {
+      "uuid": "6e36486b-87d0-44d8-92fa-7a9fa8f31794",
+      "slug": "multi-dimensional-arrays",
+      "name": "Multi-dimensional Arrays"
+    },
+    {
+      "uuid": "c47a194e-238b-4b22-8cc5-d838ab92f0cc",
+      "slug": "higher-order-functions",
+      "name": "Higher-order Functions"
     }
   ],
   "key_features": [

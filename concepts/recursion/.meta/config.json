@@ -1,0 +1,7 @@
+{
+  "blurb": "Recursion: functions that call themselves, the base case that stops them, and how a recursion that never stops crashes the program.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

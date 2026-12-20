@@ -1,0 +1,7 @@
+{
+  "blurb": "Associative arrays: the built-in key-value type, such as int[string], with literals, adding, changing and removing entries, testing for a key, and looping over keys and values.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

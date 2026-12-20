@@ -1,0 +1,7 @@
+{
+  "blurb": "Higher-order functions: function pointers and delegates, lambdas, closures that capture local variables, and passing and returning functions.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

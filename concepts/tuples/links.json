@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://dlang.org/phobos/std_typecons.html#Tuple",
+    "description": "Tuple, in the Phobos library reference"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/tuples.html",
+    "description": "Tuples, in Programming in D"
+  }
+]

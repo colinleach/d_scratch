@@ -1,0 +1,7 @@
+{
+  "blurb": "Tuples: the Tuple type from std.typecons, creating one with tuple, named fields, comparing tuples, returning several values, and passing them on as arguments.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

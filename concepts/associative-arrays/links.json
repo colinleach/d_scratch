@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://dlang.org/spec/hash-map.html",
+    "description": "Associative arrays, in the D Language Specification"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/aa.html",
+    "description": "Associative arrays, in Programming in D"
+  },
+  {
+    "url": "https://tour.dlang.org/tour/en/basics/associative-arrays",
+    "description": "Associative arrays, in the Dlang Tour"
+  }
+]

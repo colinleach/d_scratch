@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://dlang.org/spec/arrays.html#rectangular-arrays",
+    "description": "Rectangular arrays, in the D Language Specification"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/arrays.html",
+    "description": "Arrays, in Programming in D"
+  }
+]

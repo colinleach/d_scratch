@@ -1,0 +1,7 @@
+{
+  "blurb": "Multi-dimensional arrays: arrays of arrays, rectangular and jagged, static two-dimensional arrays, allocating with new, nested foreach, and copying deeply.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}
