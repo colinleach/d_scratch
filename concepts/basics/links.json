@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://dlang.org/spec/function.html#function-declarations",
+    "description": "Function declarations, in the D Language Specification"
+  },
+  {
+    "url": "https://dlang.org/spec/module.html",
+    "description": "Modules, in the D Language Specification"
+  },
+  {
+    "url": "https://tour.dlang.org/tour/en/basics/functions",
+    "description": "Functions, in the Dlang Tour"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/functions.html",
+    "description": "Functions, in Programming in D"
+  },
+  {
+    "url": "https://dlang.org/dstyle.html",
+    "description": "The D style guide"
+  }
+]
