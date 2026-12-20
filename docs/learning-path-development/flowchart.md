@@ -1,0 +1,110 @@
+# Concept tree for the D syllabus
+
+Each box is a concept exercise, and each arrow is labelled with the concept that the exercise it points to teaches.
+An arrow comes from a prerequisite concept's exercise.
+Arrows implied by a longer path are left out: if C needs A and B, and B already needs A, only the arrow from B is drawn.
+
+Green boxes have the concept and its exercise written; white boxes are still planned.
+
+The diagram is generated from `LEARNING_PATH_ROADMAP.md`, which is the source of truth, by the `flowchart` Claude Code skill.
+Don't edit it by hand.
+
+Docs-only concepts have no exercise, so they don't appear, and arrows from them are left out: `compile-time`, `pointers`.
+
+```mermaid
+graph TD
+
+start(("Start")) -->|basics| basics["lasagna"]
+
+basics -->|booleans| booleans["annalyns-infiltration"]
+
+booleans -->|numbers| numbers["currency-exchange"]
+
+numbers -->|conditionals| conditionals["cars-assemble"]
+
+conditionals -->|strings| strings["log-levels"]
+
+conditionals -->|loops| loops["interest-is-interesting"]
+
+strings -->|switch-statements| switch-statements["blackjack"]
+
+strings -->|chars| chars["squeaky-clean"]
+loops -->|chars| chars["squeaky-clean"]
+
+loops -->|arrays| arrays["bird-watcher"]
+
+arrays -->|slices| slices["elyses-enchantments"]
+
+arrays -->|functions| functions["lasagna-master"]
+
+functions -->|default-parameters| default-parameters["lillys-lasagna-leftovers"]
+
+functions -->|ufcs| ufcs["high-school-sweetheart"]
+chars -->|ufcs| ufcs["high-school-sweetheart"]
+
+switch-statements -->|enums| enums["logs-logs-logs"]
+
+functions -->|structs| structs["need-for-speed"]
+
+structs -->|overloading| overloading["wizards-and-warriors-2"]
+enums -->|overloading| overloading["wizards-and-warriors-2"]
+default-parameters -->|overloading| overloading["wizards-and-warriors-2"]
+
+overloading -->|operator-overloading| operator-overloading["hyperia-forex"]
+
+strings -->|string-formatting| string-formatting["party-robot"]
+
+arrays -->|type-conversion| type-conversion["lucky-numbers"]
+strings -->|type-conversion| type-conversion["lucky-numbers"]
+
+strings -->|integer-types| integer-types["hyperinflation-hits-hyperia"]
+
+conditionals -->|bitwise-operations| bitwise-operations["secrets"]
+
+conditionals -->|recursion| recursion["pipers-pie"]
+
+loops -->|associative-arrays| associative-arrays["gross-store"]
+strings -->|associative-arrays| associative-arrays["gross-store"]
+
+string-formatting -->|tuples| tuples["tisbury-treasure-hunt"]
+arrays -->|tuples| tuples["tisbury-treasure-hunt"]
+
+slices -->|multi-dimensional-arrays| multi-dimensional-arrays["exercism-matrix"]
+
+functions -->|higher-order-functions| higher-order-functions["cheese-club"]
+multi-dimensional-arrays -->|higher-order-functions| higher-order-functions["cheese-club"]
+
+higher-order-functions -->|ranges| ranges["boutique-bookkeeping"]
+structs -->|ranges| ranges["boutique-bookkeeping"]
+ufcs -->|ranges| ranges["boutique-bookkeeping"]
+string-formatting -->|ranges| ranges["boutique-bookkeeping"]
+
+string-formatting -->|nullable| nullable["name-badges"]
+structs -->|nullable| nullable["name-badges"]
+
+string-formatting -->|exceptions| exceptions["calculator-conundrum"]
+switch-statements -->|exceptions| exceptions["calculator-conundrum"]
+
+structs -->|classes| classes["ellens-alien-game"]
+exceptions -->|classes| classes["ellens-alien-game"]
+
+classes -->|properties| properties["weighing-machine"]
+
+classes -->|inheritance| inheritance["wizards-and-warriors"]
+
+inheritance -->|interfaces| interfaces["remote-control-competition"]
+
+overloading -->|templates| templates["treasure-chest"]
+
+classes -->|immutability| immutability["authentication-system"]
+associative-arrays -->|immutability| immutability["authentication-system"]
+
+structs -->|contracts| contracts["safety-harness"]
+exceptions -->|contracts| contracts["safety-harness"]
+
+ranges -->|regular-expressions| regular-expressions["regular-chatbot"]
+
+string-formatting -->|randomness| randomness["captains-log"]
+
+exceptions -->|dates-times| dates-times["booking-up-for-beauty"]
+```

@@ -7,7 +7,7 @@ It was started on 2026-12-20.
 ## Where things stand
 
 - The fork has its `CLAUDE.md`, skills and `bin/check-prerequisites`, adapted from the Free Pascal fork, which adapted them from the Ballerina fork.
-- There is no roadmap yet: the `syllabus-design` skill writes `LEARNING_PATH_ROADMAP.md` once the user agrees to a proposal.
+- `LEARNING_PATH_ROADMAP.md` plans 41 concepts (39 with an exercise; `compile-time` and `pointers` docs only), agreed on 2026-12-20, with its flowchart in `flowchart.md`.
 - There are no concepts or concept exercises yet.
 
 ## Decisions
