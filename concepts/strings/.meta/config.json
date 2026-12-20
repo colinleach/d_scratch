@@ -1,0 +1,7 @@
+{
+  "blurb": "Strings: the string type as an immutable array of UTF-8 code units, literals and escapes, joining with ~, length, indexing and slicing, comparing, and functions from std.string and std.uni.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

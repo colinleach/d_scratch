@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://dlang.org/spec/arrays.html#strings",
+    "description": "Strings, in the D Language Specification"
+  },
+  {
+    "url": "https://dlang.org/spec/lex.html#string_literals",
+    "description": "String literals, in the D Language Specification"
+  },
+  {
+    "url": "https://dlang.org/phobos/std_string.html",
+    "description": "std.string, in the Phobos library reference"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/strings.html",
+    "description": "Strings, in Programming in D"
+  }
+]

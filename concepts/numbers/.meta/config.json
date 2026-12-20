@@ -1,0 +1,7 @@
+{
+  "blurb": "Numbers: int and double, number literals, integer division and remainder, mixing integers with floating-point numbers, casts, the std.math functions, nan, isClose, and the comparison operators.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://dlang.org/spec/statement.html#IfStatement",
+    "description": "The if statement, in the D Language Specification"
+  },
+  {
+    "url": "https://dlang.org/spec/expression.html#conditional_expressions",
+    "description": "Conditional expressions, in the D Language Specification"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/if.html",
+    "description": "The if statement, in Programming in D"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/ternary.html",
+    "description": "The ternary operator, in Programming in D"
+  }
+]

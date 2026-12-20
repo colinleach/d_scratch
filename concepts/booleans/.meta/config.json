@@ -1,0 +1,7 @@
+{
+  "blurb": "Booleans: the bool type with its values true and false, the logical operators !, && and ||, their precedence, and short-circuit evaluation.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://dlang.org/spec/statement.html#WhileStatement",
+    "description": "The while statement, in the D Language Specification"
+  },
+  {
+    "url": "https://dlang.org/spec/statement.html#ForeachStatement",
+    "description": "The foreach statement, in the D Language Specification"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/while.html",
+    "description": "The while loop, in Programming in D"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/for.html",
+    "description": "The for loop, in Programming in D"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/foreach.html",
+    "description": "The foreach loop, in Programming in D"
+  },
+  {
+    "url": "https://tour.dlang.org/tour/en/basics/loops",
+    "description": "Loops, in the Dlang Tour"
+  }
+]

@@ -953,6 +953,31 @@
       "uuid": "b51d8609-ca94-488d-8c03-5e65b3858ff9",
       "slug": "basics",
       "name": "Basics"
+    },
+    {
+      "uuid": "73552f05-3828-4ff0-a768-442f5cd9c0b0",
+      "slug": "booleans",
+      "name": "Booleans"
+    },
+    {
+      "uuid": "91529c0d-f959-42df-be6a-15bdfe30f44b",
+      "slug": "numbers",
+      "name": "Numbers"
+    },
+    {
+      "uuid": "ae42264d-bd2a-4748-b070-be9330cc6ece",
+      "slug": "conditionals",
+      "name": "Conditionals"
+    },
+    {
+      "uuid": "6bb63030-2806-4941-b248-f2600d3b2e0a",
+      "slug": "strings",
+      "name": "Strings"
+    },
+    {
+      "uuid": "3fa28ec2-61c7-4f62-9c8a-04a7373f334d",
+      "slug": "loops",
+      "name": "Loops"
     }
   ],
   "key_features": [

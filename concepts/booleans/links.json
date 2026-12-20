@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://dlang.org/spec/expression.html#logical_expressions",
+    "description": "Logical expressions, in the D Language Specification"
+  },
+  {
+    "url": "https://dlang.org/spec/type.html#basic-data-types",
+    "description": "Basic data types, in the D Language Specification"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/logical_expressions.html",
+    "description": "Logical expressions, in Programming in D"
+  }
+]
