@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://dlang.org/phobos/std_regex.html",
+    "description": "std.regex, in the Phobos library reference"
+  },
+  {
+    "url": "https://dlang.org/articles/regular-expression.html",
+    "description": "Regular expressions, an article on dlang.org"
+  }
+]

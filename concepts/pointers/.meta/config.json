@@ -1,0 +1,7 @@
+{
+  "blurb": "Pointers: the address-of operator & and the dereference operator *, null, pointers to structs, new, and why D programs need them so rarely.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

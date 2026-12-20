@@ -1,0 +1,7 @@
+{
+  "blurb": "Compile-time features: running functions while the program is compiled, enum values worked out at compile time, static if, static assert and static foreach.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

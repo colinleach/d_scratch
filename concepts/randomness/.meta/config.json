@@ -1,0 +1,7 @@
+{
+  "blurb": "Randomness: std.random with uniform, choice and randomShuffle, the random number generators and their seeds, and why random code needs care in tests.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

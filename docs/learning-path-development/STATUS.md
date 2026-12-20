@@ -8,7 +8,11 @@ It was started on 2026-12-20.
 
 - The fork has its `CLAUDE.md`, skills and `bin/check-prerequisites`, adapted from the Free Pascal fork, which adapted them from the Ballerina fork.
 - `LEARNING_PATH_ROADMAP.md` plans 41 concepts (39 with an exercise; `compile-time` and `pointers` docs only), agreed on 2026-12-20, with its flowchart in `flowchart.md`.
-- There are no concepts or concept exercises yet.
+- All 41 concepts have an `about.md`, `links.json` and `.meta/config.json`, written on 2026-12-20, and an entry in `config.json`; the docs-only `compile-time` and `pointers` are marked ✅ in the roadmap.
+  Each `introduction.md` is only a `# Introduction` heading, to be written with the concept's exercise, and there are no concept exercises yet.
+  The examples in each `about.md` were compiled and run with DMD 2.114 and `-debug -w -de`, and the links were checked; the docs have not yet been through `review-concept-docs`.
+- Where an `about.md` differs from the roadmap's **Teaches** list: `toUpper` and `toLower` are imported from `std.uni` and `startsWith` from `std.algorithm.searching` (`std.string` also accepts them, but is not where they are defined), and `isDigit` is in `std.ascii` only.
+  `default-parameters` also mentions named arguments, which DMD 2.113 supports.
 
 ## Decisions
 

@@ -1128,6 +1128,31 @@
       "uuid": "de12c1d6-8d2c-42cd-94f1-eba08e0c0eae",
       "slug": "contracts",
       "name": "Contracts"
+    },
+    {
+      "uuid": "f3123154-9d59-4208-9027-e99f7f545d02",
+      "slug": "regular-expressions",
+      "name": "Regular Expressions"
+    },
+    {
+      "uuid": "0ee2df7f-07f5-4711-9d72-26260ad59e0a",
+      "slug": "randomness",
+      "name": "Randomness"
+    },
+    {
+      "uuid": "40f81c2f-d953-4a54-b177-48bbe5fd9b7c",
+      "slug": "dates-times",
+      "name": "Dates and Times"
+    },
+    {
+      "uuid": "d80097f8-fe9b-46ae-ae77-2d48f7f2265b",
+      "slug": "compile-time",
+      "name": "Compile-time"
+    },
+    {
+      "uuid": "ceef876b-a3e1-4c8e-889c-0e73a849b91a",
+      "slug": "pointers",
+      "name": "Pointers"
     }
   ],
   "key_features": [

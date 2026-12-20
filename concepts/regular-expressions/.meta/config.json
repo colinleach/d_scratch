@@ -1,0 +1,7 @@
+{
+  "blurb": "Regular expressions: std.regex with regex and ctRegex, finding matches with matchFirst and matchAll, reading captures, replacing with replaceAll, and splitting text.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

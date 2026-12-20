@@ -286,13 +286,13 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: `std.datetime`: `Date`, `DateTime`, `TimeOfDay` and `SysTime`, `Duration` and `dur`, parsing ISO strings, comparing, and formatting by fields.
 - **Concept Exercise**: *Booking up for Beauty* (`booking-up-for-beauty`, existing story, from `julia/booking-up-for-beauty`, adapted as on the Ballerina and Free Pascal tracks): parse appointment dates, and describe them.
 
-### `compile-time`
+### `compile-time` ✅
 
 - **Prerequisites**: `templates`
 - **Teaches**: Compile-time function evaluation, `enum` values computed at compile time, `static if`, `static assert`, `static foreach`, and `__traits` in brief.
 - **Concept Exercise**: None: docs only
 
-### `pointers`
+### `pointers` ✅
 
 - **Prerequisites**: `structs`
 - **Teaches**: Pointers with `&` and `*`, `null`, `.` on a pointer to a struct, `new` for a struct, and why `ref`, slices and classes make pointers rare in D.

@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://dlang.org/spec/type.html#pointers",
+    "description": "Pointers, in the D Language Specification"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/pointers.html",
+    "description": "Pointers, in Programming in D"
+  }
+]

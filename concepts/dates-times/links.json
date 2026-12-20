@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://dlang.org/phobos/std_datetime.html",
+    "description": "std.datetime, in the Phobos library reference"
+  },
+  {
+    "url": "https://dlang.org/phobos/std_datetime_date.html",
+    "description": "std.datetime.date, in the Phobos library reference"
+  },
+  {
+    "url": "https://dlang.org/phobos/core_time.html",
+    "description": "core.time, in the D runtime reference"
+  }
+]

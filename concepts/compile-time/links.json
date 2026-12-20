@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://dlang.org/spec/function.html#interpretation",
+    "description": "Compile time function execution, in the D Language Specification"
+  },
+  {
+    "url": "https://dlang.org/spec/version.html#staticif",
+    "description": "Static if, in the D Language Specification"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/cond_comp.html",
+    "description": "Conditional compilation, in Programming in D"
+  },
+  {
+    "url": "https://tour.dlang.org/tour/en/gems/compile-time-function-evaluation-ctfe",
+    "description": "Compile time function evaluation, in the Dlang Tour"
+  }
+]
