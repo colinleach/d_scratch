@@ -1,0 +1,7 @@
+{
+  "blurb": "Immutability: const and immutable and how they differ, how they apply to everything that a value refers to, const methods, and checking with static assert that a change does not compile.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

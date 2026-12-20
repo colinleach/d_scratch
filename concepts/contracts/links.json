@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://dlang.org/spec/contracts.html",
+    "description": "Contract programming, in the D Language Specification"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/contracts.html",
+    "description": "Contract programming, in Programming in D"
+  },
+  {
+    "url": "https://tour.dlang.org/tour/en/gems/contract-programming",
+    "description": "Contract programming, in the Dlang Tour"
+  }
+]

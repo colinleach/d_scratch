@@ -1,0 +1,7 @@
+{
+  "blurb": "Contracts: in and out blocks for what a function needs and promises, invariant blocks for what an object must always satisfy, and when to use them instead of exceptions.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

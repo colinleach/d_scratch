@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://dlang.org/spec/interface.html",
+    "description": "Interfaces, in the D Language Specification"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/interface.html",
+    "description": "Interfaces, in Programming in D"
+  }
+]

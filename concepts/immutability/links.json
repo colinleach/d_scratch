@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://dlang.org/spec/const3.html",
+    "description": "Type qualifiers, in the D Language Specification"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/const_and_immutable.html",
+    "description": "Immutability, in Programming in D"
+  },
+  {
+    "url": "https://dlang.org/spec/traits.html#compiles",
+    "description": "__traits(compiles), in the D Language Specification"
+  }
+]

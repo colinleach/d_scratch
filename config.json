@@ -1103,6 +1103,31 @@
       "uuid": "ebf75c0d-cdf0-4dd6-99fd-af6369902b50",
       "slug": "properties",
       "name": "Properties"
+    },
+    {
+      "uuid": "2a15a19e-4ea2-4c3e-8a5e-d363ae65ee12",
+      "slug": "inheritance",
+      "name": "Inheritance"
+    },
+    {
+      "uuid": "7b644dee-af31-4aa0-a26c-09ecbcc9ad45",
+      "slug": "interfaces",
+      "name": "Interfaces"
+    },
+    {
+      "uuid": "1660aba5-a13b-4f13-8721-d381274332ea",
+      "slug": "templates",
+      "name": "Templates"
+    },
+    {
+      "uuid": "d65fd2a9-d886-40e8-b88b-1495d7518083",
+      "slug": "immutability",
+      "name": "Immutability"
+    },
+    {
+      "uuid": "de12c1d6-8d2c-42cd-94f1-eba08e0c0eae",
+      "slug": "contracts",
+      "name": "Contracts"
     }
   ],
   "key_features": [

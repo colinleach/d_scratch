@@ -1,0 +1,7 @@
+{
+  "blurb": "Interfaces: declaring what a class can do without saying how, classes that implement several interfaces, using an interface reference, and ordering objects with opCmp.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

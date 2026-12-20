@@ -1,0 +1,7 @@
+{
+  "blurb": "Templates: functions and structs that work with any type, template parameters and the ! syntax, how D works out the types, and constraints with if.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

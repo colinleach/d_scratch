@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://dlang.org/spec/template.html",
+    "description": "Templates, in the D Language Specification"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/templates.html",
+    "description": "Templates, in Programming in D"
+  },
+  {
+    "url": "https://tour.dlang.org/tour/en/basics/templates",
+    "description": "Templates, in the Dlang Tour"
+  }
+]

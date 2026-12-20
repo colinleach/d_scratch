@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://dlang.org/spec/class.html",
+    "description": "Classes, in the D Language Specification"
+  },
+  {
+    "url": "https://dlang.org/spec/function.html#virtual-functions",
+    "description": "Virtual functions, in the D Language Specification"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/inheritance.html",
+    "description": "Inheritance, in Programming in D"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/object.html",
+    "description": "Object, in Programming in D"
+  }
+]
