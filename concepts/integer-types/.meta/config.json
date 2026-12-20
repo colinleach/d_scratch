@@ -1,0 +1,7 @@
+{
+  "blurb": "Integer types: byte, short, int and long with their unsigned forms, their ranges, size_t, silent wrap-around, integer promotion, and checking for overflow.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

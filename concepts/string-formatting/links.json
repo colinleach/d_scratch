@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://dlang.org/phobos/std_format.html",
+    "description": "std.format, in the Phobos library reference"
+  },
+  {
+    "url": "https://dlang.org/phobos/std_format_spec.html",
+    "description": "Format specifications, in the Phobos library reference"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/formatted_output.html",
+    "description": "Formatted output, in Programming in D"
+  }
+]

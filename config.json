@@ -1028,6 +1028,31 @@
       "uuid": "afe81060-9b2c-4a51-96db-7c31498f5fd5",
       "slug": "overloading",
       "name": "Overloading"
+    },
+    {
+      "uuid": "3fc4a7cc-47be-44d6-8362-537d2cd9f5f5",
+      "slug": "operator-overloading",
+      "name": "Operator Overloading"
+    },
+    {
+      "uuid": "0c00647f-a675-4b2f-bd90-c8aa86f03f59",
+      "slug": "string-formatting",
+      "name": "String Formatting"
+    },
+    {
+      "uuid": "aa54acfc-cbf9-4e06-83a0-a8d7f72e0fa2",
+      "slug": "type-conversion",
+      "name": "Type Conversion"
+    },
+    {
+      "uuid": "c521e62a-1d8e-4430-b2b7-d023563dc55a",
+      "slug": "integer-types",
+      "name": "Integer Types"
+    },
+    {
+      "uuid": "3b28cb06-2418-46c1-b139-6d7e842f8760",
+      "slug": "bitwise-operations",
+      "name": "Bitwise Operations"
     }
   ],
   "key_features": [

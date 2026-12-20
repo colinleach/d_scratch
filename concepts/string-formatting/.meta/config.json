@@ -1,0 +1,7 @@
+{
+  "blurb": "String formatting: building strings with format and its specifiers for width, precision and base, joining values with text, and printing with writefln.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

@@ -1,0 +1,7 @@
+{
+  "blurb": "Type conversion: to! between numbers and strings, the conversions D makes by itself, cast, and checking input before converting it.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

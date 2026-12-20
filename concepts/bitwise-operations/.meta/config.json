@@ -1,0 +1,7 @@
+{
+  "blurb": "Bitwise operations: &, |, ^, ~, << and >>, binary and hexadecimal literals, and setting, clearing, flipping and testing bits.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

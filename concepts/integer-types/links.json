@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://dlang.org/spec/type.html#basic-data-types",
+    "description": "Basic data types, in the D Language Specification"
+  },
+  {
+    "url": "https://dlang.org/spec/type.html#integer-promotions",
+    "description": "Integer promotions, in the D Language Specification"
+  },
+  {
+    "url": "https://dlang.org/phobos/core_checkedint.html",
+    "description": "core.checkedint, in the D runtime reference"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/arithmetic.html",
+    "description": "Integers and arithmetic operations, in Programming in D"
+  }
+]

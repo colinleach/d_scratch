@@ -1,0 +1,7 @@
+{
+  "blurb": "Operator overloading: giving your own structs the operators +, -, *, ==, < and the rest, with opBinary, opUnary, opEquals, opCmp and opOpAssign.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

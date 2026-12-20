@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://dlang.org/spec/expression.html#bitwise_expressions",
+    "description": "Bitwise expressions, in the D Language Specification"
+  },
+  {
+    "url": "https://dlang.org/spec/expression.html#shift_expressions",
+    "description": "Shift expressions, in the D Language Specification"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/bit_operations.html",
+    "description": "Bit operations, in Programming in D"
+  }
+]

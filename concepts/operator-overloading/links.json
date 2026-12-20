@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://dlang.org/spec/operatoroverloading.html",
+    "description": "Operator overloading, in the D Language Specification"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/operator_overloading.html",
+    "description": "Operator overloading, in Programming in D"
+  }
+]
