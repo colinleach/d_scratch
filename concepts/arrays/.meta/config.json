@@ -1,0 +1,7 @@
+{
+  "blurb": "Arrays: dynamic and static arrays, array literals, indexing, length, foreach with an index, joining with ~, bounds checking, and comparing arrays with ==.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

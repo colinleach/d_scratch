@@ -978,6 +978,31 @@
       "uuid": "3fa28ec2-61c7-4f62-9c8a-04a7373f334d",
       "slug": "loops",
       "name": "Loops"
+    },
+    {
+      "uuid": "f7d2c82a-7d55-46f9-b28c-42e54e8a0c92",
+      "slug": "switch-statements",
+      "name": "Switch Statements"
+    },
+    {
+      "uuid": "e2c5cd3f-f2e5-4c21-8b6b-3d46c914a012",
+      "slug": "chars",
+      "name": "Chars"
+    },
+    {
+      "uuid": "6a7dbb2a-ca93-484a-887c-bd1b63ba70e3",
+      "slug": "arrays",
+      "name": "Arrays"
+    },
+    {
+      "uuid": "94883b71-e46b-4171-8b52-a5ee4993c7fb",
+      "slug": "slices",
+      "name": "Slices"
+    },
+    {
+      "uuid": "53391c7e-894f-46b1-8a21-afc3bc4c9f63",
+      "slug": "functions",
+      "name": "Functions"
     }
   ],
   "key_features": [

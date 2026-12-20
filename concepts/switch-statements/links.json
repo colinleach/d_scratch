@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://dlang.org/spec/statement.html#SwitchStatement",
+    "description": "The switch statement, in the D Language Specification"
+  },
+  {
+    "url": "https://dlang.org/spec/statement.html#GotoStatement",
+    "description": "The goto statement, in the D Language Specification"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/switch_case.html",
+    "description": "switch and case, in Programming in D"
+  }
+]

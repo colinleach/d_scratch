@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://dlang.org/spec/arrays.html",
+    "description": "Arrays, in the D Language Specification"
+  },
+  {
+    "url": "https://dlang.org/articles/d-array-article.html",
+    "description": "D Slices, an article on dlang.org"
+  },
+  {
+    "url": "https://ddili.org/ders/d.en/arrays.html",
+    "description": "Arrays, in Programming in D"
+  },
+  {
+    "url": "https://tour.dlang.org/tour/en/basics/arrays",
+    "description": "Arrays, in the Dlang Tour"
+  }
+]

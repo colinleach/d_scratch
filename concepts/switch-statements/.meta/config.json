@@ -1,0 +1,7 @@
+{
+  "blurb": "Switch statements: switch on integers and strings, case with several values and ranges, default, the rule against implicit fall-through, break, and goto case.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

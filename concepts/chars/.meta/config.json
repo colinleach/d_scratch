@@ -1,0 +1,7 @@
+{
+  "blurb": "Characters: char, wchar and dchar, character literals, looping over a string by character, character arithmetic, and the std.ascii and std.uni functions.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

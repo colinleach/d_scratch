@@ -1,0 +1,7 @@
+{
+  "blurb": "Slices: a[i .. j] and $, how slices share memory with their array, copying with dup and idup, appending, and inserting and removing elements.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}
