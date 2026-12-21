@@ -98,6 +98,9 @@ unittest
     // A full stop ends the sentence
     assert(getURLs("Go to example.com.") == ["example.com"]);
 
+    // Digits and underscores
+    assert(getURLs("See my_site.route66.org") == ["my_site.route66.org"]);
+
     // No address
     assert(getURLs("I do not know. Sorry.").length == 0);
 }

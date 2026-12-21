@@ -31,44 +31,44 @@ It was started on 2026-12-20.
 - `high-school-sweetheart` (`ufcs`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
 - `logs-logs-logs` (`enums`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
   The stub names the enum's members, and the student writes their values, so no `static if` is needed.
-- `need-for-speed` (`structs`) was written and verified, with no separate review pass, on 2026-12-21, with `status` `wip`.
+- `need-for-speed` (`structs`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
   The student writes the fields and the constructor (decided by the user), and the stub gives the method headers.
-- `wizards-and-warriors-2` (`overloading`) was written and verified, with no separate review pass, on 2026-12-21, with `status` `wip`.
+- `wizards-and-warriors-2` (`overloading`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
   The student declares the overloads, since they are what the concept teaches, so the stub has only the types.
-- `hyperia-forex` (`operator-overloading`) was written and verified, with no separate review pass, on 2026-12-21, with `status` `wip`.
+- `hyperia-forex` (`operator-overloading`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
   The student declares the operator functions; a memo field that equality ignores gives `opEquals` a purpose.
-- `party-robot` (`string-formatting`) was written and verified, with no separate review pass, on 2026-12-21, with `status` `wip`.
-- `lucky-numbers` (`type-conversion`) was written and verified, with no separate review pass, on 2026-12-21, with `status` `wip`.
-- `hyperinflation-hits-hyperia` (`integer-types`) was written and verified, with no separate review pass, on 2026-12-21, with `status` `wip`.
-- `secrets` (`bitwise-operations`) was written and verified, with no separate review pass, on 2026-12-21, with `status` `wip`.
-- `pipers-pie` (`recursion`) was written and verified, with no separate review pass, on 2026-12-21, with `status` `wip`.
-- `gross-store` (`associative-arrays`) was written and verified, with no separate review pass, on 2026-12-21, with `status` `wip`.
-- `tisbury-treasure-hunt` (`tuples`) was written and verified, with no separate review pass, on 2026-12-21, with `status` `wip`.
+- `party-robot` (`string-formatting`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
+- `lucky-numbers` (`type-conversion`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
+- `hyperinflation-hits-hyperia` (`integer-types`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
+- `secrets` (`bitwise-operations`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
+- `pipers-pie` (`recursion`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
+- `gross-store` (`associative-arrays`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
+- `tisbury-treasure-hunt` (`tuples`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
   The stub declares the tuple types, as tuples are practised in the function bodies.
-- `exercism-matrix` (`multi-dimensional-arrays`) was written and verified, with no separate review pass, on 2026-12-21, with `status` `wip`.
-- `cheese-club` (`higher-order-functions`) was written and verified, with no separate review pass, on 2026-12-21, with `status` `wip`.
-- `boutique-bookkeeping` (`ranges`) was written and verified, with no separate review pass, on 2026-12-21, with `status` `wip`.
-- `name-badges` (`nullable`) was written and verified, with no separate review pass, on 2026-12-21, with `status` `wip`.
-- `calculator-conundrum` (`exceptions`) was written and verified, with no separate review pass, on 2026-12-21, with `status` `wip`.
-- `ellens-alien-game` (`classes`) was written and verified, with no separate review pass, on 2026-12-21, with `status` `wip`.
+- `exercism-matrix` (`multi-dimensional-arrays`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
+- `cheese-club` (`higher-order-functions`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
+- `boutique-bookkeeping` (`ranges`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
+- `name-badges` (`nullable`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
+- `calculator-conundrum` (`exceptions`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
+- `ellens-alien-game` (`classes`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
   The student writes the fields and the constructor, and the stub gives the method headers.
-- `weighing-machine` (`properties`) was written and verified, with no separate review pass, on 2026-12-21, with `status` `wip`.
+- `weighing-machine` (`properties`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
   The student writes the fields and the constructor, and the stub gives the property headers.
-- `wizards-and-warriors` (`inheritance`) was written and verified, with no separate review pass, on 2026-12-21, with `status` `wip`.
+- `wizards-and-warriors` (`inheritance`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
   The student writes the subclasses; the stub gives the abstract base class.
-- `remote-control-competition` (`interfaces`) was written and verified, with no separate review pass, on 2026-12-21, with `status` `wip`.
+- `remote-control-competition` (`interfaces`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
   The student writes the interface methods, the fields and the lists of interfaces; the stub gives empty interfaces and the class method headers.
-- `treasure-chest` (`templates`) was written and verified, with no separate review pass, on 2026-12-21, with `status` `wip`.
+- `treasure-chest` (`templates`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
   The student writes every template, so the stub is nearly empty.
-- `authentication-system` (`immutability`) was written and verified, with no separate review pass, on 2026-12-21, with `status` `wip`.
+- `authentication-system` (`immutability`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
   The student changes the method headers, and the tests check what compiles at run time, so each failure has a message.
-- `safety-harness` (`contracts`) was written and verified, with no separate review pass, on 2026-12-21, with `status` `wip`.
+- `safety-harness` (`contracts`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
   The student writes the bodies and contracts; no test can tell whether an `out` contract is there.
-- `regular-chatbot` (`regular-expressions`) was written and verified, with no separate review pass, on 2026-12-21, with `status` `wip`.
+- `regular-chatbot` (`regular-expressions`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
   No test can require a regular expression.
-- `captains-log` (`randomness`) was written and verified, with no separate review pass, on 2026-12-21, with `status` `wip`.
+- `captains-log` (`randomness`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
   Task 1 returns a string, since std.random.choice does not accept a char[] or string.
-- `booking-up-for-beauty` (`dates-times`) was written and verified, with no separate review pass, on 2026-12-21, with `status` `wip`.
+- `booking-up-for-beauty` (`dates-times`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
   Uses ISO input, since arrays are not a prerequisite; now and year are arguments.
 - Where an `about.md` differs from the roadmap's **Teaches** list: `toUpper` and `toLower` are imported from `std.uni` and `startsWith` from `std.algorithm.searching` (`std.string` also accepts them, but is not where they are defined), and `isDigit` is in `std.ascii` only.
   `default-parameters` also mentions named arguments, which DMD 2.113 supports.

@@ -58,7 +58,7 @@ unittest
 
 unittest
 {
-    // Task 2: Generate a registry number
+    // Task 2: Generate a starship registry number
 
     // Texts of the same length are in the same order as the numbers in them
     string lowest = "NCC-9999";

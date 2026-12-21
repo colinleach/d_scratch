@@ -62,6 +62,7 @@ canFinish(Car(5, 2), Track(300)) // => false
 Complete the `driveTrack` function, which returns nothing, and takes a `ref Car`, `car`, and a `Track`, `track`.
 The car is new, at the start of the track.
 The function drives it until its distance is at least the length of the track, or until the battery is too low for another drive.
+If the tests never finish, the loop does not stop when the battery is too low.
 
 ```d
 Car car = Car(5, 2);

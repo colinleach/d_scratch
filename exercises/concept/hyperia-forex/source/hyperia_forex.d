@@ -55,6 +55,9 @@ unittest
 
         // Neither is larger
         assert(!(small > same) && !(small < same));
+
+        // A difference too large for an int
+        assert(CurrencyAmount(3_000_000_000, "HD") > small);
     }
     else
     {

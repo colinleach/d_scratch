@@ -29,7 +29,7 @@ departmentLabel(Nullable!string.init)           // => "OWNER"
 
 ## 3. Make a badge
 
-Complete the `badge` function, which takes an `Employee`, and returns a `string`: the ID label, the name, `" - "`, and the department label.
+Complete the `badge` function, which takes an `Employee`, `employee`, and returns a `string`: the ID label, the name, `" - "`, and the department label.
 
 ```d
 badge(Employee("Robert", Nullable!int.init, Nullable!string("Sales")))
@@ -60,7 +60,7 @@ salariesWithoutId([kate, robert]) // => 50
 
 ## 6. Revoke an ID
 
-Complete the `revokeId` function, which takes a `ref Employee`, and returns nothing.
+Complete the `revokeId` function, which takes a `ref Employee`, `employee`, and returns nothing.
 It removes the employee's ID, and changes nothing else.
 
 ```d

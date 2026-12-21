@@ -578,6 +578,7 @@ The findings above describe the state before those changes.
 - The remarks on difficulty, which proposed no change.
 
 **Left to do before a launch**: numbers 2, 4, 5, 6 and 7 of the list in "Structure and readiness".
+Of number 2, only the `about.md` files are left: the 25 exercises had their review pass later the same day, and its findings were applied.
 
 After the changes, all 39 exemplars pass in the test runner's image, every stub compiles and stops with its own message, and twelve deliberately wrong solutions, including those that passed before, now fail as they should.
 `ruff` is not installed here, so `bin/check-prerequisites` was run, but not linted.

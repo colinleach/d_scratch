@@ -17,7 +17,7 @@ All the fields are strings, except the two in `Coordinate`, and the `coordinate`
 
 ## 1. Extract a coordinate
 
-Complete the `getCoordinate` function, which takes a `Treasure`, and returns its coordinate, a `string`.
+Complete the `getCoordinate` function, which takes a `Treasure`, `treasure`, and returns its coordinate, a `string`.
 
 ```d
 getCoordinate(Treasure("Brass Spyglass", "4B")) // => "4B"
@@ -25,7 +25,7 @@ getCoordinate(Treasure("Brass Spyglass", "4B")) // => "4B"
 
 ## 2. Convert a coordinate
 
-Complete the `convertCoordinate` function, which takes a `string` of two characters, a digit and a letter, and returns a `Coordinate`.
+Complete the `convertCoordinate` function, which takes a `string`, `coordinate`, of two characters, a digit and a letter, and returns a `Coordinate`.
 
 ```d
 convertCoordinate("2A") // => Coordinate('2', 'A')
@@ -33,7 +33,7 @@ convertCoordinate("2A") // => Coordinate('2', 'A')
 
 ## 3. Match coordinates
 
-Complete the `compareRecords` function, which takes a `Treasure` and a `Location`, and returns a `bool`, `true` if they are at the same coordinate.
+Complete the `compareRecords` function, which takes a `Treasure`, `treasure`, and a `Location`, `location`, and returns a `bool`, `true` if they are at the same coordinate.
 
 ```d
 compareRecords(Treasure("Brass Spyglass", "4B"),
@@ -42,7 +42,7 @@ compareRecords(Treasure("Brass Spyglass", "4B"),
 
 ## 4. Combine matched records
 
-Complete the `createRecord` function, which takes a `Treasure` and a `Location`, and returns a `Record`.
+Complete the `createRecord` function, which takes a `Treasure`, `treasure`, and a `Location`, `location`, and returns a `Record`.
 
 If the two are at the same coordinate, the record holds the treasure's coordinate, the location's name and quadrant, and the treasure's name.
 Otherwise, every field of the record is empty.
@@ -55,7 +55,7 @@ createRecord(Treasure("Brass Spyglass", "4B"),
 
 ## 5. Describe a record
 
-Complete the `describeRecord` function, which takes a `Record`, and returns a `string` of the form `"<coordinate>: <location> (<quadrant>) hides the <treasure>"`.
+Complete the `describeRecord` function, which takes a `Record`, `record`, and returns a `string` of the form `"<coordinate>: <location> (<quadrant>) hides the <treasure>"`.
 
 ```d
 describeRecord(Record("4B", "Abandoned Lighthouse", "Blue", "Brass Spyglass"))

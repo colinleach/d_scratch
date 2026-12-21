@@ -113,6 +113,7 @@ unittest
     // A failure is counted
     assert(failures == 1);
 
+    // An unknown operation is still thrown
     assertThrown!Exception(countedCalculate(2, 3, "?", failures));
 
     // Every kind of failure counts

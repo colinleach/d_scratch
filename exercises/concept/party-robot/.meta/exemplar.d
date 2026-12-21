@@ -15,7 +15,8 @@ string happyBirthday(string name, int age)
 
 string assignTable(string name, int table, string neighbor, string direction, double distance)
 {
-    immutable directions = format("You have been assigned to table %03d. Your table is %s, exactly %.1f meters from here.",
+    immutable directions = format("You have been assigned to table %03d. "
+        ~ "Your table is %s, exactly %.1f meters from here.",
         table, direction, distance);
     return text(welcome(name), "\n", directions, "\nYou will be sitting next to ", neighbor, ".");
 }

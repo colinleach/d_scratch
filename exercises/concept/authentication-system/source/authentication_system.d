@@ -97,6 +97,10 @@ unittest
         // The admin cannot be replaced
         assert(!__traits(compiles, auth.admin = Identity("x", "y")),
             "The admin can still be replaced");
+
+        // The admin is not copied, so it has an address
+        assert(__traits(compiles, &auth.admin()),
+            "admin returns a copy: keep the ref");
     }
     else
     {

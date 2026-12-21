@@ -96,6 +96,9 @@ unittest
 
         // Health does not go below zero
         assert(alien.getHealth() == 0);
+
+        // A hit succeeds even with no health left
+        assert(alien.hit());
     }
 }
 

@@ -187,5 +187,11 @@ unittest
 
         // The car stops when the battery runs out
         assert(weak.distance == 20 && weak.battery == 0);
+
+        Car low = Car(10, 60);
+        driveTrack(low, Track(100));
+
+        // The car stops when too little battery is left
+        assert(low.distance == 10 && low.battery == 40);
     }
 }
