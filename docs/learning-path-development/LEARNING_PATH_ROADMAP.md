@@ -242,7 +242,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: Subclasses, `override`, `super`, `abstract` classes and methods, `final`, `protected`, and casting down with `cast`.
 - **Concept Exercise**: *Wizards and Warriors* (`wizards-and-warriors`, existing story, from `csharp/wizards-and-warriors`, as on the Fortran and Free Pascal tracks): model two kinds of character that fight differently.
 
-### `interfaces`
+### `interfaces` ✅
 
 - **Prerequisites**: `inheritance`
 - **Teaches**: `interface` declarations, classes implementing several interfaces, interface references, and `opCmp` for ordering.

@@ -429,6 +429,18 @@
           "classes"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "remote-control-competition",
+        "name": "Remote Control Competition",
+        "uuid": "e8a8a324-0f84-4c62-be9f-c0e1df25645a",
+        "concepts": [
+          "interfaces"
+        ],
+        "prerequisites": [
+          "inheritance"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "source/remote_control_competition.d"
+    ],
+    "test": [
+      "source/remote_control_competition.d"
+    ],
+    "exemplar": [
+      ".meta/exemplar.d"
+    ]
+  },
+  "forked_from": [
+    "csharp/remote-control-competition"
+  ],
+  "blurb": "Learn about interfaces by putting different remote control cars on one test track."
+}

@@ -125,6 +125,7 @@ classes -->|inheritance| inheritance["wizards-and-warriors"]
 style inheritance fill:#0f0
 
 inheritance -->|interfaces| interfaces["remote-control-competition"]
+style interfaces fill:#0f0
 
 overloading -->|templates| templates["treasure-chest"]
 

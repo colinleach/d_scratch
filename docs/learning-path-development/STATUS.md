@@ -56,6 +56,8 @@ It was started on 2026-12-20.
   The student writes the fields and the constructor, and the stub gives the property headers.
 - `wizards-and-warriors` (`inheritance`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
   The student writes the subclasses; the stub gives the abstract base class.
+- `remote-control-competition` (`interfaces`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
+  The student writes the interface methods, the fields and the lists of interfaces; the stub gives empty interfaces and the class method headers.
 - Where an `about.md` differs from the roadmap's **Teaches** list: `toUpper` and `toLower` are imported from `std.uni` and `startsWith` from `std.algorithm.searching` (`std.string` also accepts them, but is not where they are defined), and `isDigit` is in `std.ascii` only.
   `default-parameters` also mentions named arguments, which DMD 2.113 supports.
 
@@ -79,6 +81,9 @@ These were made on 2026-12-20, when the skills were adapted, and are provisional
   For `structs` (*Need for Speed*), the user decided that the student writes the fields and the constructors, and the stub gives the method headers; follow the same split for `classes`, `properties` and `interfaces`.
 
 ## The test runner
+
+- DMD 2.113, in the runner, types an array literal of two different classes as `Object[]`, even when both implement one interface; the local 2.114 accepts it as an array of the interface.
+  Give each object a variable of the interface type first. Only `bin/verify-exercises-in-docker` catches this.
 
 Read from `exercism/d-test-runner` on GitHub on 2026-12-20 (`Dockerfile` and `bin/run.sh`), and run in Docker on a trial `lasagna` in the scratchpad:
 
