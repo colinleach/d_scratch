@@ -54,6 +54,8 @@ It was started on 2026-12-20.
   The student writes the fields and the constructor, and the stub gives the method headers.
 - `weighing-machine` (`properties`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
   The student writes the fields and the constructor, and the stub gives the property headers.
+- `wizards-and-warriors` (`inheritance`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
+  The student writes the subclasses; the stub gives the abstract base class.
 - Where an `about.md` differs from the roadmap's **Teaches** list: `toUpper` and `toLower` are imported from `std.uni` and `startsWith` from `std.algorithm.searching` (`std.string` also accepts them, but is not where they are defined), and `isDigit` is in `std.ascii` only.
   `default-parameters` also mentions named arguments, which DMD 2.113 supports.
 

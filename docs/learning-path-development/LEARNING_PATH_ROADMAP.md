@@ -236,7 +236,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: Getter and setter functions called with property syntax, `@property` in brief, read-only properties, and validation in setters.
 - **Concept Exercise**: *Weighing Machine* (`weighing-machine`, existing story, from `csharp/weighing-machine`, as on the Free Pascal track): model a weighing machine with a precision, a weight and a tare adjustment.
 
-### `inheritance`
+### `inheritance` ✅
 
 - **Prerequisites**: `classes`
 - **Teaches**: Subclasses, `override`, `super`, `abstract` classes and methods, `final`, `protected`, and casting down with `cast`.

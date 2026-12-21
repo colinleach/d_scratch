@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "source/wizards_and_warriors.d"
+    ],
+    "test": [
+      "source/wizards_and_warriors.d"
+    ],
+    "exemplar": [
+      ".meta/exemplar.d"
+    ]
+  },
+  "forked_from": [
+    "csharp/wizards-and-warriors"
+  ],
+  "blurb": "Learn about inheritance by creating the fighters of a role-playing game."
+}
