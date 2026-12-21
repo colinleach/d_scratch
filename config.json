@@ -392,6 +392,19 @@
           "switch-statements"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "ellens-alien-game",
+        "name": "Ellen's Alien Game",
+        "uuid": "8687e087-573c-4e48-b862-2ccf790dee0b",
+        "concepts": [
+          "classes"
+        ],
+        "prerequisites": [
+          "structs",
+          "exceptions"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

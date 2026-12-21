@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "source/ellens_alien_game.d"
+    ],
+    "test": [
+      "source/ellens_alien_game.d"
+    ],
+    "exemplar": [
+      ".meta/exemplar.d"
+    ]
+  },
+  "forked_from": [
+    "cpp/ellens-alien-game"
+  ],
+  "blurb": "Learn about classes by programming the aliens of a game."
+}

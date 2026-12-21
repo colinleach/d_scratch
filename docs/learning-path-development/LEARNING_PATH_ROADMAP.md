@@ -224,7 +224,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Calculator Conundrum* (`calculator-conundrum`, existing story, from `csharp/calculator-conundrum`, as on the Free Pascal track): calculate, throwing exceptions for bad operations, and catch division by zero.
 - **Note**: Defining exception classes needs `classes`; `about.md` shows it as a forward link.
 
-### `classes`
+### `classes` ✅
 
 - **Prerequisites**: `structs`, `exceptions`
 - **Teaches**: `class` declarations, `new`, constructors, fields and methods, `private` and `public`, classes as reference types, `null` references, and the garbage collector.
