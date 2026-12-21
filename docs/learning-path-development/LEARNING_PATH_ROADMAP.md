@@ -42,7 +42,7 @@ It is planned and built with Claude Code skills: `syllabus-design` writes and up
 
 A ✅ marks a concept whose docs and exercise both exist, or whose docs exist for a docs-only concept.
 
-### `basics`
+### `basics` ✅
 
 - **Prerequisites**: None
 - **Teaches**: The `module` line, functions with typed parameters and a return type, `return`, calling a function, the `int` type, `+`, `-` and `*`, local variables with a type or with `auto`, `enum` and `immutable` for named constants (in brief), `//`, `/* */` and `/+ +/` comments, and naming conventions (`camelCase`).
