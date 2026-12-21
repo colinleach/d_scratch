@@ -46,6 +46,7 @@ arrays -->|slices| slices["elyses-enchantments"]
 style slices fill:#0f0
 
 arrays -->|functions| functions["lasagna-master"]
+style functions fill:#0f0
 
 functions -->|default-parameters| default-parameters["lillys-lasagna-leftovers"]
 

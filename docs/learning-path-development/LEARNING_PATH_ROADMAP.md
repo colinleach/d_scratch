@@ -107,7 +107,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: Slicing with `a[i .. j]` and `$`, slices sharing memory with their array, `.dup` and `.idup`, appending possibly reallocating, inserting and removing elements by slicing and concatenation, and `std.algorithm`'s `remove` in brief.
 - **Concept Exercise**: *Elyse's Enchantments* (`elyses-enchantments`, existing story, from `julia/elyses-enchantments`): manipulate a stack of cards held in an array.
 
-### `functions`
+### `functions` ✅
 
 - **Prerequisites**: `arrays`
 - **Teaches**: `void` functions, parameter storage classes `ref`, `out`, `in` and `const`, how arrays and slices are passed, nested functions, and early `return`.

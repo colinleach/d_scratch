@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "source/lasagna_master.d"
+    ],
+    "test": [
+      "source/lasagna_master.d"
+    ],
+    "exemplar": [
+      ".meta/exemplar.d"
+    ]
+  },
+  "forked_from": [
+    "go/lasagna-master"
+  ],
+  "blurb": "Learn more about functions and their parameters by planning a lasagna."
+}

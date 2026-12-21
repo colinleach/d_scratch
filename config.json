@@ -152,6 +152,18 @@
           "arrays"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "lasagna-master",
+        "name": "Lasagna Master",
+        "uuid": "d5501f14-0a03-4219-81af-b1f6827ba55b",
+        "concepts": [
+          "functions"
+        ],
+        "prerequisites": [
+          "arrays"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

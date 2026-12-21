@@ -1,0 +1,2 @@
+name "lasagna-master"
+buildRequirements "disallowDeprecations"

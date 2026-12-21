@@ -25,6 +25,8 @@ It was started on 2026-12-20.
   Each task adds a function, unlike the source, where each task changes the same one.
 - `bird-watcher` (`arrays`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
 - `elyses-enchantments` (`slices`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
+- `lasagna-master` (`functions`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
+  It adds a task for `ref` that the Go source does not have, and explains `string` in passing, since `strings` is not a prerequisite.
 - Where an `about.md` differs from the roadmap's **Teaches** list: `toUpper` and `toLower` are imported from `std.uni` and `startsWith` from `std.algorithm.searching` (`std.string` also accepts them, but is not where they are defined), and `isDigit` is in `std.ascii` only.
   `default-parameters` also mentions named arguments, which DMD 2.113 supports.
 
