@@ -217,7 +217,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: `std.typecons.Nullable`, `isNull`, `get` and `get` with a default, `nullify`, and when `null` itself applies (class references, arrays and pointers).
 - **Concept Exercise**: *Name Badges* (`name-badges`, existing story, from `julia/name-badges`): print badges for employees whose ID or department may be missing.
 
-### `exceptions`
+### `exceptions` ✅
 
 - **Prerequisites**: `string-formatting`, `switch-statements`
 - **Teaches**: `throw new Exception(...)`, `try`, `catch` and `finally`, `Exception` beside `Error`, `std.exception.enforce`, standard exception classes such as `ConvException`, and `scope(exit)`, `scope(success)` and `scope(failure)`.

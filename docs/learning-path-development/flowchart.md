@@ -112,6 +112,7 @@ style nullable fill:#0f0
 
 string-formatting -->|exceptions| exceptions["calculator-conundrum"]
 switch-statements -->|exceptions| exceptions["calculator-conundrum"]
+style exceptions fill:#0f0
 
 structs -->|classes| classes["ellens-alien-game"]
 exceptions -->|classes| classes["ellens-alien-game"]

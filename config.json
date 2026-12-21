@@ -379,6 +379,19 @@
           "structs"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "calculator-conundrum",
+        "name": "Calculator Conundrum",
+        "uuid": "88f26265-e07c-4217-8b4d-d75514721a80",
+        "concepts": [
+          "exceptions"
+        ],
+        "prerequisites": [
+          "string-formatting",
+          "switch-statements"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
