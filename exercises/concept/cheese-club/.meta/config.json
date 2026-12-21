@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "source/cheese_club.d"
+    ],
+    "test": [
+      "source/cheese_club.d"
+    ],
+    "exemplar": [
+      ".meta/exemplar.d"
+    ]
+  },
+  "forked_from": [
+    "julia/cheese-club"
+  ],
+  "blurb": "Learn about higher-order functions by sorting the members of a cheese club."
+}

@@ -98,6 +98,7 @@ style multi-dimensional-arrays fill:#0f0
 
 functions -->|higher-order-functions| higher-order-functions["cheese-club"]
 multi-dimensional-arrays -->|higher-order-functions| higher-order-functions["cheese-club"]
+style higher-order-functions fill:#0f0
 
 higher-order-functions -->|ranges| ranges["boutique-bookkeeping"]
 structs -->|ranges| ranges["boutique-bookkeeping"]

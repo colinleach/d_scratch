@@ -338,6 +338,19 @@
           "slices"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "cheese-club",
+        "name": "Cheese Club",
+        "uuid": "c2187c45-f3b5-4886-bfe6-b723ec51004d",
+        "concepts": [
+          "higher-order-functions"
+        ],
+        "prerequisites": [
+          "functions",
+          "multi-dimensional-arrays"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

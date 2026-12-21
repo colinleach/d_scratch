@@ -199,7 +199,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: Arrays of arrays, jagged and rectangular, static two-dimensional arrays, allocating with `new int[][](rows, cols)`, nested `foreach`, and copying deeply.
 - **Concept Exercise**: *Exercism Matrix* (`exercism-matrix`, existing story, from `julia/exercism-matrix`, as on the Fortran and Free Pascal tracks): build and transform a pixel logo.
 
-### `higher-order-functions`
+### `higher-order-functions` ✅
 
 - **Prerequisites**: `functions`, `multi-dimensional-arrays`
 - **Teaches**: Function pointers and delegates, function literals and lambdas (`x => x * 2`), closures capturing local variables, and passing and returning functions.
