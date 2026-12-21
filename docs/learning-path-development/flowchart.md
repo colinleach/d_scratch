@@ -94,6 +94,7 @@ arrays -->|tuples| tuples["tisbury-treasure-hunt"]
 style tuples fill:#0f0
 
 slices -->|multi-dimensional-arrays| multi-dimensional-arrays["exercism-matrix"]
+style multi-dimensional-arrays fill:#0f0
 
 functions -->|higher-order-functions| higher-order-functions["cheese-club"]
 multi-dimensional-arrays -->|higher-order-functions| higher-order-functions["cheese-club"]

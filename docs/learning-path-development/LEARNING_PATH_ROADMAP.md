@@ -193,7 +193,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: `std.typecons.Tuple` and `tuple`, named fields, comparing tuples, returning several values, and unpacking with `.expand`.
 - **Concept Exercise**: *Tisbury Treasure Hunt* (`tisbury-treasure-hunt`, existing story, from `julia/tisbury-treasure-hunt`): extract, format, match and combine coordinate records.
 
-### `multi-dimensional-arrays`
+### `multi-dimensional-arrays` ✅
 
 - **Prerequisites**: `slices`
 - **Teaches**: Arrays of arrays, jagged and rectangular, static two-dimensional arrays, allocating with `new int[][](rows, cols)`, nested `foreach`, and copying deeply.

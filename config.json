@@ -326,6 +326,18 @@
           "arrays"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "exercism-matrix",
+        "name": "Exercism Matrix",
+        "uuid": "07a232e0-1146-4881-bd87-cc0a54787949",
+        "concepts": [
+          "multi-dimensional-arrays"
+        ],
+        "prerequisites": [
+          "slices"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

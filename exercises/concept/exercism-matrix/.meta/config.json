@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "source/exercism_matrix.d"
+    ],
+    "test": [
+      "source/exercism_matrix.d"
+    ],
+    "exemplar": [
+      ".meta/exemplar.d"
+    ]
+  },
+  "forked_from": [
+    "julia/exercism-matrix"
+  ],
+  "blurb": "Learn about multi-dimensional arrays by making stickers of a dot matrix logo."
+}
