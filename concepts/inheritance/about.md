@@ -68,7 +68,7 @@ A method that has the same name and parameters as one in the base class replaces
 Without it, the compiler refuses:
 
 ```text
-Error: cannot implicitly override base class method `A.f` with `B.f`; add `override` attribute
+Error: cannot implicitly override base class method `pets.A.f` with `pets.B.f`; add `override` attribute
 ```
 
 This catches a method that replaces another by accident.

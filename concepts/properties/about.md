@@ -80,11 +80,12 @@ class Circle
 Assigning to it does not compile:
 
 ```d
-circle.area = 5.0; // Error: function `area() const` is not callable using argument types `(double)`
+circle.area = 5.0; // Error: function `geometry.Circle.area() const` is not callable using argument types `(double)`
 ```
 
 A property need not be backed by a field: `area` above is worked out each time that it is read.
-This is the main advantage of properties: a field can later become a calculation, or get a check, without changing any code that uses it.
+This is the main advantage of properties: a field can later become a calculation, or get a check, with little change to the code that uses it.
+A property is not quite a field, though: `car.speed += 5` does not compile, and has to become `car.speed = car.speed + 5`.
 
 ## `@property`
 
@@ -97,7 +98,8 @@ D has an attribute, [`@property`][ref-spec-property], that marks a function as a
 }
 ```
 
-It was once needed to use a function without parentheses, but a function that takes no arguments can now always be called this way, and a function that takes one can be assigned to, so `@property` makes little difference.
+It was once needed to use a function without parentheses.
+Now a function that takes no arguments can always be called this way, and a function that takes one can be assigned to, so `@property` makes little difference.
 You will see it in older code, and in documentation.
 Much of the standard library still uses it, but this syllabus leaves it out.
 

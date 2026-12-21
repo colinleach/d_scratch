@@ -24,7 +24,8 @@ describe(9) // => "many"
 ```
 
 - The value in parentheses is compared with each `case` in turn.
-- A `case` ends with a colon, and the code that follows it runs until the end of the `switch`, or until a `break`, a `return` or another statement that leaves it.
+- A `case` ends with a colon, and the code for it follows.
+  Except in the last case, that code must end with a `break`, a `return` or another statement that leaves the `case`, as described below.
 - `default` runs when no case matched.
 
 ## Strings

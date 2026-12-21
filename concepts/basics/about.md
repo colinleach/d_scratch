@@ -107,7 +107,7 @@ int height;
 height // => 0
 ```
 
-[Other types][ref-spec-property-init] start with other values, which later concepts mention.
+[Other types][ref-spec-property-init] start with other values, such as those in the [Numbers concept][concept-numbers].
 
 The keyword `auto` lets the compiler work out the type from the value:
 

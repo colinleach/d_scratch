@@ -35,8 +35,11 @@ int[] squares(int n)
     return result;
 }
 
-enum table = squares(5); // [0, 1, 4, 9, 16]
+static immutable table = squares(5); // [0, 1, 4, 9, 16]
 ```
+
+A `static immutable` array is worked out by the compiler too, and is stored once.
+An `enum` array would also work, but a new array is made each time that its name is used.
 
 The same function can be called at run time, with any argument.
 Only calls where the value must be known at compile time run in the compiler, so there is nothing special in the function.
@@ -145,7 +148,7 @@ It is the basis of a good part of the library, but it is rarely needed in progra
 
 Compile-time work moves cost from the running program to the compile.
 It gives faster programs, and errors caught earlier.
-It is worth it for tables that never change, and for checks on types.
+It is worth it for tables that never change, as `static immutable` arrays, and for checks on types.
 For other work, an ordinary run-time function is easier to read and to debug.
 
 [concept-immutability]: https://exercism.org/tracks/d/concepts/immutability

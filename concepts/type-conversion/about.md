@@ -5,7 +5,8 @@ D has three tools for this: conversions that the compiler makes by itself, `cast
 
 ## Conversions the compiler makes
 
-The compiler converts without being asked from a smaller integer type to a larger one, such as an `int` to a `long`, and from any integer to a `double`, though a very large integer may lose its last digits when it becomes a `double`.
+The compiler converts a smaller integer type to a larger one without being asked, such as an `int` to a `long`.
+It also converts any integer to a `double`, though a very large one may lose its last digits.
 It refuses many conversions that could lose information, such as `long` to `int` or `double` to `int`.
 It does not refuse all of them: a negative `int` becomes a huge `uint`, and a `double` becomes a less precise `float`, without any error:
 
@@ -62,6 +63,23 @@ to!ubyte(300)  // throws ConvOverflowException: Conversion positive overflow
 
 A string must hold the whole number, with no spaces around it: remove them first, with `strip` from the [Strings concept][concept-strings].
 
+### Enums
+
+`to` also makes a member of an enum, from the [Enums concept][concept-enums], out of its number or its name, and checks that there is one:
+
+```d
+enum Weekday
+{
+    mon = 1,
+    tue,
+    wed,
+}
+
+to!Weekday(2)     // => Weekday.tue
+to!Weekday("tue") // => Weekday.tue
+to!Weekday(9)     // throws ConvException: Value (9) does not match any member value of enum 'Weekday'
+```
+
 ### A character is not a digit
 
 Converting a `char` with `to!int` gives the character's code, not the digit that it shows:
@@ -94,7 +112,7 @@ It is also true for a string like `"1.5"`, which `to!int` cannot convert, so use
 
 ## Arrays of digits
 
-To turn a whole array into a string or a number, loop over it, as the [Arrays concept][concept-arrays] shows:
+To turn an array of digits into a number, loop over it, as the [Arrays concept][concept-arrays] shows:
 
 ```d
 int[] digits = [1, 2, 3];
@@ -110,6 +128,7 @@ number // => 123
 
 [concept-arrays]: https://exercism.org/tracks/d/concepts/arrays
 [concept-chars]: https://exercism.org/tracks/d/concepts/chars
+[concept-enums]: https://exercism.org/tracks/d/concepts/enums
 [concept-exceptions]: https://exercism.org/tracks/d/concepts/exceptions
 [concept-integer-types]: https://exercism.org/tracks/d/concepts/integer-types
 [concept-numbers]: https://exercism.org/tracks/d/concepts/numbers

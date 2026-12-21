@@ -48,7 +48,8 @@ The `else` block runs when none of the conditions was true.
 ### Braces
 
 A block is code between braces.
-When a branch has only one statement, the braces may be left out, but this track always writes them, which is the safer habit: adding a second line to a branch without braces does not put it in the branch.
+When a branch has only one statement, the braces may be left out, but this track always writes them.
+That is the safer habit: adding a second line to a branch without braces does not put it in the branch.
 
 A function that returns a value must return on every path through it.
 This is a compile error, because the function can reach its end without a `return`:

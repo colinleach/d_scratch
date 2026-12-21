@@ -29,7 +29,7 @@ This happens when the program is compiled, so a template is as fast as a functio
 Where deduction is not possible, or not what is wanted, pass the type with `!`:
 
 ```d
-larger!double(1, 2.5) // => 2.5, with T as double
+larger!long(1, 2) // => 2, with T as long, not int
 ```
 
 `name!arg` is the way to pass a template argument, and `name!(a, b)` passes several.

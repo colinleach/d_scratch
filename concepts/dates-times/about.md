@@ -19,6 +19,7 @@ date.dayOfWeek // => DayOfWeek.fri
 ```
 
 A date that does not exist is an error: `Date(2023, 2, 30)` throws a `DateTimeException`, with the message "30 is not a valid day in feb in 2023".
+`DateTimeException` is another name for `TimeException`, which is the name that an error message shows.
 The [Exceptions concept][concept-exceptions] covers exceptions.
 
 `Date.fromISOExtString("2024-12-25")` makes a date from text in the ISO format, `year-month-day`, and throws `DateTimeException` when the text is not one.

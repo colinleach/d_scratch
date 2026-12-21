@@ -64,7 +64,9 @@ flags &= ~(1 << 3);             // clear bit 3
 - Test a bit with `&`, and compare the result with 0.
   Do not compare it with 1, which is right only for bit 0.
 
-The parentheses matter: the comparison operators come before `&` in the order of precedence in D, as in C, so `flags & 1 << 3 != 0` is not what it looks like, and the compiler refuses it.
+The parentheses matter.
+In C, a comparison is worked out before `&`, so `flags & 1 << 3 != 0` is not what it looks like, which is a common mistake.
+D refuses to compile it until you add parentheses.
 
 ## Types
 

@@ -65,8 +65,8 @@ This is the style of most D code that uses the standard library, which the [Rang
 - A function from another module needs to be imported, as always.
 - The first argument is the one before the dot, and the others come in the parentheses.
 
-A function that is a *member* of a type, the way the [Structs concept][concept-structs] describes, takes precedence over a free function with the same name:
-if `x` has its own member `f`, `x.f(y)` calls it, and never the free function.
+A function that is a *member* of a type, the way the [Structs concept][concept-structs] describes, takes precedence over a free function with the same name.
+If `x` has its own member `f`, `x.f(y)` calls it, and never the free function.
 
 ## No extra access
 

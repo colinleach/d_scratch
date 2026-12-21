@@ -48,7 +48,8 @@ catch (Exception e)
 
 - The exception is given to the `catch` block as `e`, and `e.msg` is its message.
 - A `catch` for a class also catches every class made from it, so `catch (Exception e)` catches all the ordinary exceptions.
-- There may be several `catch` blocks, tried in order, and the first that fits runs, so put the most specific one first.
+- There may be several `catch` blocks, tried in order, and the first that fits runs.
+  Put the most specific one first: a `catch` that can never run, because an earlier one catches everything that it would, is a compile error.
 - Without a matching `catch`, the exception goes on to the caller.
 
 A `finally` block runs whether or not an exception was thrown, which makes it the place for cleaning up:

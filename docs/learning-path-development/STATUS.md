@@ -10,7 +10,7 @@ It was started on 2026-12-20.
 - `LEARNING_PATH_ROADMAP.md` plans 41 concepts (39 with an exercise; `compile-time` and `pointers` docs only), agreed on 2026-12-20, with its flowchart in `flowchart.md`.
 - All 41 concepts have an `about.md`, `links.json` and `.meta/config.json`, written on 2026-12-20, and an entry in `config.json`; the docs-only `compile-time` and `pointers` are marked ✅ in the roadmap.
   Each `introduction.md` is only a `# Introduction` heading, to be written with the concept's exercise, except those of concepts whose exercise is written.
-  The examples in each `about.md` were compiled and run with DMD 2.114 and `-debug -w -de`, and the links were checked; apart from `booleans`, the docs have not yet been through `review-concept-docs`.
+  The examples in each `about.md` were compiled and run with DMD 2.114 and `-debug -w -de`, and the links were checked; the `booleans` docs went through `review-concept-docs` on 2026-12-21, and the other `about.md` files the same day, and the findings were applied.
 - The first concept exercise, `lasagna`, was written on 2026-12-21, with `status` `wip`.
   It passes in the Docker test runner.
   It was reviewed with `review-concept-exercise` the same day, and the findings applied; it has not yet been tried on the website.

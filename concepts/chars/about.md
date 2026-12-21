@@ -115,7 +115,8 @@ toUpper('é') // => 'É'
 ```
 
 Import the module that fits your text, naming the functions that you need.
-Importing the same name from both modules in one scope makes a clash, so choose one.
+Importing the same name from both modules at the top of a file makes a clash, and a call to it does not compile.
+Inside a function, the compiler may silently choose one of the two, which can be the wrong one, so never import both.
 `isDigit` exists only in `std.ascii`; `std.uni` has `isNumber`, which is also true for the digits of other alphabets.
 
 `toUpper` and `toLower` also take a whole string, and give a new string, as the [Strings concept][concept-strings] shows.

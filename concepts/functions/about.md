@@ -170,7 +170,8 @@ int square(int n) pure nothrow @safe
 }
 ```
 
-A `@safe` function can call only functions that are safe too, and the same holds for `pure` and `nothrow`.
+A `@safe` function can call only functions that are safe too, and the same holds for `pure`.
+A `nothrow` function may call one that throws only if it catches the exception.
 None of them is needed to solve the exercises, but you will see them in the documentation of the library.
 
 [concept-basics]: https://exercism.org/tracks/d/concepts/basics

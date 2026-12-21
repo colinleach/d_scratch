@@ -65,7 +65,8 @@ long forever(long n)
 ```
 
 On Linux, this ends with a *segmentation fault*, which a test shows as a crash with no helpful message.
-A recursion that is correct, but very deep, does the same, at somewhere between a hundred thousand and a million calls on a typical computer, so an answer for a very large input is better written with a loop.
+A recursion that is correct, but very deep, does the same, at somewhere between a hundred thousand and a million calls on a typical computer.
+So use a loop when the input can be very large.
 D does not promise to turn a recursive call at the end of a function into a loop, though the compiler may do so when it optimises.
 
 Any recursion can be written as a loop, and the other way round.

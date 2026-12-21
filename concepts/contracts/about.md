@@ -106,6 +106,7 @@ A caller should be written so that the contract holds, not so that it catches th
 
 Contracts and asserts are for development.
 A program compiled with `-release` leaves them out, to make it faster, and then nothing checks what they check, so a contract is never a way to validate input.
+The one exception is `assert(false)`, which still stops the program, with no message.
 
 [concept-exceptions]: https://exercism.org/tracks/d/concepts/exceptions
 [concept-structs]: https://exercism.org/tracks/d/concepts/structs

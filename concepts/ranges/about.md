@@ -45,6 +45,8 @@ foreach (x; Countdown(3))
 ```
 
 Arrays and strings are ranges too.
+As a range, a string gives whole characters, each a `dchar`, but a plain `foreach` over a string gives its bytes, each a `char`: `"héllo"` has 5 values as a range, and 6 in the loop.
+The [Chars concept][concept-chars] describes both types.
 The [Structs concept][concept-structs] describes structs.
 You rarely write a range type yourself: the standard library makes them for you.
 
@@ -148,6 +150,7 @@ Use `.array` when you need to index the result, to keep it, or to change it.
 `sum` of an empty range is 0.
 A range of `int` values that is summed can overflow, as the [Integer Types concept][concept-integer-types] describes.
 
+[concept-chars]: https://exercism.org/tracks/d/concepts/chars
 [concept-higher-order-functions]: https://exercism.org/tracks/d/concepts/higher-order-functions
 [concept-immutability]: https://exercism.org/tracks/d/concepts/immutability
 [concept-integer-types]: https://exercism.org/tracks/d/concepts/integer-types

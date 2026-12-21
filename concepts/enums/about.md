@@ -65,7 +65,7 @@ Weekday day = cast(Weekday) 2; // => Weekday.tue
 ```
 
 A `cast` does not check that the number is the value of any member: `cast(Weekday) 9` is accepted, and is not a valid `Weekday`.
-Check the number first, or use the conversion from the [Type Conversion concept][concept-type-conversion], which does.
+Check the number first, or use `to` from the [Type Conversion concept][concept-type-conversion], which throws an exception for a number that no member has.
 
 Members of one enum can be compared with `==`, and with `<` and the others, which compare their values:
 

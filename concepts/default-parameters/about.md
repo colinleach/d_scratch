@@ -49,7 +49,7 @@ An unnamed argument after a named one goes to the next parameter, so `price(100,
 The default is an expression, and is evaluated each time a call needs it, in the place of the function's definition:
 
 ```d
-int counter;
+int counter; // outside any function, so it keeps its value between calls
 
 int next()
 {
