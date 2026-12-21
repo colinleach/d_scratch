@@ -129,55 +129,6 @@ A condition such as `while (true)`, which is always true, makes a loop that only
 ## Loops in functions
 
 A `return` inside a loop ends the whole function, which is a way of stopping as soon as an answer is known.
-
-[concept-arrays] and the [Ranges concept][concept-ranges] cover.
-
-Choose the simplest loop that fits: `foreach` when counting through a range, `while` when repeating until something happens, and `for` when the step is not simply one.
-
-## Changing a variable
-
-The loops above use short forms for changing a variable:
-
-| Statement | Same as          |
-| --------- | ---------------- |
-| `i += 2`  | `i = i + 2`      |
-| `i -= 2`  | `i = i - 2`      |
-| `i *= 2`  | `i = i * 2`      |
-| `i++`     | `i += 1`         |
-| `i--`     | `i -= 1`         |
-
-`++` and `--` can also be used inside a larger expression: `i++` has the value that `i` had before it was changed, and `++i` the value after.
-Using them that way is usually harder to read than two statements.
-
-## `break` and `continue`
-
-[`break`][ref-spec-break] leaves the loop at once, and [`continue`][ref-spec-continue] skips the rest of the block and goes on with the next run:
-
-```d
-int sum = 0;
-
-foreach (i; 0 .. 10)
-{
-    if (i % 2 == 0)
-    {
-        continue; // skip the even numbers
-    }
-    if (i > 6)
-    {
-        break; // stop for good
-    }
-    sum += i;
-}
-
-sum // => 9, as 1 + 3 + 5
-```
-
-They apply to the innermost loop that holds them.
-A condition such as `while (true)`, which is always true, makes a loop that only `break` or `return` can end.
-
-## Loops in functions
-
-A `return` inside a loop ends the whole function, which is a way of stopping as soon as an answer is known.
 It is a compile error for a function that returns a value to be able to reach its end without a `return`, even after a loop.
 
 [concept-arrays]: https://exercism.org/tracks/d/concepts/arrays
