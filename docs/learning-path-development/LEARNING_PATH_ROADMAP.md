@@ -89,7 +89,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Blackjack* (`blackjack`, existing story, from `r/blackjack`): value cards and decide the first move.
 - **Note**: `final switch` belongs to `enums`.
 
-### `chars`
+### `chars` ✅
 
 - **Prerequisites**: `strings`, `loops`
 - **Teaches**: `char`, `wchar` and `dchar`, character literals, `foreach` over a string by `char` or by `dchar` (decoding UTF-8), character arithmetic, `std.ascii` and `std.uni` functions (`isDigit`, `isAlpha`, `isUpper`, `toUpper`), and building a string with `~=`.

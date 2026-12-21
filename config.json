@@ -115,6 +115,19 @@
           "strings"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "squeaky-clean",
+        "name": "Squeaky Clean",
+        "uuid": "abd5180c-1f18-492f-a234-f7e214d9cc99",
+        "concepts": [
+          "chars"
+        ],
+        "prerequisites": [
+          "strings",
+          "loops"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
