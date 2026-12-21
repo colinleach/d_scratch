@@ -268,13 +268,13 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: `in` and `out` contracts, `invariant` blocks, `assert` and `AssertError`, and contracts compared with exceptions.
 - **Concept Exercise**: *Safety Harness* (`safety-harness`, existing story, from `sather/safety-harness`): rig a climbing harness, and enforce its rating.
 
-### `regular-expressions`
+### `regular-expressions` ✅
 
 - **Prerequisites**: `ranges`
 - **Teaches**: `std.regex`: `regex` and `ctRegex` in brief, `matchFirst` and `matchAll`, captures, `replaceAll`, and `split`.
 - **Concept Exercise**: *Regular Chatbot* (`regular-chatbot`, existing story, from `julia/regular-chatbot`, as on the Free Pascal track): check commands and phone numbers, remove emojis, and extract information.
 
-### `randomness`
+### `randomness` ✅
 
 - **Prerequisites**: `string-formatting`, `arrays`
 - **Teaches**: `std.random`: `uniform`, `choice`, `randomShuffle`, seeds and `Random` generators.

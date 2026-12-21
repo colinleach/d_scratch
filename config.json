@@ -479,6 +479,31 @@
           "exceptions"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "captains-log",
+        "name": "Captain's Log",
+        "uuid": "5ccac7ee-192d-45b2-8d93-b7970d85a74d",
+        "concepts": [
+          "randomness"
+        ],
+        "prerequisites": [
+          "string-formatting",
+          "arrays"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "regular-chatbot",
+        "name": "Regular Chatbot",
+        "uuid": "8eb2d31d-953c-4395-a95b-b1ae68882a5b",
+        "concepts": [
+          "regular-expressions"
+        ],
+        "prerequisites": [
+          "ranges"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
