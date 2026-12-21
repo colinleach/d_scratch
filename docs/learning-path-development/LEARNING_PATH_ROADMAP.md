@@ -143,7 +143,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: Overloading functions and member functions by parameter type and number, how a call is resolved, and ambiguity errors.
 - **Concept Exercise**: *Wizards and Warriors 2* (`wizards-and-warriors-2`, existing story, from `csharp/wizards-and-warriors-2`): describe characters, destinations and travel methods with overloaded functions.
 
-### `operator-overloading`
+### `operator-overloading` ✅
 
 - **Prerequisites**: `overloading`
 - **Teaches**: `opBinary` and `opUnary` with a string template parameter, `opEquals`, `opCmp`, and `opOpAssign`, on structs.

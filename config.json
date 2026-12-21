@@ -227,6 +227,18 @@
           "default-parameters"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "hyperia-forex",
+        "name": "Hyperia Forex",
+        "uuid": "120fda74-66b1-473a-8ef7-99ed58947d73",
+        "concepts": [
+          "operator-overloading"
+        ],
+        "prerequisites": [
+          "overloading"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

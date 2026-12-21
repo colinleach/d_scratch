@@ -35,6 +35,8 @@ It was started on 2026-12-20.
   The student writes the fields and the constructor (decided by the user), and the stub gives the method headers.
 - `wizards-and-warriors-2` (`overloading`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
   The student declares the overloads, since they are what the concept teaches, so the stub has only the types.
+- `hyperia-forex` (`operator-overloading`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
+  The student declares the operator functions; a memo field that equality ignores gives `opEquals` a purpose.
 - Where an `about.md` differs from the roadmap's **Teaches** list: `toUpper` and `toLower` are imported from `std.uni` and `startsWith` from `std.algorithm.searching` (`std.string` also accepts them, but is not where they are defined), and `isDigit` is in `std.ascii` only.
   `default-parameters` also mentions named arguments, which DMD 2.113 supports.
 
