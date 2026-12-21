@@ -117,11 +117,6 @@ The [Arrays concept][concept-arrays] covers arrays.
 `writeln` prints an associative array as `["ada":36, "cy":29]`, in its own order too, so do not compare its output with a fixed string.
 Comparing two associative arrays with `==` is correct: they are equal when they have the same keys with equal values.
 
-[concept-arrays] covers arrays.
-
-`writeln` prints an associative array as `["ada":36, "cy":29]`, in its own order too, so do not compare its output with a fixed string.
-Comparing two associative arrays with `==` is correct: they are equal when they have the same keys with equal values.
-
 ## Keys are copied
 
 A key that is a `string` is not copied, since a string cannot change.
