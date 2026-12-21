@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "source/safety_harness.d"
+    ],
+    "test": [
+      "source/safety_harness.d"
+    ],
+    "exemplar": [
+      ".meta/exemplar.d"
+    ]
+  },
+  "forked_from": [
+    "sather/safety-harness"
+  ],
+  "blurb": "Learn about contracts by checking the loads on a circus safety harness."
+}

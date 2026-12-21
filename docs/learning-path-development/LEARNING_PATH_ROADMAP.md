@@ -262,7 +262,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Authentication System* (`authentication-system`, existing story, from `csharp/authentication-system`): make an authentication system's data impossible to change.
 - **Note**: The tests check that changes fail to compile, with `static assert(!__traits(compiles, ...))`.
 
-### `contracts`
+### `contracts` ✅
 
 - **Prerequisites**: `structs`, `exceptions`
 - **Teaches**: `in` and `out` contracts, `invariant` blocks, `assert` and `AssertError`, and contracts compared with exceptions.

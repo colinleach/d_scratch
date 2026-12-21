@@ -136,6 +136,7 @@ style immutability fill:#0f0
 
 structs -->|contracts| contracts["safety-harness"]
 exceptions -->|contracts| contracts["safety-harness"]
+style contracts fill:#0f0
 
 ranges -->|regular-expressions| regular-expressions["regular-chatbot"]
 

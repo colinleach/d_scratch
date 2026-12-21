@@ -466,6 +466,19 @@
           "associative-arrays"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "safety-harness",
+        "name": "Safety Harness",
+        "uuid": "bb056249-6008-4f42-a22a-00016e6452f3",
+        "concepts": [
+          "contracts"
+        ],
+        "prerequisites": [
+          "structs",
+          "exceptions"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
