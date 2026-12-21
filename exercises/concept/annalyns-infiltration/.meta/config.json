@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "source/annalyns_infiltration.d"
+    ],
+    "test": [
+      "source/annalyns_infiltration.d"
+    ],
+    "exemplar": [
+      ".meta/exemplar.d"
+    ]
+  },
+  "forked_from": [
+    "julia/annalyns-infiltration"
+  ],
+  "blurb": "Learn about booleans by writing the quest logic for a role-playing game."
+}

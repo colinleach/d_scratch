@@ -29,7 +29,8 @@ Three operators combine `bool` values:
 | `&&`     | and     | `true && false`   | `false` |
 | `\|\|`   | or      | `true \|\| false` | `true`  |
 
-`!` has one operand, which it turns round.
+The values that an operator works on are called its *operands*.
+`!` has one operand, and gives the opposite value.
 `a && b` is true only when both operands are true, and `a || b` is true when at least one of them is.
 
 ```d
@@ -41,7 +42,7 @@ hasKey && !isLocked // => true
 
 ### Precedence
 
-`!` binds tightest, then `&&`, then `||`.
+`!` is applied first, then `&&`, then `||`.
 This is the same order as in C, Java, JavaScript and C#.
 Parentheses change it:
 
@@ -51,7 +52,7 @@ true || false && false   // => true, as true || (false && false)
 !true && false           // => false, as (!true) && false
 ```
 
-Parentheses are free, and often make an expression easier to read, even where the order is already right.
+Extra parentheses do no harm, and often make an expression easier to read, even where the order is already right.
 
 ### Short-circuit evaluation
 
@@ -61,7 +62,8 @@ Parentheses are free, and often make an expression easier to read, even where th
 - in `a || b`, if `a` is true, the result is true, and `b` is not evaluated.
 
 This matters when evaluating the right operand has an effect, such as printing.
-(`"checked"` is a string, which the [Strings concept][concept-strings] covers; here it is only text to print.)
+The function [`writeln`][ref-phobos-std-stdio], from the Phobos module `std.stdio`, prints a line of text.
+(`"checked"` is a string, which the [Strings concept][concept-strings] covers; here it is only the text to print.)
 
 ```d
 import std.stdio;
@@ -76,8 +78,8 @@ false && noisy(true) // => false, and prints nothing
 true && noisy(true)  // => true, and prints "checked"
 ```
 
-It also lets you guard a test that would fail without the guard.
-The [Conditionals concept][concept-conditionals] has examples.
+It also means that the left operand can protect the right one: the right operand is evaluated only when it is safe to do so.
+The [Conditionals concept][concept-conditionals] has an example.
 
 ## Other operators on `bool`
 
@@ -95,4 +97,5 @@ The [Numbers concept][concept-numbers] covers the comparison operators, such as 
 [concept-conditionals]: https://exercism.org/tracks/d/concepts/conditionals
 [concept-numbers]: https://exercism.org/tracks/d/concepts/numbers
 [concept-strings]: https://exercism.org/tracks/d/concepts/strings
+[ref-phobos-std-stdio]: https://dlang.org/phobos/std_stdio.html
 [ref-spec-basic-types]: https://dlang.org/spec/type.html#basic-data-types

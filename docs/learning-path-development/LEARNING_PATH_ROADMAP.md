@@ -50,7 +50,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Lasagna* (`lasagna`, existing story, from `julia/lasagna`): compute preparation, remaining and total cooking times with simple functions.
 - **Note**: The introduction explains in a sentence or two that the `unittest` blocks at the end of the file are the tests, which the student need not change, and that the stub's `assert(false, ...)` line is to be replaced.
 
-### `booleans`
+### `booleans` ✅
 
 - **Prerequisites**: `basics`
 - **Teaches**: The `bool` type, `true` and `false`, `&&`, `||` and `!`, short-circuit evaluation, and precedence (`!` before `&&` before `||`).
