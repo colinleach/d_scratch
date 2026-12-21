@@ -101,7 +101,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: Dynamic arrays (`int[]`) and static arrays (`int[7]`), array literals, indexing from 0, `.length`, `foreach` with and without an index, `~` and `~=`, bounds checking, and `==` on arrays.
 - **Concept Exercise**: *Bird Watcher* (`bird-watcher`, existing story, from `go/bird-watcher`): total and query a week of daily bird counts.
 
-### `slices`
+### `slices` ✅
 
 - **Prerequisites**: `arrays`
 - **Teaches**: Slicing with `a[i .. j]` and `$`, slices sharing memory with their array, `.dup` and `.idup`, appending possibly reallocating, inserting and removing elements by slicing and concatenation, and `std.algorithm`'s `remove` in brief.

@@ -140,6 +140,18 @@
           "loops"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "elyses-enchantments",
+        "name": "Elyse's Enchantments",
+        "uuid": "8a56a102-cb3d-403e-8551-de608895d3a5",
+        "concepts": [
+          "slices"
+        ],
+        "prerequisites": [
+          "arrays"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

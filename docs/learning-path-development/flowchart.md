@@ -43,6 +43,7 @@ loops -->|arrays| arrays["bird-watcher"]
 style arrays fill:#0f0
 
 arrays -->|slices| slices["elyses-enchantments"]
+style slices fill:#0f0
 
 arrays -->|functions| functions["lasagna-master"]
 
