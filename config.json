@@ -453,6 +453,19 @@
           "overloading"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "authentication-system",
+        "name": "Authentication System",
+        "uuid": "411cc8e3-fc1d-4218-b215-876fe9c1b372",
+        "concepts": [
+          "immutability"
+        ],
+        "prerequisites": [
+          "classes",
+          "associative-arrays"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

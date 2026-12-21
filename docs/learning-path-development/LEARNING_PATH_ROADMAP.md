@@ -255,7 +255,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: Function and struct templates, template parameters and `!`, deduction of template arguments, template constraints with `if`, and `std.traits` in brief.
 - **Concept Exercise**: *Treasure Chest* (`treasure-chest`, existing story, from `elm/treasure-chest`, as `julia` teaches parametric types): keep a treasure of any type behind a password.
 
-### `immutability`
+### `immutability` ✅
 
 - **Prerequisites**: `classes`, `associative-arrays`
 - **Teaches**: `const` and `immutable` and how they differ, transitivity, `const` member functions, `immutable` data shared freely, and `enum` beside `immutable` for constants.

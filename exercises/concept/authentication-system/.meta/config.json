@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "source/authentication_system.d"
+    ],
+    "test": [
+      "source/authentication_system.d"
+    ],
+    "exemplar": [
+      ".meta/exemplar.d"
+    ]
+  },
+  "forked_from": [
+    "csharp/authentication-system"
+  ],
+  "blurb": "Learn about const and immutable by securing an authentication system."
+}

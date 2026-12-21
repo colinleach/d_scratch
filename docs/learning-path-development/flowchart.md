@@ -132,6 +132,7 @@ style templates fill:#0f0
 
 classes -->|immutability| immutability["authentication-system"]
 associative-arrays -->|immutability| immutability["authentication-system"]
+style immutability fill:#0f0
 
 structs -->|contracts| contracts["safety-harness"]
 exceptions -->|contracts| contracts["safety-harness"]
