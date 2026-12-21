@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "source/blackjack.d"
+    ],
+    "test": [
+      "source/blackjack.d"
+    ],
+    "exemplar": [
+      ".meta/exemplar.d"
+    ]
+  },
+  "forked_from": [
+    "r/blackjack"
+  ],
+  "blurb": "Learn about switch statements by deciding the first turn of a game of Blackjack."
+}

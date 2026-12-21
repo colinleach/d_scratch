@@ -82,7 +82,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: `while`, `do ... while`, `for`, `foreach` over a numeric range `a .. b`, `break` and `continue`, and `++`, `--`, `+=` and similar operators.
 - **Concept Exercise**: *Interest is Interesting* (`interest-is-interesting`, existing story, from `csharp/interest-is-interesting`, as on the Fortran and Free Pascal tracks): compute interest rates, balances and the years needed to reach a target.
 
-### `switch-statements`
+### `switch-statements` ✅
 
 - **Prerequisites**: `strings`
 - **Teaches**: `switch` on integers and strings, `case` with several values and case ranges (`case 2: .. case 9:`), `default`, the required `break` or `return` (no implicit fall-through), and `goto case` in brief.

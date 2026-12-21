@@ -20,6 +20,7 @@ It was started on 2026-12-20.
 - `cars-assemble` (`conditionals`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
 - `log-levels` (`strings`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
 - `interest-is-interesting` (`loops`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
+- `blackjack` (`switch-statements`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
 - Where an `about.md` differs from the roadmap's **Teaches** list: `toUpper` and `toLower` are imported from `std.uni` and `startsWith` from `std.algorithm.searching` (`std.string` also accepts them, but is not where they are defined), and `isDigit` is in `std.ascii` only.
   `default-parameters` also mentions named arguments, which DMD 2.113 supports.
 

@@ -103,6 +103,18 @@
           "conditionals"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "blackjack",
+        "name": "Blackjack",
+        "uuid": "7612f072-222c-4563-98ba-e309e4e46376",
+        "concepts": [
+          "switch-statements"
+        ],
+        "prerequisites": [
+          "strings"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

@@ -33,6 +33,7 @@ conditionals -->|loops| loops["interest-is-interesting"]
 style loops fill:#0f0
 
 strings -->|switch-statements| switch-statements["blackjack"]
+style switch-statements fill:#0f0
 
 strings -->|chars| chars["squeaky-clean"]
 loops -->|chars| chars["squeaky-clean"]
