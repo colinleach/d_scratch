@@ -95,7 +95,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: `char`, `wchar` and `dchar`, character literals, `foreach` over a string by `char` or by `dchar` (decoding UTF-8), character arithmetic, `std.ascii` and `std.uni` functions (`isDigit`, `isAlpha`, `isUpper`, `toUpper`), and building a string with `~=`.
 - **Concept Exercise**: *Squeaky Clean* (`squeaky-clean`, existing story, from `julia/squeaky-clean`): clean up identifiers character by character, including a Greek-letter task that needs `dchar`.
 
-### `arrays`
+### `arrays` ✅
 
 - **Prerequisites**: `loops`
 - **Teaches**: Dynamic arrays (`int[]`) and static arrays (`int[7]`), array literals, indexing from 0, `.length`, `foreach` with and without an index, `~` and `~=`, bounds checking, and `==` on arrays.

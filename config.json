@@ -128,6 +128,18 @@
           "loops"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "bird-watcher",
+        "name": "Bird Watcher",
+        "uuid": "751fd891-95e7-49a9-ac8b-22fa7caaa341",
+        "concepts": [
+          "arrays"
+        ],
+        "prerequisites": [
+          "loops"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
