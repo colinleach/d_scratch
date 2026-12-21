@@ -125,7 +125,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: Uniform function call syntax: `x.f(y)` calling `f(x, y)`, leaving out empty parentheses, chaining calls into a pipeline, and when a member function takes precedence.
 - **Concept Exercise**: *High School Sweetheart* (`high-school-sweetheart`, existing story, from `julia/high-school-sweetheart`, as `elixir` uses it for the pipe operator): clean up names, take initials, and put them in a heart, with chained calls.
 
-### `enums`
+### `enums` ✅
 
 - **Prerequisites**: `switch-statements`
 - **Teaches**: Named `enum` types, members and their base values, `.min`, `.max` and `.init`, converting to and from the base type, `final switch`, and `enum` manifest constants.

@@ -189,6 +189,18 @@
           "chars"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "logs-logs-logs",
+        "name": "Logs, Logs, Logs!",
+        "uuid": "9dd9f958-3c64-4afe-9321-4b191dc3a212",
+        "concepts": [
+          "enums"
+        ],
+        "prerequisites": [
+          "switch-statements"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

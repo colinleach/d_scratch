@@ -56,6 +56,7 @@ chars -->|ufcs| ufcs["high-school-sweetheart"]
 style ufcs fill:#0f0
 
 switch-statements -->|enums| enums["logs-logs-logs"]
+style enums fill:#0f0
 
 functions -->|structs| structs["need-for-speed"]
 

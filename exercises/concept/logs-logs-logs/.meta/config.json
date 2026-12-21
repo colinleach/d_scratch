@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "source/logs_logs_logs.d"
+    ],
+    "test": [
+      "source/logs_logs_logs.d"
+    ],
+    "exemplar": [
+      ".meta/exemplar.d"
+    ]
+  },
+  "forked_from": [
+    "csharp/logs-logs-logs"
+  ],
+  "blurb": "Learn about enums by sorting out the levels of log lines."
+}
