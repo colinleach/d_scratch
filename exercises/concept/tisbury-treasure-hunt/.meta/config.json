@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "source/tisbury_treasure_hunt.d"
+    ],
+    "test": [
+      "source/tisbury_treasure_hunt.d"
+    ],
+    "exemplar": [
+      ".meta/exemplar.d"
+    ]
+  },
+  "forked_from": [
+    "julia/tisbury-treasure-hunt"
+  ],
+  "blurb": "Learn about tuples by matching the lists of a treasure hunt."
+}

@@ -91,6 +91,7 @@ style associative-arrays fill:#0f0
 
 string-formatting -->|tuples| tuples["tisbury-treasure-hunt"]
 arrays -->|tuples| tuples["tisbury-treasure-hunt"]
+style tuples fill:#0f0
 
 slices -->|multi-dimensional-arrays| multi-dimensional-arrays["exercism-matrix"]
 

@@ -187,7 +187,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: Built-in associative arrays (`int[string]`), literals, adding, changing and `remove`, `in` returning a pointer or `null`, `.get` with a default, `.keys`, `.values` and `.length`, `foreach` over keys and values, and their unspecified order.
 - **Concept Exercise**: *Gross Store* (`gross-store`, existing story, from `go/gross-store`, as on the Free Pascal track): track units and a customer's bill in associative arrays.
 
-### `tuples`
+### `tuples` ✅
 
 - **Prerequisites**: `string-formatting`, `arrays`
 - **Teaches**: `std.typecons.Tuple` and `tuple`, named fields, comparing tuples, returning several values, and unpacking with `.expand`.

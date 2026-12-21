@@ -313,6 +313,19 @@
           "strings"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "tisbury-treasure-hunt",
+        "name": "Tisbury Treasure Hunt",
+        "uuid": "da6d2a41-7c20-4a72-80b2-bf4df112a470",
+        "concepts": [
+          "tuples"
+        ],
+        "prerequisites": [
+          "string-formatting",
+          "arrays"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
