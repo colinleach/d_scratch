@@ -213,6 +213,20 @@
           "functions"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "wizards-and-warriors-2",
+        "name": "Wizards and Warriors 2",
+        "uuid": "a6c17629-d8eb-4fab-aff5-cf96653f27a2",
+        "concepts": [
+          "overloading"
+        ],
+        "prerequisites": [
+          "structs",
+          "enums",
+          "default-parameters"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

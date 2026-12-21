@@ -137,7 +137,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: `struct` declarations, fields with default values, struct literals and constructors, member functions, `this`, structs as value types copied on assignment and when passed, and `ref` to change a caller's struct.
 - **Concept Exercise**: *Need for Speed* (`need-for-speed`, existing story, from `go/need-for-speed`): create a remote-controlled car and a track, drive the car, and check whether it can finish.
 
-### `overloading`
+### `overloading` ✅
 
 - **Prerequisites**: `structs`, `enums`, `default-parameters`
 - **Teaches**: Overloading functions and member functions by parameter type and number, how a call is resolved, and ambiguity errors.

@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "source/wizards_and_warriors_2.d"
+    ],
+    "test": [
+      "source/wizards_and_warriors_2.d"
+    ],
+    "exemplar": [
+      ".meta/exemplar.d"
+    ]
+  },
+  "forked_from": [
+    "csharp/wizards-and-warriors-2"
+  ],
+  "blurb": "Learn about overloading by describing the world of a role-playing game."
+}

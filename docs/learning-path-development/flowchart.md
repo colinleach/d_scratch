@@ -64,6 +64,7 @@ style structs fill:#0f0
 structs -->|overloading| overloading["wizards-and-warriors-2"]
 enums -->|overloading| overloading["wizards-and-warriors-2"]
 default-parameters -->|overloading| overloading["wizards-and-warriors-2"]
+style overloading fill:#0f0
 
 overloading -->|operator-overloading| operator-overloading["hyperia-forex"]
 
