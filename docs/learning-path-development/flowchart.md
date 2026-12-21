@@ -128,6 +128,7 @@ inheritance -->|interfaces| interfaces["remote-control-competition"]
 style interfaces fill:#0f0
 
 overloading -->|templates| templates["treasure-chest"]
+style templates fill:#0f0
 
 classes -->|immutability| immutability["authentication-system"]
 associative-arrays -->|immutability| immutability["authentication-system"]

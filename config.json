@@ -441,6 +441,18 @@
           "inheritance"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "treasure-chest",
+        "name": "Treasure Chest",
+        "uuid": "d0657296-ea69-41b5-b802-c2108ad26b01",
+        "concepts": [
+          "templates"
+        ],
+        "prerequisites": [
+          "overloading"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

@@ -249,7 +249,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Remote Control Competition* (`remote-control-competition`, existing story, from `csharp/remote-control-competition`): drive different cars on one test track, and rank them.
 - **Note**: Docs only on Free Pascal because of reference counting; D's interfaces have no such problem.
 
-### `templates`
+### `templates` ✅
 
 - **Prerequisites**: `overloading`
 - **Teaches**: Function and struct templates, template parameters and `!`, deduction of template arguments, template constraints with `if`, and `std.traits` in brief.
