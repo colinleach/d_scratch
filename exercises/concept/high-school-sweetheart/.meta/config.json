@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "source/high_school_sweetheart.d"
+    ],
+    "test": [
+      "source/high_school_sweetheart.d"
+    ],
+    "exemplar": [
+      ".meta/exemplar.d"
+    ]
+  },
+  "forked_from": [
+    "julia/high-school-sweetheart"
+  ],
+  "blurb": "Learn about uniform function call syntax by putting the initials of sweethearts between two hearts."
+}

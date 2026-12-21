@@ -119,7 +119,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: Default argument values, which parameters can have them, and how calls leave them out.
 - **Concept Exercise**: *Lilly's Lasagna Leftovers* (`lillys-lasagna-leftovers`, existing story, from `common-lisp/lillys-lasagna-leftovers`, as on the Fortran and Free Pascal tracks): plan oven times and portions with optional arguments.
 
-### `ufcs`
+### `ufcs` ✅
 
 - **Prerequisites**: `functions`, `chars`
 - **Teaches**: Uniform function call syntax: `x.f(y)` calling `f(x, y)`, leaving out empty parentheses, chaining calls into a pipeline, and when a member function takes precedence.
