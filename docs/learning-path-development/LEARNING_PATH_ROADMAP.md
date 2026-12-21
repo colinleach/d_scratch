@@ -280,7 +280,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: `std.random`: `uniform`, `choice`, `randomShuffle`, seeds and `Random` generators.
 - **Concept Exercise**: *Captain's Log* (`captains-log`, existing story, from `julia/captains-log`, as on the Free Pascal track): generate random planets, registry numbers and stardates.
 
-### `dates-times`
+### `dates-times` ✅
 
 - **Prerequisites**: `exceptions`
 - **Teaches**: `std.datetime`: `Date`, `DateTime`, `TimeOfDay` and `SysTime`, `Duration` and `dur`, parsing ISO strings, comparing, and formatting by fields.

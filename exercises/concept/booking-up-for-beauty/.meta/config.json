@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "source/booking_up_for_beauty.d"
+    ],
+    "test": [
+      "source/booking_up_for_beauty.d"
+    ],
+    "exemplar": [
+      ".meta/exemplar.d"
+    ]
+  },
+  "forked_from": [
+    "julia/booking-up-for-beauty"
+  ],
+  "blurb": "Learn about dates and times by scheduling appointments for a beauty salon."
+}

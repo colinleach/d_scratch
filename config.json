@@ -504,6 +504,18 @@
           "ranges"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "booking-up-for-beauty",
+        "name": "Booking up for Beauty",
+        "uuid": "fb2743ea-e9b8-433d-b5b2-0474d5ffd67e",
+        "concepts": [
+          "dates-times"
+        ],
+        "prerequisites": [
+          "exceptions"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
