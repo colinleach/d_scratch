@@ -264,6 +264,18 @@
           "strings"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "hyperinflation-hits-hyperia",
+        "name": "Hyperinflation Hits Hyperia",
+        "uuid": "acb89eb8-9d4e-4944-989e-c773deb55900",
+        "concepts": [
+          "integer-types"
+        ],
+        "prerequisites": [
+          "strings"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

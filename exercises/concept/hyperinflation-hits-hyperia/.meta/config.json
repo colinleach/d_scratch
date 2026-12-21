@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "source/hyperinflation_hits_hyperia.d"
+    ],
+    "test": [
+      "source/hyperinflation_hits_hyperia.d"
+    ],
+    "exemplar": [
+      ".meta/exemplar.d"
+    ]
+  },
+  "forked_from": [
+    "csharp/hyperinflation-hits-hyperia"
+  ],
+  "blurb": "Learn about integer types while coping with very large numbers at a central bank."
+}

@@ -163,7 +163,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Lucky Numbers* (`lucky-numbers`, existing story, from `javascript/lucky-numbers`): turn arrays of digits into numbers, check palindromes, and validate input.
 - **Note**: `ConvException` is mentioned in `about.md`; the exercise validates input without catching exceptions, which come later.
 
-### `integer-types`
+### `integer-types` ✅
 
 - **Prerequisites**: `strings`
 - **Teaches**: `byte`, `short`, `int`, `long` and their unsigned counterparts with their fixed sizes, `size_t`, `.min` and `.max`, silent overflow and wrapping, integer promotion, and `core.checkedint` in brief.

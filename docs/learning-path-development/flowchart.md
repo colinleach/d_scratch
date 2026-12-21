@@ -77,6 +77,7 @@ strings -->|type-conversion| type-conversion["lucky-numbers"]
 style type-conversion fill:#0f0
 
 strings -->|integer-types| integer-types["hyperinflation-hits-hyperia"]
+style integer-types fill:#0f0
 
 conditionals -->|bitwise-operations| bitwise-operations["secrets"]
 
