@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "source/need_for_speed.d"
+    ],
+    "test": [
+      "source/need_for_speed.d"
+    ],
+    "exemplar": [
+      ".meta/exemplar.d"
+    ]
+  },
+  "forked_from": [
+    "go/need-for-speed"
+  ],
+  "blurb": "Learn about structs by racing remote controlled cars."
+}

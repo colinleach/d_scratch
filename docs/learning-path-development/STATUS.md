@@ -31,6 +31,8 @@ It was started on 2026-12-20.
 - `high-school-sweetheart` (`ufcs`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
 - `logs-logs-logs` (`enums`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
   The stub names the enum's members, and the student writes their values, so no `static if` is needed.
+- `need-for-speed` (`structs`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
+  The student writes the fields and the constructor (decided by the user), and the stub gives the method headers.
 - Where an `about.md` differs from the roadmap's **Teaches** list: `toUpper` and `toLower` are imported from `std.uni` and `startsWith` from `std.algorithm.searching` (`std.string` also accepts them, but is not where they are defined), and `isDigit` is in `std.ascii` only.
   `default-parameters` also mentions named arguments, which DMD 2.113 supports.
 
@@ -51,6 +53,7 @@ These were made on 2026-12-20, when the skills were adapted, and are provisional
 - **Parts of a declaration that the exercise teaches** (decided by the user, 2026-12-21, for `lillys-lasagna-leftovers`): the student writes the default values, so the stubs leave them out.
   A test that would then not compile goes inside `static if (__traits(compiles, ...))`, with an `else` branch of `assert(false, "Please give <name> a default value");`.
   This is an exception to the rule of no `static if` above.
+  For `structs` (*Need for Speed*), the user decided that the student writes the fields and the constructors, and the stub gives the method headers; follow the same split for `classes`, `properties` and `interfaces`.
 
 ## The test runner
 

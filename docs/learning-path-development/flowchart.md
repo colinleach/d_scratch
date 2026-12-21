@@ -59,6 +59,7 @@ switch-statements -->|enums| enums["logs-logs-logs"]
 style enums fill:#0f0
 
 functions -->|structs| structs["need-for-speed"]
+style structs fill:#0f0
 
 structs -->|overloading| overloading["wizards-and-warriors-2"]
 enums -->|overloading| overloading["wizards-and-warriors-2"]

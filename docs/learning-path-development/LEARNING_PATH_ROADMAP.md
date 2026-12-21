@@ -131,7 +131,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: Named `enum` types, members and their base values, `.min`, `.max` and `.init`, converting to and from the base type, `final switch`, and `enum` manifest constants.
 - **Concept Exercise**: *Logs, Logs, Logs!* (`logs-logs-logs`, existing story, from `csharp/logs-logs-logs`, as on the Ballerina and Free Pascal tracks): parse log levels into an enum, and convert them to codes.
 
-### `structs`
+### `structs` ✅
 
 - **Prerequisites**: `functions`
 - **Teaches**: `struct` declarations, fields with default values, struct literals and constructors, member functions, `this`, structs as value types copied on assignment and when passed, and `ref` to change a caller's struct.

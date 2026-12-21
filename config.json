@@ -201,6 +201,18 @@
           "switch-statements"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "need-for-speed",
+        "name": "Need for Speed",
+        "uuid": "00bd88bb-04d0-499f-a35c-d6c478f01f28",
+        "concepts": [
+          "structs"
+        ],
+        "prerequisites": [
+          "functions"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
