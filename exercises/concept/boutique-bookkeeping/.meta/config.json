@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "source/boutique_bookkeeping.d"
+    ],
+    "test": [
+      "source/boutique_bookkeeping.d"
+    ],
+    "exemplar": [
+      ".meta/exemplar.d"
+    ]
+  },
+  "forked_from": [
+    "factor/boutique-bookkeeping"
+  ],
+  "blurb": "Learn about ranges by keeping the books of a fashion boutique."
+}

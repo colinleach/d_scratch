@@ -205,7 +205,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: Function pointers and delegates, function literals and lambdas (`x => x * 2`), closures capturing local variables, and passing and returning functions.
 - **Concept Exercise**: *Cheese Club* (`cheese-club`, existing story, from `julia/cheese-club`, adapted as on the Scheme, Ballerina and Free Pascal tracks): classify customers and cheeses with functions passed as arguments.
 
-### `ranges`
+### `ranges` ✅
 
 - **Prerequisites**: `higher-order-functions`, `structs`, `ufcs`, `string-formatting`
 - **Teaches**: Ranges as an idea (`empty`, `front`, `popFront`), lazy evaluation, `std.algorithm`'s `map`, `filter`, `sort`, `count`, `sum`, `minElement` and `canFind`, `std.range`'s `iota`, `.array` to make an array, and pipelines with UFCS.

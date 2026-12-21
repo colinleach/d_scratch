@@ -351,6 +351,21 @@
           "multi-dimensional-arrays"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "boutique-bookkeeping",
+        "name": "Boutique Bookkeeping",
+        "uuid": "11dcc2ee-912f-4e3b-adaf-1b006eed6384",
+        "concepts": [
+          "ranges"
+        ],
+        "prerequisites": [
+          "higher-order-functions",
+          "structs",
+          "ufcs",
+          "string-formatting"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

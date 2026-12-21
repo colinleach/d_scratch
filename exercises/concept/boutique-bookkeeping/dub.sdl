@@ -1,0 +1,2 @@
+name "boutique-bookkeeping"
+buildRequirements "disallowDeprecations"

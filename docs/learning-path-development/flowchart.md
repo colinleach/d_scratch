@@ -104,6 +104,7 @@ higher-order-functions -->|ranges| ranges["boutique-bookkeeping"]
 structs -->|ranges| ranges["boutique-bookkeeping"]
 ufcs -->|ranges| ranges["boutique-bookkeeping"]
 string-formatting -->|ranges| ranges["boutique-bookkeeping"]
+style ranges fill:#0f0
 
 string-formatting -->|nullable| nullable["name-badges"]
 structs -->|nullable| nullable["name-badges"]
