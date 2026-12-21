@@ -156,7 +156,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: `std.format`'s `format`, format specifiers (`%s`, `%d`, `%f` with width and precision, `%,d`), `std.conv.text`, and `writefln` in brief.
 - **Concept Exercise**: *Party Robot* (`party-robot`, existing story, from `go/party-robot`): welcome guests and give directions with formatted strings.
 
-### `type-conversion`
+### `type-conversion` ✅
 
 - **Prerequisites**: `arrays`, `strings`
 - **Teaches**: `std.conv.to` between numbers and strings, implicit conversions and their limits, `cast`, and checking input with `std.string.isNumeric`.

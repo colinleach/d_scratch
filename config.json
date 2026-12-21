@@ -251,6 +251,19 @@
           "strings"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "lucky-numbers",
+        "name": "Lucky Numbers",
+        "uuid": "f6071911-9632-4a16-8073-fd1771ebd853",
+        "concepts": [
+          "type-conversion"
+        ],
+        "prerequisites": [
+          "arrays",
+          "strings"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

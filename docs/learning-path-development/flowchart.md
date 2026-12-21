@@ -74,6 +74,7 @@ style string-formatting fill:#0f0
 
 arrays -->|type-conversion| type-conversion["lucky-numbers"]
 strings -->|type-conversion| type-conversion["lucky-numbers"]
+style type-conversion fill:#0f0
 
 strings -->|integer-types| integer-types["hyperinflation-hits-hyperia"]
 

@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "source/lucky_numbers.d"
+    ],
+    "test": [
+      "source/lucky_numbers.d"
+    ],
+    "exemplar": [
+      ".meta/exemplar.d"
+    ]
+  },
+  "forked_from": [
+    "javascript/lucky-numbers"
+  ],
+  "blurb": "Learn about type conversion by building number games."
+}
