@@ -211,7 +211,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: Ranges as an idea (`empty`, `front`, `popFront`), lazy evaluation, `std.algorithm`'s `map`, `filter`, `sort`, `count`, `sum`, `minElement` and `canFind`, `std.range`'s `iota`, `.array` to make an array, and pipelines with UFCS.
 - **Concept Exercise**: *Boutique Bookkeeping* (`boutique-bookkeeping`, existing story, from `factor/boutique-bookkeeping`): sort, filter, count, find the cheapest and total an inventory, and format price tags.
 
-### `nullable`
+### `nullable` ✅
 
 - **Prerequisites**: `string-formatting`, `structs`
 - **Teaches**: `std.typecons.Nullable`, `isNull`, `get` and `get` with a default, `nullify`, and when `null` itself applies (class references, arrays and pointers).

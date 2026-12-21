@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "source/name_badges.d"
+    ],
+    "test": [
+      "source/name_badges.d"
+    ],
+    "exemplar": [
+      ".meta/exemplar.d"
+    ]
+  },
+  "forked_from": [
+    "julia/name-badges"
+  ],
+  "blurb": "Learn about nullable values by printing name badges."
+}

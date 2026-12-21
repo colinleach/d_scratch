@@ -108,6 +108,7 @@ style ranges fill:#0f0
 
 string-formatting -->|nullable| nullable["name-badges"]
 structs -->|nullable| nullable["name-badges"]
+style nullable fill:#0f0
 
 string-formatting -->|exceptions| exceptions["calculator-conundrum"]
 switch-statements -->|exceptions| exceptions["calculator-conundrum"]

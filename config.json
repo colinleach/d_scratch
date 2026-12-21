@@ -366,6 +366,19 @@
           "string-formatting"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "name-badges",
+        "name": "Name Badges",
+        "uuid": "f163e624-4a54-4a87-b743-df90a5ab79e6",
+        "concepts": [
+          "nullable"
+        ],
+        "prerequisites": [
+          "string-formatting",
+          "structs"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
