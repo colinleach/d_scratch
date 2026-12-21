@@ -3,6 +3,7 @@
 ## General
 
 - The book *Programming in D* has a chapter about [associative arrays][ref-book-aa].
+- The [Functions concept][concept-functions] describes `ref` and `const` parameters.
 
 ## 1. Store the units of measurement
 
@@ -34,5 +35,6 @@
 
 - Take an array of the keys, then sort it with [`sort`][ref-phobos-sort].
 
+[concept-functions]: https://exercism.org/tracks/d/concepts/functions
 [ref-book-aa]: https://ddili.org/ders/d.en/aa.html
 [ref-phobos-sort]: https://dlang.org/phobos/std_algorithm_sorting.html#sort

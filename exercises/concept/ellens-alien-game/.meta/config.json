@@ -16,5 +16,6 @@
   "forked_from": [
     "cpp/ellens-alien-game"
   ],
+  "icon": "character-study",
   "blurb": "Learn about classes by programming the aliens of a game."
 }

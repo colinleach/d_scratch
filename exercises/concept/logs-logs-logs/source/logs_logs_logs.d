@@ -41,25 +41,25 @@ unittest
     // Task 1: Give the log levels their numbers
 
     // The number of unknown
-    assert(LogLevel.unknown == 0, "Please give the log levels their numbers");
+    assert(LogLevel.unknown == 0, "Please give unknown the number 0");
 
     // The number of trace
-    assert(LogLevel.trace == 1, "Please give the log levels their numbers");
+    assert(LogLevel.trace == 1, "Please give trace the number 1");
 
     // The number of debug
-    assert(LogLevel.debug_ == 2, "Please give the log levels their numbers");
+    assert(LogLevel.debug_ == 2, "Please give debug_ the number 2");
 
     // The number of info
-    assert(LogLevel.info == 4, "Please give the log levels their numbers");
+    assert(LogLevel.info == 4, "Please give info the number 4");
 
     // The number of warning
-    assert(LogLevel.warning == 5, "Please give the log levels their numbers");
+    assert(LogLevel.warning == 5, "Please give warning the number 5");
 
     // The number of error
-    assert(LogLevel.error == 6, "Please give the log levels their numbers");
+    assert(LogLevel.error == 6, "Please give error the number 6");
 
     // The number of fatal
-    assert(LogLevel.fatal == 42, "Please give the log levels their numbers");
+    assert(LogLevel.fatal == 42, "Please give fatal the number 42");
 }
 
 unittest

@@ -99,7 +99,7 @@ D has an attribute, [`@property`][ref-spec-property], that marks a function as a
 
 It was once needed to use a function without parentheses, but a function that takes no arguments can now always be called this way, and a function that takes one can be assigned to, so `@property` makes little difference.
 You will see it in older code, and in documentation.
-Using the same style as the standard library, this syllabus leaves it out.
+Much of the standard library still uses it, but this syllabus leaves it out.
 
 ## Properties of structs
 

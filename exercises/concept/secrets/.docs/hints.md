@@ -3,6 +3,7 @@
 ## General
 
 - The book *Programming in D* has a chapter about [bit operations][ref-book-bits].
+- The [Numbers concept][concept-numbers] describes the operators for comparing the result.
 
 ## 1. Shift back the bits
 
@@ -25,4 +26,5 @@
 - Make a mask with only that bit set.
 - Compare the result with 0.
 
+[concept-numbers]: https://exercism.org/tracks/d/concepts/numbers
 [ref-book-bits]: https://ddili.org/ders/d.en/bit_operations.html

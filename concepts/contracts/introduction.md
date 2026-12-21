@@ -1,7 +1,5 @@
 # Introduction
 
-## Contracts
-
 A *contract* states what a function needs from its caller, and what it promises in return.
 D checks contracts while the program runs, and a broken one stops it with an `AssertError`.
 An `AssertError` is an `Error`, not an `Exception`: it reports a bug, as the [Exceptions concept][concept-exceptions] explains.
@@ -24,7 +22,28 @@ out (result; result <= x)
 The text after the comma is an optional message.
 In `out (result; ...)`, `result` is a name for the value that is returned.
 
-Constructors and other member functions of a [struct][concept-structs] can have contracts too.
+A function can have several contracts, one after another.
+Constructors and other member functions of a [struct][concept-structs] can have them too, and can use its fields:
+
+```d
+struct Jar
+{
+    int size;
+
+    this(int size)
+    in (size > 0)
+    {
+        this.size = size;
+    }
+
+    int room(int sweets)
+    in (sweets >= 0)
+    in (sweets <= size)
+    {
+        return size - sweets;
+    }
+}
+```
 
 ## `invariant`
 

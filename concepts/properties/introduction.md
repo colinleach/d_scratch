@@ -1,7 +1,5 @@
 # Introduction
 
-## Properties
-
 A *property* is a member function that is used like a field: without parentheses to read it, and with `=` to set it.
 It lets a class keep its data private, and still be simple to use:
 
@@ -30,8 +28,11 @@ car.speed       // => 10, calls speed()
 ```
 
 The function with no parameters is the *getter*, and the one with a parameter is the *setter*.
+Two functions can have the same name when their parameters differ.
 The `const` after the parameters of the getter promises that it does not change the object.
 The private field usually has the name of the property, with an underscore in front.
+
+A property is not quite a field: `car.speed += 5` does not compile, so write `car.speed = car.speed + 5`.
 
 ## Validating
 

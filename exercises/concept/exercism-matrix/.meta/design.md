@@ -21,7 +21,7 @@ Teach the `multi-dimensional-arrays` concept: arrays of arrays as grids.
 
 ## Prerequisites
 
-- `slices`, and through it `arrays`, `loops` and the earlier concepts.
+- `slices`, and `functions`, for `const` parameters, and through them the earlier concepts.
 
 ## Notes for maintainers
 

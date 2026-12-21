@@ -5,7 +5,7 @@ Each car has its own speed and battery drain.
 
 The file declares the structs `Car` and `Track`, and the headers of the functions.
 The fields of the structs, and the constructor of `Car`, are for you to write.
-The tests check for them with `static if`, and stop with a message such as `Please add the fields and the constructor of Car` while they are missing.
+Until you have written them, the tests stop with a message such as `Please add the field distance to Track`.
 
 ## 1. Create a remote controlled car
 

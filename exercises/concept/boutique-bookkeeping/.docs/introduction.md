@@ -2,8 +2,6 @@
 
 ## Ranges
 
-### Ranges
-
 A *range* is a sequence of values that are read one at a time, from the front.
 An array is a range, and the standard library has many functions that work on ranges of any kind.
 
@@ -35,14 +33,25 @@ numbers.sum                // => 17
 numbers.minElement         // => 1
 ```
 
+With a function, `minElement` compares the results of the function, but gives the element itself:
+
+```d
+import std.math : abs;
+
+numbers.minElement!(x => abs(x - 7)) // => 8, the nearest to 7
+```
+
 ### Sorting
 
 `sort` changes the array that it is given, so sort a `.dup` of an array that must stay as it is.
+The result of `sort` is not itself an array, so sort the copy in a statement of its own, and then use the copy.
 Without a `!`, it sorts from the smallest.
 Otherwise it takes a function of two values, which tells whether the first one belongs before the second:
 
 ```d
 int[] copy = numbers.dup;
+
+copy.sort();                 // copy is [1, 3, 5, 8]
 copy.sort!((a, b) => a > b); // copy is [8, 5, 3, 1]
 ```
 
@@ -71,3 +80,6 @@ int[] squares = iota(1, 6).map!(x => x * x).array; // [1, 4, 9, 16, 25]
 ```
 
 `iota(1, 6)` is a range of the numbers from 1 up to, but not including, 6.
+
+The elements of a `const` array are `const` too, so `.array` can give a `const(int)[]`, which is not an `int[]`.
+When a function has a `const` array, and you need an array that can be changed, start from its `.dup`.

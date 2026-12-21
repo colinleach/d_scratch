@@ -28,7 +28,8 @@ The bitwise operators work on each position of the bits separately:
 | `>>`     | bits moved right, the sign is kept | `0b1100 >> 1`     | `0b0110`   |
 | `>>>`    | bits moved right, zeros come in    | `-16 >>> 28`      | `15`       |
 
-Each of `&`, `|`, `^`, `<<` and `>>` has an assignment form, such as `x |= mask`.
+On a `uint`, which has no sign, `>>` and `>>>` give the same result.
+Each of `&`, `|`, `^`, `<<`, `>>` and `>>>` has an assignment form, such as `x |= mask`.
 
 ## Single bits
 
@@ -38,10 +39,11 @@ Bit 0 is the rightmost one.
 ```d
 int flags = 0;
 
-flags |= 1 << 3;            // set bit 3
+flags |= 1 << 3;            // set bit 3: flags is now 8
 (flags & (1 << 3)) != 0     // => true, bit 3 is set
-flags ^= 1 << 3;            // flip bit 3
-flags &= ~(1 << 3);         // clear bit 3
+flags ^= 1 << 3;            // flip bit 3: flags is now 0
+flags ^= 1 << 3;            // flip it again: flags is now 8
+flags &= ~(1 << 3);         // clear bit 3: flags is now 0
 ```
 
 Keep the parentheses when you compare the result of `&`.

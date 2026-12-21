@@ -6,7 +6,7 @@ struct Harness
 
     this(int rating)
     {
-        assert(false, "Please implement the constructor function");
+        assert(false, "Please implement the constructor");
     }
 
     int limit()
@@ -123,6 +123,10 @@ unittest
     // The rating cannot reach zero
     assertThrown!AssertError(harness.derate(1),
         "a rating of zero is allowed to remain");
+
+    // A negative amount is refused
+    assertThrown!AssertError(Harness(120).derate(-1),
+        "derate accepts a negative amount");
 
     Harness other = Harness(10);
 

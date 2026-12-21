@@ -56,7 +56,7 @@ struct Car
 
     void drive()
     {
-        battery -= speed;
+        battery -= speed; // a faster car uses more battery
     }
 }
 ```
@@ -118,7 +118,7 @@ b.speed = 99;
 a.speed // => 10, as b is a copy
 ```
 
-This differs from a class, which the [Classes concept][concept-classes] describes, and from an array, which shares its elements.
+This differs from a class, which the [Classes concept][concept-classes] describes, and from a dynamic array, which shares its elements.
 It applies to a function's parameter as well:
 
 ```d
@@ -141,6 +141,9 @@ Or return the new struct, and assign it.
 
 Two structs of one type can be compared with `==`, which is true when every field is equal.
 
+A [pointer][concept-pointers] can also refer to a struct, though a `ref` parameter is usually enough.
+
 [concept-classes]: https://exercism.org/tracks/d/concepts/classes
 [concept-functions]: https://exercism.org/tracks/d/concepts/functions
+[concept-pointers]: https://exercism.org/tracks/d/concepts/pointers
 [ref-spec-struct]: https://dlang.org/spec/struct.html

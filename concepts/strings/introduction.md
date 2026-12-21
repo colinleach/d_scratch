@@ -24,6 +24,9 @@ word.length // => 5
 word[0]     // => 'h', a single char, not a string
 ```
 
+A `char` is written between single quotes, so compare it with another `char`: `word[0] == 'h'` is true.
+Comparing it with a string, as in `word[0] == "h"`, is a compile error.
+
 A *slice* `s[a .. b]` is the part of a string from index `a` up to, but not including, index `b`.
 The result is a `string`.
 Inside the brackets, `$` stands for the length of the string:
@@ -73,6 +76,19 @@ startsWith("hello", "he") // => true
 - `startsWith` tests whether the first string begins with the second.
 
 None of these changes the string that it is given, so use the result.
+
+## Printing a value
+
+`writeln`, from `std.stdio`, prints its arguments and ends the line, which helps to find a mistake:
+
+```d
+import std.stdio : writeln;
+
+writeln("The word is ", word); // prints: The word is hello
+```
+
+You can use it inside any function while you work on it.
+What it prints appears with the messages from the tests.
 
 The numbers that `.length` and `indexOf` give are not of type `int`, but of larger integer types.
 To keep one in a variable, declare the variable with `auto`, since `int` is a compile error here:

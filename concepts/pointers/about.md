@@ -30,13 +30,18 @@ nothing is null // => true
 
 Reading `*nothing` crashes the program, with a segmentation fault on Linux.
 Test a pointer that may be `null`, with `is null`, before using it.
-The `in` operator of the [Associative Arrays concept][concept-associative-arrays] gives a pointer, which is null when the key is not found:
+The `in` operator of the [Associative Arrays concept][concept-associative-arrays] gives a pointer, which is null when the key is not found.
+A declaration can stand in the condition of an `if`, and the block runs only when the pointer is not `null`:
 
 ```d
+int[string] counts = ["a": 1];
+
 if (int* value = "a" in counts)
 {
     *value += 1; // changes the entry in the array
 }
+
+counts["a"] // => 2
 ```
 
 ## Pointers to structs
@@ -56,7 +61,7 @@ p.speed = 9;
 car.speed // => 9
 ```
 
-`new` makes a value on the garbage collector's memory, and gives a pointer to it:
+`new` with a number type or a struct makes a value on the garbage collector's memory, and gives a pointer to it:
 
 ```d
 int* number = new int;
@@ -78,7 +83,8 @@ Other tools do what pointers do in C:
 - to share an object, use a class, from the [Classes concept][concept-classes];
 - to say that a value may be missing, use [`Nullable`][concept-nullable].
 
-All of these are checked by the compiler, or at run time, where pointers are not.
+`ref`, slices and `Nullable` are checked by the compiler, or at run time, where pointers are not.
+A class reference can still be `null`, and using it then crashes in the same way.
 
 ## Arithmetic
 

@@ -4,8 +4,8 @@
 
 ### Converting between types
 
-The compiler converts some values by itself, such as an `int` to a `long` or to a `double`, where nothing important can be lost.
-Other conversions have to be asked for, with `cast` or with `to`.
+The compiler converts some values by itself, such as an `int` to a `long` or to a `double`.
+Conversions such as `long` to `int`, or `double` to `int`, have to be asked for, with `cast` or with `to`.
 
 ### `cast`
 
@@ -13,7 +13,7 @@ Other conversions have to be asked for, with `cast` or with `to`.
 
 ```d
 cast(int) 2.9   // => 2, the fractional part is dropped
-cast(ubyte) 300 // => 44, a ubyte only goes up to 255
+cast(ubyte) 300 // => 44, which is 300 - 256, as a ubyte only goes up to 255
 ```
 
 ### `to`

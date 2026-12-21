@@ -1,7 +1,5 @@
 # Introduction
 
-## Integer types
-
 D has integer types of fixed sizes, the same on every machine:
 
 | Type     | Size    | Values                                |
@@ -33,7 +31,7 @@ int.max + 1 // => -2147483648
 ```
 
 The module `core.checkedint` has functions that report an overflow, by setting a `bool` that you give them.
-`adds`, `subs` and `muls` add, subtract and multiply signed numbers:
+`adds`, `subs` and `muls` add, subtract and multiply signed numbers, either two `int` values or two `long` values:
 
 ```d
 import core.checkedint : adds;
@@ -76,5 +74,7 @@ uint one = 1;
 
 negative < one // => false
 ```
+
+The same happens in an assignment, without any error: `uint u = negative;` gives `u` the value 4294967295.
 
 Check for a negative value before comparing it with an unsigned one.

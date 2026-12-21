@@ -42,9 +42,21 @@ Complete the `findId` function, which takes a `const Employee[]`, `employees`, a
 It returns, as a `Nullable!int`, the ID of the employee with that name.
 It returns an empty value if there is no such employee, or if the employee has no ID.
 
+```d
+Employee[] staff = [Employee("Kate", Nullable!int(67)), Employee("Robert")];
+findId(staff, "Kate").get      // => 67
+findId(staff, "Robert").isNull // => true
+```
+
 ## 5. Add up the salaries of those with no ID
 
 Complete the `salariesWithoutId` function, which takes a `const Employee[]`, `employees`, and returns, as an `int`, the total salary of those who have no ID.
+
+```d
+Employee kate = Employee("Kate", Nullable!int(67), Nullable!string("Sales"), 90);
+Employee robert = Employee("Robert", Nullable!int.init, Nullable!string("Sales"), 50);
+salariesWithoutId([kate, robert]) // => 50
+```
 
 ## 6. Revoke an ID
 

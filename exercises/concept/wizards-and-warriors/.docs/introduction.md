@@ -2,8 +2,6 @@
 
 ## Inheritance
 
-### Inheritance
-
 A [class][concept-classes] can be built on another one.
 The new class, the *subclass*, has all the fields and methods of the *base class*, and can add its own.
 It is written with a colon:
@@ -38,9 +36,10 @@ class Dog : Animal
 }
 ```
 
-A `protected` member can be used by the class and its subclasses.
+A `protected` member can be used by the class and its subclasses, and, like a `private` one, by any code in the same file.
 
-Constructors are not inherited, so a subclass writes its own, and calls the base one with `super(...)`.
+Constructors are not inherited.
+When the constructor of the base class needs arguments, a subclass writes its own, and calls the base one with `super(...)`.
 
 ### Overriding
 
@@ -69,7 +68,8 @@ abstract class Shape
 ### Casting down
 
 `cast` turns a reference of the base type into one of a subclass.
-It gives `null` if the object is not of that class, so it is also the way to ask what an object is:
+It gives `null` if the object is not of that class, so it is also the way to ask what an object is.
+An `if` can declare a variable for the result, and its condition is true when the reference is not `null`:
 
 ```d
 if (auto dog = cast(Dog) pet)

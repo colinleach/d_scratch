@@ -5,7 +5,7 @@ You are building the error handling for a simple calculator of whole numbers.
 ## 1. Calculate
 
 Complete the `calculate` function, which takes two `int` values, `first` and `second`, and a `string`, `operation`.
-It returns, as a `string`, the whole sum, such as `"16 + 51 = 67"`.
+It returns, as a `string`, the whole calculation, such as `"16 + 51 = 67"`.
 
 The operations are `"+"`, `"*"` and `"/"`.
 
@@ -30,6 +30,7 @@ calculate(100, 10, "-") // throws an Exception: "Unknown operation: -"
 ## 3. Refuse to divide by zero
 
 Dividing a whole number by zero crashes a D program, without any exception.
+If the check is missing, the tests end with only a line such as `Program exited with code -8`.
 So `calculate` must check first, and throw an `Exception` with the message `"Division by zero is not allowed"`.
 
 ```d
@@ -46,16 +47,19 @@ It never throws.
 report(1, 0, "/") // => "Error: Division by zero is not allowed"
 ```
 
-## 5. Count the attempts
+## 5. Count the failures
 
-The calculator keeps count of how often it is used, whether or not the calculation works.
+The calculator keeps count of the calculations that fail.
 
-Complete the `countedCalculate` function, which takes the same parameters as `calculate`, and then `ref int attempts`.
-It adds 1 to `attempts`, and returns what `calculate` returns.
-An exception from `calculate` is not caught: the caller receives it, and the attempt is still counted.
+Complete the `countedCalculate` function, which takes the same parameters as `calculate`, and then `ref int failures`.
+It returns what `calculate` returns.
+If `calculate` throws, it adds 1 to `failures`, and the caller still receives the exception.
+Use a scope guard for this.
 
 ```d
-int attempts = 0;
-countedCalculate(2, 3, "*", attempts) // => "2 * 3 = 6"
-attempts                              // => 1
+int failures = 0;
+countedCalculate(2, 3, "*", failures) // => "2 * 3 = 6"
+failures                              // => 0
+countedCalculate(2, 0, "/", failures) // throws an Exception
+failures                              // => 1
 ```

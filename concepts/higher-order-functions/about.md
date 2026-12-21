@@ -67,7 +67,7 @@ Note the semicolon after the closing brace: it ends the declaration of `product`
 
 ## Delegates and closures
 
-A lambda can use variables of the function around it, which a plain function cannot.
+A lambda can use variables of the function around it, as a nested function can, but a function declared at the top level cannot.
 It then keeps those variables alive for as long as it lives, as a *closure*:
 
 ```d
@@ -89,7 +89,7 @@ The type of such a function is a [`delegate`][ref-spec-delegates], written `Retu
 
 - A lambda that does not use the variables of its surroundings can be either a function pointer or a delegate, as the type that it is assigned to says.
 - A lambda that does use them is only a delegate, and cannot be given to a parameter that expects a function pointer.
-- A function pointer, such as `&twice`, cannot be given to a parameter that expects a delegate.
+- A function pointer, such as `&twice`, cannot be given to a parameter that expects a delegate: write a lambda that calls it, `x => twice(x)`, instead.
 
 A parameter that should accept both kinds is written with a template, as the standard library functions that take functions are, and the [Templates concept][concept-templates] covers that.
 

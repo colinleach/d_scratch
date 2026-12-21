@@ -72,7 +72,8 @@ unittest
     }
     else
     {
-        assert(false, "Please write the Warrior class, with its constructor and methods");
+        assert(false, "Please write the Warrior class, with its constructor and methods "
+            ~ "(a class that leaves out an abstract method cannot be made with new)");
     }
 }
 
@@ -116,12 +117,16 @@ unittest
         // Strong with a spell ready
         assert(merlin.damagePoints(ogg) == 12);
 
+        // A vulnerable target makes no difference to a wizard
+        assert(merlin.damagePoints(new Wizard("Morgan")) == 12);
+
         // A warrior hits less hard then
         assert(ogg.damagePoints(merlin) == 6);
     }
     else
     {
-        assert(false, "Please write the Wizard class, with its constructor and methods");
+        assert(false, "Please write the Wizard class, with its constructor and methods "
+            ~ "(a class that leaves out an abstract method cannot be made with new)");
     }
 }
 

@@ -2,8 +2,6 @@
 
 ## Exceptions
 
-### Exceptions
-
 An *exception* is how D reports that something went wrong.
 A function that cannot do what it was asked stops, and the exception travels back through its callers until some code handles it.
 If no code does, the program ends with a message.
@@ -67,3 +65,10 @@ void process(ref int count)
 ```
 
 There are also `scope(success)`, which runs only when the block ends normally, and `scope(failure)`, only when it ends with an exception.
+
+### Exceptions in tests
+
+The tests use two functions from `std.exception`:
+
+- `assertThrown!Exception(f(x))` checks that the call throws an `Exception`, and otherwise fails with the message `assertThrown failed: No Exception was thrown.`
+- `collectExceptionMsg(f(x))` catches the exception, and gives its message.

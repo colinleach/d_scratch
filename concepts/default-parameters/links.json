@@ -4,8 +4,8 @@
     "description": "Function default arguments, in the D Language Specification"
   },
   {
-    "url": "https://ddili.org/ders/d.en/function_parameters.html",
-    "description": "Function parameters, in Programming in D"
+    "url": "https://ddili.org/ders/d.en/parameter_flexibility.html",
+    "description": "Variable number of parameters, in Programming in D"
   },
   {
     "url": "https://tour.dlang.org/tour/en/basics/functions",

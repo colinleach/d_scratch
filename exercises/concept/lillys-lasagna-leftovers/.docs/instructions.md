@@ -7,7 +7,7 @@ But first, Lilly has some ideas for making the lasagna functions easier to use.
 The functions in the file are declared without any default values.
 Writing the bodies of the functions, and adding the defaults to their declarations, is your job.
 If a default is missing, the tests stop with a message such as `Please give minutesPerLayer a default value`.
-The `static if` blocks in the tests do this: they check whether a call that leaves out an argument would compile.
+The tests check for each default before they call the function without that argument.
 
 ## 1. Allow changing the preparation time
 
@@ -30,7 +30,7 @@ preparationTime(10)     // => 190
 Lilly's family always cooked their lasagna for 337 minutes, but other aliens like their lasagna cooked for longer or shorter times.
 
 Complete the `remainingMinutesInOven` function, which takes one parameter, `cookingStyle`, with a default of `"normal"`.
-It is a `string`, a value that holds text, and strings can be compared with `==`, like numbers.
+It is a `string`.
 
 The function returns, as an `int`, the minutes in the oven:
 

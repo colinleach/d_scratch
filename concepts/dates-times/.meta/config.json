@@ -1,5 +1,5 @@
 {
-  "blurb": "Dates and times: std.datetime with Date, DateTime, TimeOfDay and SysTime, durations with dur, parsing ISO strings, comparing and doing arithmetic on dates.",
+  "blurb": "Dates and times: std.datetime with Date and DateTime, durations, parsing ISO strings, comparing and doing arithmetic on dates.",
   "authors": [
     "colinleach"
   ],

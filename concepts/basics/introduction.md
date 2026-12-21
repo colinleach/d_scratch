@@ -104,6 +104,7 @@ You do not need to change the tests, but you can read them to see what each func
 A test such as `assert(perimeter(3) == 12);` checks that `perimeter(3)` gives 12.
 `==` tests whether two values are equal, while `=` assigns a value.
 The tests stop at the first failure.
+The message gives the line number of the `assert` that failed, such as 12 in `source/geometry.d(12): unittest failure`, and the comment above that line says what it checks.
 No test runs until the whole file compiles, so fix any compiler errors first, starting with the first one.
 
 To start with, the body of each function is a placeholder:

@@ -3,6 +3,7 @@
 ## General
 
 - The book *Programming in D* has a chapter about [classes][ref-book-class].
+- The [Structs concept][concept-structs] describes constructors and `this`, which work in the same way in a class.
 
 ## 1. Create the Alien class
 
@@ -30,4 +31,5 @@
 
 - The array holds references, so hitting an element changes the caller's alien.
 
+[concept-structs]: https://exercism.org/tracks/d/concepts/structs
 [ref-book-class]: https://ddili.org/ders/d.en/class.html

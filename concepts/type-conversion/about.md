@@ -6,7 +6,8 @@ D has three tools for this: conversions that the compiler makes by itself, `cast
 ## Conversions the compiler makes
 
 The compiler converts without being asked from a smaller integer type to a larger one, such as an `int` to a `long`, and from any integer to a `double`, though a very large integer may lose its last digits when it becomes a `double`.
-It refuses the rest, since information could be lost:
+It refuses many conversions that could lose information, such as `long` to `int` or `double` to `int`.
+It does not refuse all of them: a negative `int` becomes a huge `uint`, and a `double` becomes a less precise `float`, without any error:
 
 ```d
 int small = 5;
@@ -87,6 +88,8 @@ isNumeric("abc")  // => false
 isNumeric("")     // => false
 ```
 
+It only looks at the form of the string, and does not promise that a conversion will work.
+It accepts the suffixes that a number can have in D code, as in `"12L"` and `"5f"`, which `to!double` does not, and it is false for `"1e5"`, which `to!double` accepts.
 It is also true for a string like `"1.5"`, which `to!int` cannot convert, so use `to!double` for such a string, or check the string with a loop over its characters, as the [Chars concept][concept-chars] describes.
 
 ## Arrays of digits

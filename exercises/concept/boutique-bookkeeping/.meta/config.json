@@ -16,5 +16,6 @@
   "forked_from": [
     "factor/boutique-bookkeeping"
   ],
+  "icon": "boutique-inventory",
   "blurb": "Learn about ranges by keeping the books of a fashion boutique."
 }

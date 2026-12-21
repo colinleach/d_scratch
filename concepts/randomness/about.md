@@ -46,7 +46,9 @@ int a = uniform(0, 100, rng);
 ```
 
 The same seed always gives the same sequence of numbers, which is called *pseudo-random*.
-That makes a calculation that uses a seeded generator repeatable, which is what a test needs:
+Declare a parameter `ref` when you pass a generator to a function of your own: a `Random` is a struct, so an ordinary parameter is a copy, and every call then gives the same numbers.
+
+The repeated sequence makes a calculation that uses a seeded generator repeatable, which is what a test needs:
 
 ```d
 Random first = Random(42);

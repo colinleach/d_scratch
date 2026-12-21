@@ -20,7 +20,7 @@ Teach the `type-conversion` concept: moving values between strings and numbers.
 
 ## Prerequisites
 
-- `arrays` and `strings`, and through them the earlier concepts.
+- `functions`, for `const` parameters, and through it `arrays`, `strings` and the earlier concepts.
 
 ## Notes for maintainers
 

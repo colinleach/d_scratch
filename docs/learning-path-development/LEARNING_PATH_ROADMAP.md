@@ -109,7 +109,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 
 ### `functions` ✅
 
-- **Prerequisites**: `arrays`
+- **Prerequisites**: `arrays`, `strings`
 - **Teaches**: `void` functions, parameter storage classes `ref`, `out`, `in` and `const`, how arrays and slices are passed, nested functions, and early `return`.
 - **Concept Exercise**: *Lasagna Master* (`lasagna-master`, existing story, from `go/lasagna-master`): estimate preparation time, quantities and scaling for a recipe, returning several values through `out` parameters.
 
@@ -158,7 +158,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 
 ### `type-conversion` ✅
 
-- **Prerequisites**: `arrays`, `strings`
+- **Prerequisites**: `functions`
 - **Teaches**: `std.conv.to` between numbers and strings, implicit conversions and their limits, `cast`, and checking input with `std.string.isNumeric`.
 - **Concept Exercise**: *Lucky Numbers* (`lucky-numbers`, existing story, from `javascript/lucky-numbers`): turn arrays of digits into numbers, check palindromes, and validate input.
 - **Note**: `ConvException` is mentioned in `about.md`; the exercise validates input without catching exceptions, which come later.
@@ -183,7 +183,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 
 ### `associative-arrays` ✅
 
-- **Prerequisites**: `loops`, `strings`
+- **Prerequisites**: `functions`
 - **Teaches**: Built-in associative arrays (`int[string]`), literals, adding, changing and `remove`, `in` returning a pointer or `null`, `.get` with a default, `.keys`, `.values` and `.length`, `foreach` over keys and values, and their unspecified order.
 - **Concept Exercise**: *Gross Store* (`gross-store`, existing story, from `go/gross-store`, as on the Free Pascal track): track units and a customer's bill in associative arrays.
 
@@ -195,13 +195,13 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 
 ### `multi-dimensional-arrays` ✅
 
-- **Prerequisites**: `slices`
+- **Prerequisites**: `slices`, `functions`
 - **Teaches**: Arrays of arrays, jagged and rectangular, static two-dimensional arrays, allocating with `new int[][](rows, cols)`, nested `foreach`, and copying deeply.
 - **Concept Exercise**: *Exercism Matrix* (`exercism-matrix`, existing story, from `julia/exercism-matrix`, as on the Fortran and Free Pascal tracks): build and transform a pixel logo.
 
 ### `higher-order-functions` ✅
 
-- **Prerequisites**: `functions`, `multi-dimensional-arrays`
+- **Prerequisites**: `multi-dimensional-arrays`
 - **Teaches**: Function pointers and delegates, function literals and lambdas (`x => x * 2`), closures capturing local variables, and passing and returning functions.
 - **Concept Exercise**: *Cheese Club* (`cheese-club`, existing story, from `julia/cheese-club`, adapted as on the Scheme, Ballerina and Free Pascal tracks): classify customers and cheeses with functions passed as arguments.
 
@@ -219,7 +219,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 
 ### `exceptions` ✅
 
-- **Prerequisites**: `string-formatting`, `switch-statements`
+- **Prerequisites**: `functions`, `string-formatting`, `switch-statements`
 - **Teaches**: `throw new Exception(...)`, `try`, `catch` and `finally`, `Exception` beside `Error`, `std.exception.enforce`, standard exception classes such as `ConvException`, and `scope(exit)`, `scope(success)` and `scope(failure)`.
 - **Concept Exercise**: *Calculator Conundrum* (`calculator-conundrum`, existing story, from `csharp/calculator-conundrum`, as on the Free Pascal track): calculate, throwing exceptions for bad operations, and catch division by zero.
 - **Note**: Defining exception classes needs `classes`; `about.md` shows it as a forward link.
@@ -244,7 +244,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 
 ### `interfaces` ✅
 
-- **Prerequisites**: `inheritance`
+- **Prerequisites**: `inheritance`, `slices`
 - **Teaches**: `interface` declarations, classes implementing several interfaces, interface references, and `opCmp` for ordering.
 - **Concept Exercise**: *Remote Control Competition* (`remote-control-competition`, existing story, from `csharp/remote-control-competition`): drive different cars on one test track, and rank them.
 - **Note**: Docs only on Free Pascal because of reference counting; D's interfaces have no such problem.
@@ -276,7 +276,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 
 ### `randomness` ✅
 
-- **Prerequisites**: `string-formatting`, `arrays`
+- **Prerequisites**: `functions`, `slices`, `string-formatting`
 - **Teaches**: `std.random`: `uniform`, `choice`, `randomShuffle`, seeds and `Random` generators.
 - **Concept Exercise**: *Captain's Log* (`captains-log`, existing story, from `julia/captains-log`, as on the Free Pascal track): generate random planets, registry numbers and stardates.
 

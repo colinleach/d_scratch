@@ -18,6 +18,7 @@ int factorial(int n)
 enum fact5 = factorial(5); // worked out by the compiler
 ```
 
+The function calls itself, as the [Recursion concept][concept-recursion] describes.
 `fact5` is a constant 120 in the program, and `factorial(5)` is not called when it runs.
 The same holds for tables:
 
@@ -50,7 +51,22 @@ int n = 3;
 enum bad = factorial(n); // Error: variable `n` cannot be read at compile time
 ```
 
-`__ctfe` is `true` inside a function that the compiler is running, for a function that must do something different there.
+`__ctfe` is `true` inside a function that the compiler is running, for a function that must do something different there:
+
+```d
+string when()
+{
+    if (__ctfe)
+    {
+        return "while compiling";
+    }
+
+    return "while running";
+}
+
+enum early = when(); // "while compiling"
+when()               // => "while running"
+```
 
 ## `static if`
 
@@ -75,6 +91,13 @@ int bitsFor(T)()
 }
 ```
 
+The first pair of parentheses is for the type, and the second, which is empty, for ordinary parameters:
+
+```d
+bitsFor!int()  // => 32
+bitsFor!long() // => 64
+```
+
 `is(T == int)` is true when `T` is the type `int`: it is how a template asks about its types.
 The [Templates concept][concept-templates] covers templates, and `static if` is what lets one choose different code for different types, as in the `opBinary` of the [Operator Overloading concept][concept-operator-overloading].
 
@@ -91,18 +114,31 @@ It is a way to test a function that can run at compile time, and to refuse types
 
 ## `static foreach`
 
-[`static foreach`][ref-spec-static-foreach] repeats code at compile time, once for each value, which can write several declarations or statements:
+[`static foreach`][ref-spec-static-foreach] repeats code at compile time, once for each value, which can write several declarations or statements.
+Unlike `foreach`, it can stand outside a function, and loop over types:
 
 ```d
-static foreach (name; ["a", "b"])
+import std.meta : AliasSeq;
+
+static foreach (T; AliasSeq!(int, double))
 {
-    // this block is compiled twice, with name as "a" and then "b"
+    T half(T value)
+    {
+        return value / 2;
+    }
 }
+```
+
+This declares two functions, one for `int` and one for `double`:
+
+```d
+half(5)   // => 2
+half(5.0) // => 2.5
 ```
 
 ## `__traits`
 
-[`__traits`][ref-spec-traits] asks the compiler about code: for example, `__traits(compiles, code)` is true if the code compiles, as the [Immutability concept][concept-immutability] used, and `__traits(identifier, x)` is the name of `x`.
+[`__traits`][ref-spec-traits] asks the compiler about code: for example, `__traits(compiles, code)` is true if the code compiles, as in the [Immutability concept][concept-immutability], and `__traits(identifier, x)` is the name of `x`.
 It is the basis of a good part of the library, but it is rarely needed in programs.
 
 ## When to use them
@@ -114,6 +150,7 @@ For other work, an ordinary run-time function is easier to read and to debug.
 
 [concept-immutability]: https://exercism.org/tracks/d/concepts/immutability
 [concept-operator-overloading]: https://exercism.org/tracks/d/concepts/operator-overloading
+[concept-recursion]: https://exercism.org/tracks/d/concepts/recursion
 [concept-templates]: https://exercism.org/tracks/d/concepts/templates
 [ref-spec-static-assert]: https://dlang.org/spec/version.html#static-assert
 [ref-spec-static-foreach]: https://dlang.org/spec/version.html#staticforeach

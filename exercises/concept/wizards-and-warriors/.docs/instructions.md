@@ -9,7 +9,8 @@ The file declares the abstract class `Fighter`, which has a `name`, a constructo
 - `int damagePoints(Fighter target)`, which is abstract, and gives the damage that this fighter does to the target.
 
 The two kinds of fighter are classes that are for you to write.
-The tests check for them with `static if`, and stop with a message such as `Please write the Warrior class, with its constructor and methods` while one is missing.
+Until you have written each one, the tests stop with a message that starts `Please write the Warrior class, with its constructor and methods`.
+The message also appears when a class leaves out one of the abstract methods, as it cannot then be made with `new`.
 
 ## 1. Create the Warrior class
 

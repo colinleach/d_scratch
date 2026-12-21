@@ -11,7 +11,7 @@ Some have a special meaning:
 
 | Pattern | Matches                                                  |
 | ------- | -------------------------------------------------------- |
-| `.`     | any one character                                        |
+| `.`     | any one character, except a new line                     |
 | `\d`    | a digit; `\w` a letter, digit or underscore; `\s` white space |
 | `[abc]` | one of the characters `a`, `b` or `c`; `[a-z]` a range    |
 | `a*`    | zero or more `a`; `a+` one or more; `a?` zero or one     |

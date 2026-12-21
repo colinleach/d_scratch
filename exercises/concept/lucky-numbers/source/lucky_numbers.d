@@ -123,4 +123,7 @@ unittest
 
     // Not a number
     assert(winningsMessage("lots") == "Must be a number besides 0");
+
+    // Zero
+    assert(winningsMessage("0") == "Must be a number besides 0");
 }

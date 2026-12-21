@@ -42,7 +42,7 @@ Shifting by the size of the type or more, such as `1 << 32` for an `int`, has no
 
 ## Operators that change a variable
 
-Each has an assignment form, as `+=` does: `x &= mask`, `x |= mask`, `x ^= mask`, `x <<= 1` and `x >>= 1`.
+Each has an assignment form, as `+=` does: `x &= mask`, `x |= mask`, `x ^= mask`, `x <<= 1`, `x >>= 1` and `x >>>= 1`.
 
 ## Working with single bits
 

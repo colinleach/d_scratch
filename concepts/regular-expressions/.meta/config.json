@@ -1,5 +1,5 @@
 {
-  "blurb": "Regular expressions: std.regex with regex and ctRegex, finding matches with matchFirst and matchAll, reading captures, replacing with replaceAll, and splitting text.",
+  "blurb": "Regular expressions: std.regex with regex, finding matches with matchFirst and matchAll, reading captures, and replacing with replaceAll.",
   "authors": [
     "colinleach"
   ],

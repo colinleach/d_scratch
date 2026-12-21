@@ -37,12 +37,14 @@ This makes slicing fast, whatever the size, and is why functions take slices so 
 It also means that you must think about who else can see the elements.
 Assigning one slice to another variable, `int[] other = a;`, makes a second view of the same elements, not a copy.
 
-Two slices can be given new values, element by element, with `[]` on both sides:
+Assigning to a slice, with `[]` on the left, changes its elements: to one value, or to the elements of another slice of the same length:
 
 ```d
+int[] b = [0, 0];
+
 a[1 .. 3] = 0;        // every element of the slice becomes 0
 a[] = 5;              // every element of a becomes 5
-b[] = a[0 .. 2];      // copies the elements, when b has the same length
+b[] = a[0 .. 2];      // copies the elements: b is now [5, 5]
 ```
 
 ## Copying
@@ -55,7 +57,7 @@ copy[0] = -1;
 a[0] // is unchanged
 ```
 
-`.idup` does the same for an array of characters, and gives an `immutable` one, which is a `string` for an array of `char`.
+`.idup` also copies, but gives an array whose elements are `immutable`; for an array of `char`, that is a `string`.
 Use it to turn a `char[]` that you have been changing into a `string`, and `.dup` to get a `char[]` that you may change out of a `string`.
 The [Strings concept][concept-strings] covers `string`, and the [Chars concept][concept-chars] covers `char`:
 
@@ -101,7 +103,7 @@ The standard library function [`remove`][ref-phobos-remove], from `std.algorithm
 import std.algorithm.mutation : remove;
 
 int[] g = [10, 20, 30, 40];
-g = g.remove(1);
+g = remove(g, 1);
 g // => [10, 30, 40]
 ```
 

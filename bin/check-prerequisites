@@ -21,8 +21,6 @@ Warnings (heuristic):
 - an exemplar uses a feature, found by a pattern, of a concept that is not up
   its exercise's prerequisite chain.
   Known, documented exceptions are listed in ALLOWED below.
-  FEATURES has no patterns until concept exercises are written, so for now
-  there are no such warnings.
 
 Info: direct prerequisites that a longer path already implies, which a taller,
 narrower tree could drop; and the depth and width of the tree.
@@ -56,10 +54,42 @@ CONCEPT_LINK = re.compile(r"^\[(concept-[^\]]+)\]:\s*https://exercism\.org/track
 # Add a pattern when a concept's exercise is written; for example:
 #     "exceptions": r"\bthrow\b|\btry\b|\bcatch\b",
 FEATURES = {
+    "conditionals": r"(?<!static )\bif\s*\(|\?.*:",
+    "loops": r"\b(?:foreach|while|do)\b|\bfor\s*\(|\+\+|--",
+    "switch-statements": r"\bswitch\b",
+    "chars": r"\b[dw]?char\b",
+    "arrays": r"\w\[\]|\w\[\d+\]\s+\w",
+    "slices": r"\.i?dup\b",
+    "functions": r"^(?!.*\bforeach\b).*[(,]\s*(?:ref|out|in|const)\s+\w|\bvoid\b",
+    "enums": r"\bfinal switch\b|\benum\s+\w+\s*(?::|\{|$)",
+    "structs": r"\bstruct\b",
+    "operator-overloading": r"\bop(?:Binary|Unary|OpAssign)\b",
+    "string-formatting": r"\bformat\(|\btext\(|\.format\b",
+    "type-conversion": r"\bto!|\bisNumeric\(",
+    "integer-types": r"\b(?:u?byte|u?short|ulong)\b|\bcore\.checkedint\b",
+    "bitwise-operations": r"<<|>>|(?<!&)&=|\|=|(?<!\^)\^(?!\^)",
+    "associative-arrays": r"\w\[(?:string|int|d?char)\]|\.keys\b|\.values\b|!in\b",
+    "tuples": r"\bTuple\b|\btuple\(",
+    "multi-dimensional-arrays": r"\w\[\]\[\]",
+    "higher-order-functions": r"\bdelegate\b|=>",
+    "ranges": r"\bstd\.range\b|(?<!\bstd)\.(?:map|filter|minElement|sum|count|array)\b",
+    "nullable": r"\bNullable\b",
+    "exceptions": r"\bthrow\b|\btry\b|\bcatch\b|\bscope\s*\(|\benforce\(",
+    "classes": r"\bclass\b|\bprivate\b",
+    "inheritance": r"\boverride\b|\bsuper\b|\babstract\b|\bprotected\b",
+    "interfaces": r"\binterface\b",
+    "templates": r"\w\(T\)|\bisNumeric!",
+    "contracts": r"^\s*(?:in|out)\s*\(|\binvariant\b",
+    "regular-expressions": r"\bstd\.regex\b",
+    "randomness": r"\bstd\.random\b",
+    "dates-times": r"\bstd\.datetime\b",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.
 ALLOWED = {
+    ("tisbury-treasure-hunt", "chars"): "only the type char, which strings introduces",
+    ("authentication-system", "slices"): "only .idup, which immutability introduces",
+    ("safety-harness", "classes"): "only private, which the stub already has",
 }
 
 

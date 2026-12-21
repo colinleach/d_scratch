@@ -14,7 +14,6 @@ int roll = uniform(1, 7); // 1, 2, 3, 4, 5 or 6
 ```
 
 Given two `double` values, it gives a random `double`.
-A string after a `!` changes which ends are included: `uniform!"[]"(1, 6)` includes both.
 
 ## Choosing and shuffling
 
@@ -33,7 +32,7 @@ randomShuffle(cards);
 ## Generators and seeds
 
 The numbers come from a *random number generator*.
-Unless you give one, a global generator is used, which differs each time that the program runs.
+Unless you give one, a global generator is used, and its numbers differ each time that the program runs.
 A generator made with a *seed* of your own, and given as the last argument, always produces the same sequence for the same seed:
 
 ```d

@@ -68,6 +68,9 @@ foreach (dchar c; "héllo")
 result // => "héllo"
 ```
 
+`~` cannot join a `string` and a `dchar`, and a `dchar` is not converted to a `string` by itself: `"-" ~ c` does not compile when `c` is a `dchar`.
+Start with an empty string instead, and append to it with `~=`.
+
 ## Character arithmetic
 
 A character is a number, and can be used as one, such as in a comparison:
@@ -94,15 +97,15 @@ Phobos has two modules of character functions:
 - [`std.ascii`][ref-phobos-std-ascii] works on the ASCII characters only, and is fast and simple.
 - [`std.uni`][ref-phobos-std-uni] works on all of Unicode: with it, `isAlpha('é')` and `isAlpha('α')` are true.
 
-| Function       | Result                                       |
-| -------------- | -------------------------------------------- |
-| `isDigit(c)`   | whether `c` is a digit, `0` to `9`           |
-| `isAlpha(c)`   | whether `c` is a letter                      |
-| `isUpper(c)`   | whether `c` is an upper-case letter          |
-| `isLower(c)`   | whether `c` is a lower-case letter           |
-| `isWhite(c)`   | whether `c` is white space, such as a space  |
-| `toUpper(c)`   | `c` in upper case, or `c` itself             |
-| `toLower(c)`   | `c` in lower case, or `c` itself             |
+| Function       | Result                                                     |
+| -------------- | ---------------------------------------------------------- |
+| `isDigit(c)`   | whether `c` is a digit, `0` to `9` (`std.ascii` only)      |
+| `isAlpha(c)`   | whether `c` is a letter                                    |
+| `isUpper(c)`   | whether `c` is an upper-case letter                        |
+| `isLower(c)`   | whether `c` is a lower-case letter                         |
+| `isWhite(c)`   | whether `c` is white space, such as a space                |
+| `toUpper(c)`   | `c` in upper case, or `c` itself                           |
+| `toLower(c)`   | `c` in lower case, or `c` itself                           |
 
 ```d
 import std.uni : isAlpha, toUpper;

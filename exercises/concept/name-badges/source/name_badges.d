@@ -146,7 +146,7 @@ unittest
     assert(kate.id.isNull);
 
     // The rest is unchanged
-    assert(kate.name == "Katherine" && kate.salary == 90);
+    assert(kate.name == "Katherine" && kate.department == "Strategy" && kate.salary == 90);
 
     revokeId(kate);
 

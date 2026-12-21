@@ -21,7 +21,7 @@ Teach the `interfaces` concept: what unrelated classes can do in common.
 
 ## Prerequisites
 
-- `inheritance`, and through it `classes` and the earlier concepts.
+- `inheritance`, and `slices`, for `.dup`, and through them the earlier concepts.
 
 ## Notes for maintainers
 

@@ -33,9 +33,9 @@ string report(int first, int second, string operation)
     }
 }
 
-string countedCalculate(int first, int second, string operation, ref int attempts)
+string countedCalculate(int first, int second, string operation, ref int failures)
 {
-    scope(exit) attempts++;
+    scope(failure) failures++;
 
     return calculate(first, second, operation);
 }

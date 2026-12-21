@@ -21,7 +21,7 @@ Teach the `associative-arrays` concept: looking up values by key.
 
 ## Prerequisites
 
-- `loops` and `strings`, and through them `arrays` and the earlier concepts.
+- `functions`, for `ref` and `const` parameters, and through it `arrays`, `strings` and the earlier concepts.
 
 ## Notes for maintainers
 

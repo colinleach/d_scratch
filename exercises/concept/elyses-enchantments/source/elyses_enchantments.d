@@ -134,6 +134,11 @@ unittest
 
     // A single card
     assert(removeItemAtBottom([7]) == []);
+
+    // The stack that was given is unchanged
+    int[] original = [8, 5, 9];
+    removeItemAtBottom(original);
+    assert(original == [8, 5, 9]);
 }
 
 unittest

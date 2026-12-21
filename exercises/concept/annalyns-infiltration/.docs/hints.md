@@ -4,6 +4,7 @@
 
 - The book *Programming in D* has a chapter about [logical expressions][ref-book-logical-expressions].
 - Each function can return the value of a single logical expression, built from its parameters.
+- The [Basics concept][concept-basics] shows how a function returns the value of an expression.
 
 ## 1. Check if a fast attack can be made
 
@@ -26,4 +27,5 @@
 - Write down what each way needs, then combine the two.
 - Parentheses make clear which conditions belong together.
 
+[concept-basics]: https://exercism.org/tracks/d/concepts/basics
 [ref-book-logical-expressions]: https://ddili.org/ders/d.en/logical_expressions.html

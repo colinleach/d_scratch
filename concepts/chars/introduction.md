@@ -51,6 +51,7 @@ int countCommas(string text)
 
 ## Building a string
 
+A `string` that is not given a value is empty.
 `~=` appends a character to a string, and works with all three character types:
 
 ```d
@@ -59,6 +60,9 @@ result ~= 'α';
 result ~= '!';
 result // => "α!"
 ```
+
+`~` cannot join a `string` and a `dchar`, and a `dchar` is not converted to a `string` by itself: `"-" ~ c` does not compile when `c` is a `dchar`.
+Start with an empty string instead, and append to it with `~=`.
 
 ## Testing and changing characters
 

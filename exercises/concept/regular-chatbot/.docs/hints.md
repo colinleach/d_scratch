@@ -4,6 +4,7 @@
 
 - The Phobos documentation describes [`std.regex`][ref-phobos-regex].
 - Write each pattern as a raw string, so that backslashes need no doubling.
+- The [Ranges concept][concept-ranges] describes `map` and `array`, which also work on the matches.
 
 ## 1. Recognize a command
 
@@ -29,4 +30,5 @@
 - Two groups can capture the two names.
 - The replacement can put them in a different order.
 
+[concept-ranges]: https://exercism.org/tracks/d/concepts/ranges
 [ref-phobos-regex]: https://dlang.org/phobos/std_regex.html

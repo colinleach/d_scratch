@@ -4,24 +4,24 @@ A function is *recursive* when it calls itself.
 It solves a problem by solving a smaller one of the same kind, until the problem is so small that the answer is known.
 
 ```d
-long factorial(int n)
+int sumTo(int n)
 {
-    if (n <= 1)
+    if (n <= 0)
     {
-        return 1;
+        return 0;
     }
-    return n * factorial(n - 1);
+    return n + sumTo(n - 1);
 }
 ```
 
 ```d
-factorial(5) // => 120
+sumTo(4) // => 10
 ```
 
 A recursive function has two parts:
 
-- the *base case*, where the answer is known without another call: `factorial(1)` is 1;
-- the *recursive case*, which calls the function with a smaller problem, and uses the result: `factorial(n)` is `n * factorial(n - 1)`.
+- the *base case*, where the answer is known without another call: `sumTo(0)` is 0;
+- the *recursive case*, which calls the function with a smaller problem, and uses the result: `sumTo(n)` is `n + sumTo(n - 1)`.
 
 Each call must move closer to the base case, or it never ends.
 The [Conditionals concept][concept-conditionals] covers the `if` that tests for the base case.
@@ -29,7 +29,7 @@ The [Conditionals concept][concept-conditionals] covers the `if` that tests for 
 ## How it runs
 
 Each call has its own parameters and local variables, kept on the program's *stack*.
-`factorial(3)` calls `factorial(2)`, which calls `factorial(1)`, which returns 1 to `factorial(2)`, which returns 2 to `factorial(3)`, which returns 6.
+`sumTo(2)` calls `sumTo(1)`, which calls `sumTo(0)`, which returns 0 to `sumTo(1)`, which returns 1 to `sumTo(2)`, which returns 3.
 
 ## Several recursive calls
 
@@ -73,7 +73,7 @@ Choose recursion where the problem is naturally made of smaller copies of itself
 
 ## Overflow
 
-The result of a recursive calculation can overflow, as the factorial above does for `n` above 20, even in a `long`.
+The result of a recursive calculation can overflow, as a factorial does for `n` above 20, even in a `long`.
 The [Integer Types concept][concept-integer-types] describes it.
 
 [concept-conditionals]: https://exercism.org/tracks/d/concepts/conditionals

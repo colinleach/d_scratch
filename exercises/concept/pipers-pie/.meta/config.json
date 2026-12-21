@@ -16,5 +16,6 @@
   "forked_from": [
     "elm/pipers-pie"
   ],
+  "icon": "kitchen-calculator",
   "blurb": "Learn about recursion by approximating pi for a perfectly round pie."
 }

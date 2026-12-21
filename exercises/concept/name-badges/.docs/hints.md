@@ -3,6 +3,7 @@
 ## General
 
 - The Phobos documentation describes [`Nullable`][ref-phobos-nullable].
+- The [Structs concept][concept-structs] describes how to read and change the fields of an employee.
 
 ## 1. Label the ID
 
@@ -30,4 +31,5 @@
 
 - One method empties a `Nullable`.
 
+[concept-structs]: https://exercism.org/tracks/d/concepts/structs
 [ref-phobos-nullable]: https://dlang.org/phobos/std_typecons.html#Nullable

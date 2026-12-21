@@ -3,7 +3,8 @@
 ## `if`, `else if` and `else`
 
 An [`if` statement][ref-spec-if] runs a block of code only when a condition is true.
-The condition goes in parentheses and is a `bool`, such as the result of a comparison from the [Numbers concept][concept-numbers]:
+The condition goes in parentheses and is a `bool`, such as the result of a comparison from the [Numbers concept][concept-numbers].
+A number is also accepted, and counts as true when it is not 0, but a comparison is clearer:
 
 ```d
 int speed = 7;

@@ -53,6 +53,12 @@ double length = 9.75;
 int wholeLength = cast(int) length; // => 9
 ```
 
+A `cast` applies only to the value right after it, so put a whole calculation in parentheses:
+
+```d
+cast(int) (length / 2) // => 4
+```
+
 ## Functions in `std.math`
 
 The module `std.math`, part of the standard library, has mathematical functions.
@@ -89,5 +95,6 @@ The operators `==`, `!=`, `<`, `<=`, `>` and `>=` compare two numbers, and give 
 Many fractions, such as 0.1, cannot be stored exactly in a `double`, so a result can be very slightly different from the exact answer.
 For this reason, tests compare `double` values with [`isClose`][ref-phobos-isclose], from `std.math`, rather than with `==`.
 It is true when two values are nearly equal.
+When the expected value is 0, the tests give it two more arguments, as in `isClose(x, 0.0, 0.0, 1e-9)`, where the last one is the largest difference allowed.
 
 [ref-phobos-isclose]: https://dlang.org/phobos/std_math_operations.html#isClose

@@ -2,9 +2,8 @@
 
 ## Enums
 
-### Enums
-
-An `enum` is a type with a small, fixed set of named values, its *members*:
+The [Basics concept][concept-basics] used `enum` to name one constant.
+With a name and braces, it declares a new type, which has a small, fixed set of named values, its *members*:
 
 ```d
 enum Size
@@ -50,7 +49,7 @@ Coin coin = cast(Coin) 10;  // => Coin.dime
 ```
 
 A `cast` does not check the number: `cast(Coin) 3` is accepted, although no member has that value.
-Check a number before you cast it.
+Check a number before you cast it: a value that no member has stops the program when it reaches a `final switch`, described next.
 
 ### `final switch`
 
@@ -77,3 +76,5 @@ If a member is added to the enum later, the compiler points out each `final swit
 
 Enum types are named in PascalCase, and members in camelCase.
 A keyword cannot be a name, so D code often adds an underscore to such a name, as in `default_`.
+
+[concept-basics]: https://exercism.org/tracks/d/concepts/basics

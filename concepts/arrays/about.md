@@ -20,12 +20,13 @@ none.length // => 0
 ```
 
 The type is also written `string[]` for an array of strings, and `double[]` for one of `double`.
-A `string` is an array of characters, so the rules for arrays are the rules for strings too.
+A `string`, from the [Strings concept][concept-strings], is an array of characters, so most of the rules for arrays are the rules for strings too.
+The exception is that the characters of a string cannot be assigned to.
 
 ### Indexing and length
 
 Indexes start at 0.
-`.length` is the number of elements, so the last index is `.length - 1`, which `$` stands for inside an index:
+`.length` is the number of elements, and `$` stands for it inside an index, so the last index is `$ - 1`:
 
 ```d
 counts[0]     // => 2
@@ -144,6 +145,7 @@ To find an element, or to change an array as a whole, see the functions of [`std
 [concept-multi-dimensional-arrays]: https://exercism.org/tracks/d/concepts/multi-dimensional-arrays
 [concept-ranges]: https://exercism.org/tracks/d/concepts/ranges
 [concept-slices]: https://exercism.org/tracks/d/concepts/slices
+[concept-strings]: https://exercism.org/tracks/d/concepts/strings
 [ref-phobos-std-algorithm]: https://dlang.org/phobos/std_algorithm.html
 [ref-phobos-std-array]: https://dlang.org/phobos/std_array.html
 [ref-spec-dynamic-arrays]: https://dlang.org/spec/arrays.html#dynamic-arrays

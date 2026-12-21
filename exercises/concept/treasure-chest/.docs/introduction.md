@@ -2,8 +2,6 @@
 
 ## Templates
 
-### Templates
-
 A *template* is code with a type left open, which the compiler fills in each time that the code is used with a particular type.
 One function or struct can then work with `int`, `string` and other types, without being written again for each.
 
@@ -29,6 +27,19 @@ It can also be given, after a `!`:
 
 ```d
 larger!double(1, 2.5) // => 2.5
+```
+
+`T` can be part of a longer type, such as `T[]`, an array of any type:
+
+```d
+T firstOf(T)(T[] items)
+{
+    return items[0];
+}
+```
+
+```d
+firstOf([7, 8, 9]) // => 7, with T as int
 ```
 
 ### Constraints

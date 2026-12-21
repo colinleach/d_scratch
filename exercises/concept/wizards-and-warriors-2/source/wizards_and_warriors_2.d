@@ -122,7 +122,7 @@ unittest
     }
     else
     {
-        assert(false, "Please write a describe function that takes a Character, a Destination and a TravelMethod");
+        assert(false, "Please write a describe function that takes a Character, a Destination and a TravelMethod, and returns a string");
     }
 }
 
@@ -153,7 +153,7 @@ unittest
     }
     else
     {
-        assert(false, "Please write a describe function that takes a Character and a Destination");
+        assert(false, "Please write a describe function that takes a Character and a Destination, and returns a string");
     }
 }
 

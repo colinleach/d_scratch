@@ -6,24 +6,28 @@ You can run the tests by running the following command in the exercise's directo
 dub test
 ```
 
-## Passing the Tests
+The tests are at the end of the file with your solution.
+They stop at the first one that fails, and the message gives its line number.
 
-Get the first test compiling, linking and passing by following the [three
-rules of test-driven development](http://butunclebob.com/ArticleS.UncleBob.TheThreeRulesOfTdd).
-Create just enough structure by declaring namespaces, functions, classes,
-etc., to satisfy any compiler errors and get the test to fail. Then write
-just enough code to get the test to pass. Once you've done that,
-uncomment the next test by moving the following line past the next test.
+## Concept exercises
 
-```D
-static if (all_tests_enabled)
-```
+Every test is enabled.
+Do the tasks in order: the tests stop at the first function that you have not written yet, with a message that names it.
 
-This may result in compile errors as new constructs may be invoked that
-you haven't yet declared or defined. Again, fix the compile errors minimally
-to get a failing test, then change the code minimally to pass the test,
-refactor your implementation for readability and expressiveness and then
-go on to the next test.
+## Practice exercises
 
-Try to use standard D facilities in preference to writing your own
-low-level algorithms or facilities by hand.
+Only the first test is enabled to start with, so that you can solve the exercise one test at a time:
+
+1. Write just enough code for the first test to compile and pass.
+2. Enable the next test, by moving this line past it:
+
+   ```d
+   static if (allTestsEnabled)
+   ```
+
+3. Change your code until that test passes too, tidy it up, and go on to the next one.
+
+To enable every test at once, change `allTestsEnabled` to 1.
+When you submit your solution, the website always runs all the tests.
+
+Try to use the facilities of D and its standard library in preference to writing your own.

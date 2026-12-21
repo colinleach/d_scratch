@@ -3,10 +3,11 @@
 ## General
 
 - The book *Programming in D* has a chapter about [integers and arithmetic][ref-book-arithmetic].
+- The [Numbers concept][concept-numbers] describes `cast` and comparisons.
 
 ## 1. Work out a denomination
 
-- Looking at the product afterwards cannot show whether it overflowed.
+- The sign of the product does not show whether it overflowed: it can wrap round to a positive number.
 - [`core.checkedint`][ref-phobos-checkedint] has a function for multiplying.
 
 ## 2. Check whether an amount fits in an int
@@ -25,5 +26,6 @@
 
 - Think about what happens to a negative `int` next to a `uint`.
 
+[concept-numbers]: https://exercism.org/tracks/d/concepts/numbers
 [ref-book-arithmetic]: https://ddili.org/ders/d.en/arithmetic.html
 [ref-phobos-checkedint]: https://dlang.org/phobos/core_checkedint.html

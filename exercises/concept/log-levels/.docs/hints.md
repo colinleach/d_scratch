@@ -24,12 +24,12 @@
 ## 4. Convert to the short format
 
 - Choose the number with `if`, as in the [Conditionals concept][concept-conditionals], by comparing the level with `==`.
-- The number in the result is text, so it can be a string.
+- The number in the result is text, so write it as a string, in double quotes: `~` does not turn an `int` into its digits.
 - Another function of your own can make the code clearer.
 
 ## 5. Convert back to the long format
 
-- The first part of the short line tells you the level.
+- The first character of the short line tells you the level: `startsWith` can test for it.
 - The message starts after the number and the colon, which always take the same space.
 
 [concept-conditionals]: https://exercism.org/tracks/d/concepts/conditionals

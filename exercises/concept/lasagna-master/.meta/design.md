@@ -23,7 +23,7 @@ Teach the `functions` concept: `void` functions and the ways of passing paramete
 
 ## Prerequisites
 
-- `arrays`, which brings `loops`, `conditionals`, `numbers`, `booleans` and `basics`.
+- `arrays` and `strings`, and through them the earlier concepts.
 
 ## Notes for maintainers
 

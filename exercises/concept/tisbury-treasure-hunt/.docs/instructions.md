@@ -13,7 +13,7 @@ The file declares these tuple types:
 | `Location`   | `name`, `coordinate` (a `Coordinate`), `quadrant`   |
 | `Record`     | `coordinate`, `location`, `quadrant`, `treasure`    |
 
-The fields are strings, apart from the two `Coordinate` values.
+All the fields are strings, except the two in `Coordinate`, and the `coordinate` of a `Location`.
 
 ## 1. Extract a coordinate
 
@@ -23,7 +23,7 @@ Complete the `getCoordinate` function, which takes a `Treasure`, and returns its
 getCoordinate(Treasure("Brass Spyglass", "4B")) // => "4B"
 ```
 
-## 2. Format a coordinate
+## 2. Convert a coordinate
 
 Complete the `convertCoordinate` function, which takes a `string` of two characters, a digit and a letter, and returns a `Coordinate`.
 

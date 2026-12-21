@@ -1,7 +1,5 @@
 # Introduction
 
-## Overloading
-
 *Overloading* is giving several functions the same name, so long as their parameters differ, in number or in type:
 
 ```d
@@ -50,9 +48,9 @@ int worth(Note note)
 
 One overload can call another, which saves writing the same code twice.
 
-## Methods
+## Member functions
 
-The member functions of a struct can be overloaded in the same way:
+The member functions of a struct, also called its *methods*, can be overloaded in the same way:
 
 ```d
 struct Meter

@@ -33,7 +33,8 @@ planet(7) // => "another planet"
 ### Several values for one case
 
 A `case` can list several values, separated by commas.
-A *case range* matches all the values from one to another, including both ends:
+A *case range* matches all the values from one to another, including both ends.
+Note that `case` and a colon are written on both sides of the `..`:
 
 ```d
 string season(int month)
@@ -57,13 +58,16 @@ string season(int month)
 Cases with no code of their own can also be written one after another, and they then share the code that follows:
 
 ```d
-switch (day)
+string kind(string day)
 {
-    case "Saturday":
-    case "Sunday":
-        return "weekend";
-    default:
-        return "weekday";
+    switch (day)
+    {
+        case "Saturday":
+        case "Sunday":
+            return "weekend";
+        default:
+            return "weekday";
+    }
 }
 ```
 
@@ -74,6 +78,7 @@ It has to end with a statement that leaves it, such as `return` or `break`, and 
 `return` ends the function, while `break` leaves only the `switch`:
 
 ```d
+string day = "Sunday";
 int bonus = 0;
 
 switch (day)
@@ -84,6 +89,6 @@ switch (day)
     default:
         break;
 }
-```
 
-If you want one case to carry on into the next, write `goto case;` at its end.
+bonus // => 10
+```

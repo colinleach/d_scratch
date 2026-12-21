@@ -16,5 +16,6 @@
   "forked_from": [
     "julia/high-school-sweetheart"
   ],
+  "icon": "high-school-sweethearts",
   "blurb": "Learn about uniform function call syntax by putting the initials of sweethearts between two hearts."
 }

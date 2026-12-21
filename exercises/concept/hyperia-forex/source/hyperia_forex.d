@@ -34,10 +34,7 @@ unittest
 {
     // Task 2: Compare amounts
 
-    static if (__traits(compiles, {
-        CurrencyAmount x, y;
-        bool r = x < y;
-    }))
+    static if (__traits(hasMember, CurrencyAmount, "opCmp"))
     {
         CurrencyAmount small = CurrencyAmount(50, "HD", "zoo");
         CurrencyAmount large = CurrencyAmount(500, "HD", "ant");
@@ -69,11 +66,7 @@ unittest
 {
     // Task 3: Add and subtract amounts
 
-    static if (__traits(compiles, {
-        CurrencyAmount x, y;
-        x = x + y;
-        x = x - y;
-    }))
+    static if (__traits(hasMember, CurrencyAmount, "opBinary"))
     {
         CurrencyAmount a = CurrencyAmount(100, "HD");
         CurrencyAmount b = CurrencyAmount(55, "HD");
@@ -124,7 +117,7 @@ unittest
     }
     else
     {
-        assert(false, "Please write opBinary for * with a long");
+        assert(false, "Please write opBinary for * with a long, or correct it: it does not compile");
     }
 }
 
@@ -132,10 +125,7 @@ unittest
 {
     // Task 5: Negate an amount
 
-    static if (__traits(compiles, {
-        CurrencyAmount x, y;
-        x = -x;
-    }))
+    static if (__traits(hasMember, CurrencyAmount, "opUnary"))
     {
         CurrencyAmount a = CurrencyAmount(12, "HD");
 
@@ -158,11 +148,7 @@ unittest
 {
     // Task 6: Change an amount
 
-    static if (__traits(compiles, {
-        CurrencyAmount x, y;
-        x += y;
-        x -= y;
-    }))
+    static if (__traits(hasMember, CurrencyAmount, "opOpAssign"))
     {
         CurrencyAmount total = CurrencyAmount(100, "HD", "savings");
         CurrencyAmount pay = CurrencyAmount(40, "HD");

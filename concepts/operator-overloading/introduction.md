@@ -1,7 +1,5 @@
 # Introduction
 
-## Operator overloading
-
 A [struct][concept-structs] can say what operators such as `+` and `<` mean for its values, with member functions that have special names.
 This is *operator overloading*.
 The examples below are all members of this struct:
@@ -51,6 +49,7 @@ int opCmp(const Length rhs) const
 `a + b` means `a.opBinary!"+"(b)`, so one function, `opBinary`, serves several operators.
 It receives the operator as a string, `op`, written in an extra pair of parentheses before the parameters.
 This is a *template parameter*: it is known when the program is compiled.
+In the call, the `!` passes `"+"` as that parameter.
 
 ```d
 Length opBinary(string op)(Length rhs) const
@@ -73,6 +72,7 @@ Length opBinary(string op)(Length rhs) const
 `static if` is an `if` that is decided when the program is compiled, and `static assert(false, ...)` stops the compiler with a message.
 
 A condition after the parameters, `if (...)`, limits a function to some operators.
+For two of them, join the tests with `||`, as in `if (op == "+" || op == "-")`.
 This adds `length * 3`, whose right value is not a `Length`:
 
 ```d

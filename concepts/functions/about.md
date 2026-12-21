@@ -153,6 +153,27 @@ int safeDivide(int a, int b)
 }
 ```
 
+## Function attributes
+
+Words after the parameters, called *attributes*, make promises about a function, which the compiler checks:
+
+| Attribute | The function...                                                             |
+| --------- | --------------------------------------------------------------------------- |
+| `pure`    | does not read or change global variables that can change                    |
+| `nothrow` | does not throw exceptions, from the [Exceptions concept][concept-exceptions] |
+| `@safe`   | does nothing that could corrupt memory                                      |
+
+```d
+int square(int n) pure nothrow @safe
+{
+    return n * n;
+}
+```
+
+A `@safe` function can call only functions that are safe too, and the same holds for `pure` and `nothrow`.
+None of them is needed to solve the exercises, but you will see them in the documentation of the library.
+
 [concept-basics]: https://exercism.org/tracks/d/concepts/basics
+[concept-exceptions]: https://exercism.org/tracks/d/concepts/exceptions
 [concept-immutability]: https://exercism.org/tracks/d/concepts/immutability
 [concept-tuples]: https://exercism.org/tracks/d/concepts/tuples

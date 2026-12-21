@@ -21,7 +21,7 @@ Teach the `higher-order-functions` concept: functions as values.
 
 ## Prerequisites
 
-- `functions` and `multi-dimensional-arrays`, and through them the earlier concepts.
+- `multi-dimensional-arrays`, and through it `functions`, `slices` and the earlier concepts.
 
 ## Notes for maintainers
 

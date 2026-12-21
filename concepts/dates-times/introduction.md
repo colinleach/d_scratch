@@ -1,8 +1,7 @@
 # Introduction
 
-## Dates and times
-
 `std.datetime` has types for dates, times of day and lengths of time.
+An `import` line with no list of names makes everything in the module available.
 
 A `Date` is a day, and a `DateTime` is a day with a time:
 
@@ -23,7 +22,8 @@ moment.minute // => 30
 moment.date   // => the Date of the moment
 ```
 
-`date.month` is a member of the enum `Month`, such as `Month.mar`, which converts to the `int` 3.
+`date.month` is a named value, such as `Month.mar`.
+`cast(int) date.month` is its number, 3, and `format` shows the number for `%d`, but `mar` for `%s`.
 
 ## Text
 
@@ -36,6 +36,7 @@ date.toISOExtString()                            // => "2024-03-15"
 ```
 
 A text that is not in the format, or a date that does not exist, such as `Date(2023, 2, 30)`, throws a `DateTimeException`, an [exception][concept-exceptions].
+It can be caught by that name, with `catch (DateTimeException e)`, or like any other exception, with `catch (Exception e)`.
 
 ## Comparing and calculating
 

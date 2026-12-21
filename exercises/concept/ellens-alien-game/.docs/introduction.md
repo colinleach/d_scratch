@@ -2,8 +2,6 @@
 
 ## Classes
 
-### Classes
-
 A `class` is a type of object, with fields and member functions, called *methods*, as a [struct][concept-structs] is.
 It can have a constructor, named `this`:
 
@@ -38,6 +36,8 @@ counter.add();
 counter.getTotal() // => 5
 ```
 
+A class with no constructor is made without arguments, as in `new Car`, and its fields start with their initial values.
+
 ### Private members
 
 A `private` member is meant for the class's own use.
@@ -46,8 +46,8 @@ In D, it can still be used by any code in the same file, but not from other file
 ### References
 
 A variable of a class type holds a *reference* to an object, not the object itself.
-Assigning it, or passing it to a function, copies the reference, so both refer to the same object.
-This is the opposite of a struct, which is copied:
+This is the opposite of a struct, which is copied.
+Assigning a class variable, or passing it to a function, copies only the reference, so both refer to the same object:
 
 ```d
 Counter other = counter;
@@ -60,12 +60,15 @@ counter.getTotal() // => 10
 ### `null`
 
 A class variable that has not been given an object is `null`: it refers to nothing.
-Using its fields or methods crashes the program, so test with `is null` first where a reference may be empty:
+Using its fields or methods crashes the program, so test with `is null` or `!is null` first where a reference may be empty:
 
 ```d
 Counter missing;
-missing is null // => true
+missing is null  // => true
+counter !is null // => true
 ```
+
+`!=` does not work with `null`: `counter != null` is a compile error.
 
 Objects need not be freed: the *garbage collector* frees those that nothing refers to any longer.
 

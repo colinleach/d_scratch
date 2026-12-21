@@ -2,8 +2,6 @@
 
 ## Structs
 
-### Structs
-
 A `struct` is a type that groups values together.
 Each value has a name and a type, and is called a *field*:
 
@@ -32,9 +30,7 @@ tank.level = 20;
 ### Constructors
 
 A *constructor* is a special function, named `this`, which sets up a new value.
-Inside it, and inside the other functions of the struct, `this` also means the value itself, so `this.name` is the field, even when a parameter has the same name:
-
-A `string`, used below, is a value that holds text:
+Inside it, `this` also means the value itself, so `this.name` is the field, even when a parameter has the same name:
 
 ```d
 struct Player
@@ -61,7 +57,7 @@ A struct with a constructor uses it in place of the plain struct literal.
 ### Member functions
 
 A function declared inside a struct is a *member function*.
-It is called on a value of the struct, and can use that value's fields by name:
+It is called on a value of the struct, and can use that value's fields by name, or with `this.` in front:
 
 ```d
 struct Counter

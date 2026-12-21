@@ -33,7 +33,7 @@ larger!double(1, 2.5) // => 2.5, with T as double
 ```
 
 `name!arg` is the way to pass a template argument, and `name!(a, b)` passes several.
-You have already used it, in `to!int(...)` and `Nullable!int`.
+You may have met it in `to!int(...)`, from the [Type Conversion concept][concept-type-conversion], or in `Nullable!int`, from the [Nullable concept][concept-nullable].
 A single-token argument can leave out the parentheses.
 
 If the arguments do not fit one `T`, the compiler says so:
@@ -109,6 +109,8 @@ Templates are also behind the `!` of `map!(x => x + 1)`, which takes a function 
 The [Compile-time concept][concept-compile-time] shows more of what can be done when the program is compiled.
 
 [concept-compile-time]: https://exercism.org/tracks/d/concepts/compile-time
+[concept-nullable]: https://exercism.org/tracks/d/concepts/nullable
 [concept-operator-overloading]: https://exercism.org/tracks/d/concepts/operator-overloading
 [concept-tuples]: https://exercism.org/tracks/d/concepts/tuples
+[concept-type-conversion]: https://exercism.org/tracks/d/concepts/type-conversion
 [ref-phobos-std-traits]: https://dlang.org/phobos/std_traits.html

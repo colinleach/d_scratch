@@ -27,5 +27,7 @@ Teach the `operator-overloading` concept: defining operators for a struct.
 
 - Adapted from `csharp/hyperia-forex`.
   Its exceptions and conversions are left out; negation and `+=` are new, and the memo field gives `opEquals` something to do.
-- The student declares every operator function, so each test is inside `static if (__traits(compiles, ...))`; `==` always compiles, so task 1 asserts that `opEquals` exists.
+- The student declares every operator function, so each test is inside a `static if`; `==` always compiles, so task 1 asserts that `opEquals` exists.
 - The `static if`, `static assert` and template parameter syntax are used before `compile-time` and `templates` teach them, as the roadmap notes.
+- The guards test only that a name exists, not that a call compiles, so that a mistake inside a finished template shows the compiler's own message.
+  Task 4 is the exception, since `opBinary` already exists after task 3.

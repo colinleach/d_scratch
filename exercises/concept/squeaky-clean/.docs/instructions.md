@@ -63,6 +63,7 @@ It applies these rules to each character:
 - any other character stays as it is.
 
 The hyphens added for capital letters are not replaced by underscores.
+In the same way, the small letter made from a Greek capital is not replaced by a question mark.
 An empty identifier gives an empty string.
 
 ```d

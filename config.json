@@ -161,7 +161,8 @@
           "functions"
         ],
         "prerequisites": [
-          "arrays"
+          "arrays",
+          "strings"
         ],
         "status": "wip"
       },
@@ -260,8 +261,7 @@
           "type-conversion"
         ],
         "prerequisites": [
-          "arrays",
-          "strings"
+          "functions"
         ],
         "status": "wip"
       },
@@ -309,8 +309,7 @@
           "associative-arrays"
         ],
         "prerequisites": [
-          "loops",
-          "strings"
+          "functions"
         ],
         "status": "wip"
       },
@@ -335,7 +334,8 @@
           "multi-dimensional-arrays"
         ],
         "prerequisites": [
-          "slices"
+          "slices",
+          "functions"
         ],
         "status": "wip"
       },
@@ -347,7 +347,6 @@
           "higher-order-functions"
         ],
         "prerequisites": [
-          "functions",
           "multi-dimensional-arrays"
         ],
         "status": "wip"
@@ -388,6 +387,7 @@
           "exceptions"
         ],
         "prerequisites": [
+          "functions",
           "string-formatting",
           "switch-statements"
         ],
@@ -438,7 +438,8 @@
           "interfaces"
         ],
         "prerequisites": [
-          "inheritance"
+          "inheritance",
+          "slices"
         ],
         "status": "wip"
       },
@@ -488,8 +489,9 @@
           "randomness"
         ],
         "prerequisites": [
-          "string-formatting",
-          "arrays"
+          "functions",
+          "slices",
+          "string-formatting"
         ],
         "status": "wip"
       },

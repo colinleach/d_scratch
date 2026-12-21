@@ -20,13 +20,15 @@
 ## 4. Generate a rounded stardate
 
 - Choose a random whole number of tenths, then divide.
+- Check that both ends of the range, 41000.0 and 42000.0, can come up.
 
 ## 5. Pick starships
 
-- Shuffling a copy of the list, then taking a slice, never picks a name twice.
+- Shuffling a copy of the list, then taking a slice, never picks a name twice, as in the [Slices concept][concept-slices].
 
 ## 6. Roll dice that can be repeated
 
 - Make one generator from the seed, and use it for every roll.
 
+[concept-slices]: https://exercism.org/tracks/d/concepts/slices
 [ref-phobos-std-random]: https://dlang.org/phobos/std_random.html

@@ -4,6 +4,7 @@
 
 - The book *Programming in D* has a chapter about [function pointers, delegates and lambdas][ref-book-lambda].
 - A function parameter is called in the same way as any function.
+- The [Arrays concept][concept-arrays] describes `foreach`, and appending with `~=`.
 
 ## 1. Classify customers
 
@@ -28,4 +29,5 @@
 
 - Return a lambda that uses the parameter of `atLeast`.
 
+[concept-arrays]: https://exercism.org/tracks/d/concepts/arrays
 [ref-book-lambda]: https://ddili.org/ders/d.en/lambda.html

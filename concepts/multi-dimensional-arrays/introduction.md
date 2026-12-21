@@ -54,14 +54,15 @@ shallow[0][0] = 99;
 grid[0][0] // => 99
 ```
 
-To copy a grid completely, copy each row:
+To copy a grid completely, build a new one from a `.dup` of each row.
+
+When a parameter is a `const int[][]`, the function cannot change the grid, and its rows are `const` too.
+Such a row cannot be used as an `int[]`, or put into an `int[][]`, until `.dup` has copied it:
 
 ```d
-int[][] deep;
-
-foreach (row; grid)
+int[] firstRow(const int[][] grid)
 {
-    deep ~= row.dup;
+    return grid[0].dup; // return grid[0]; is a compile error
 }
 ```
 

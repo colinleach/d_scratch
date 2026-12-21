@@ -3,7 +3,7 @@
 Each exercise supplies the unit tests.
 You provide the implementation.
 Each file will produce a console executable that runs the tests.
-Running the test executable prints messages for each failing test and reports a non-zero exit status when tests fail.
+Running the test executable stops at the first test that fails, prints a message for it, and reports a non-zero exit status.
 
 *Note* Your code is being tested against the test suite every time you build your project.
 If your code does not pass the one or more tests but is valid D code, it will still be compiled.
@@ -16,7 +16,12 @@ Working through each exercise is a process of:
   * Satisfy compile errors to make the test fail.
   * Implement just enough to make the test pass.
   * Refactor your implementation to enhance readability, reduce duplication, etc.
-  * Enable the next test
+  * In a practice exercise, enable the next test
+
+In a practice exercise, only the first test is enabled to start with.
+The others are inside `static if (allTestsEnabled)`: move that line past the next test to enable it, or change `allTestsEnabled` to 1 at the top of the tests to enable them all.
+In a concept exercise, every test is enabled, and the tests stop at the first function that you have not written yet.
+On the website, every test is run in both kinds of exercise.
 
 *Note:* D has support for unit testing direct in the language so usually the unit tests reside in the same file as the implementation.
 The unittests are run before the body of main and are enabled in the final executable by using the **-unittest** compiler switch.

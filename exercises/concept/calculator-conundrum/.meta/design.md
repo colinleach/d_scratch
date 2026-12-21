@@ -20,10 +20,11 @@ Teach the `exceptions` concept: throwing, catching and cleaning up.
 
 ## Prerequisites
 
-- `string-formatting` and `switch-statements`, and through them the earlier concepts.
+- `string-formatting`, `switch-statements`, and `functions`, for `ref`, and through them the earlier concepts.
 
 ## Notes for maintainers
 
 - Adapted from `csharp/calculator-conundrum`; task 5 is new.
 - Integer division by zero is not an exception in D, so task 3 asks for a check.
 - Tasks 2 and 3 extend `calculate` rather than adding functions; the tests of the earlier tasks still pass before they are done.
+- Task 5 counts only the failures, because counting every attempt needs no scope guard.

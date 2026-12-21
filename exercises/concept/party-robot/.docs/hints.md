@@ -4,6 +4,7 @@
 
 - The book *Programming in D* has a chapter about [formatted output][ref-book-format].
 - Both [`format`][ref-phobos-format] and [`text`][ref-phobos-text] build a string.
+- The [Strings concept][concept-strings] describes escape sequences such as `\n`, and joining with `~`.
 
 ## 1. Welcome a guest
 
@@ -27,6 +28,7 @@
 
 - A character between the `%` and the letter groups the digits.
 
+[concept-strings]: https://exercism.org/tracks/d/concepts/strings
 [ref-book-format]: https://ddili.org/ders/d.en/formatted_output.html
 [ref-phobos-format]: https://dlang.org/phobos/std_format.html#format
 [ref-phobos-text]: https://dlang.org/phobos/std_conv.html#text

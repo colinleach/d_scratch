@@ -16,5 +16,6 @@
   "forked_from": [
     "common-lisp/lillys-lasagna-leftovers"
   ],
+  "icon": "lasagna",
   "blurb": "Learn about default parameters by sharing out the leftover lasagna."
 }

@@ -31,7 +31,13 @@ class ProductionCar : RemoteControlCar, Named
     override int opCmp(Object other)
     {
         ProductionCar car = cast(ProductionCar) other;
-        return victories - car.victories;
+
+        if (victories < car.victories)
+        {
+            return -1;
+        }
+
+        return victories > car.victories ? 1 : 0;
     }
 
     string name()

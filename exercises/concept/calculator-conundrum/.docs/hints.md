@@ -22,9 +22,9 @@
 
 - Call `calculate` inside a `try` block.
 
-## 5. Count the attempts
+## 5. Count the failures
 
-- Something must happen however the function ends.
+- Something must happen only when the function ends with an exception.
 
 [concept-string-formatting]: https://exercism.org/tracks/d/concepts/string-formatting
 [concept-switch-statements]: https://exercism.org/tracks/d/concepts/switch-statements

@@ -63,7 +63,7 @@ iota(0, 10, 3)  // 0, 3, 6, 9
 ## Algorithms
 
 `std.algorithm` has functions that take a range, and give a new range or a single value.
-Each takes a function, such as a lambda from the [Higher-order Functions concept][concept-higher-order-functions], as a template argument after a `!`; the [Templates concept][concept-templates] covers the `!`.
+Those that need a function, such as a lambda from the [Higher-order Functions concept][concept-higher-order-functions], take it as a template argument after a `!`; the [Templates concept][concept-templates] covers the `!`.
 
 | Function                      | Result                                              |
 | ----------------------------- | --------------------------------------------------- |
@@ -96,7 +96,7 @@ a.canFind(8)         // => true
 a.sort();            // a is now [1, 3, 5, 8]
 ```
 
-`sort` changes the array it is given; `a.sort!"a > b"` sorts from the largest.
+`sort` changes the array it is given; `a.sort!((x, y) => x > y)` sorts from the largest.
 
 ## Pipelines
 
@@ -130,7 +130,8 @@ So a lazy range is cheap to make, and can describe a very long sequence without 
 It also means that its values are calculated again each time that it is read.
 
 A lazy range is not an array.
-It has no `.length` or index, and it prints with `writeln` as its values, but cannot be stored in an `int[]`.
+It prints with `writeln` as its values, but cannot be stored in an `int[]`.
+Some lazy ranges, such as the result of `filter`, have no `.length` or index, though others, such as `iota(1, 6)`, have both.
 [`array`][ref-phobos-array], from `std.array`, makes an array from any range:
 
 ```d

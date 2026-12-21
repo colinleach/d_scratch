@@ -72,7 +72,7 @@ For `3 * Money(500)`, where the struct is on the right, the function is called `
 
 ## Unary operators
 
-`-a` and `!a` call `opUnary`, in the same way, with the operator as the string:
+`-a` and `~a` call `opUnary`, in the same way, with the operator as the string:
 
 ```d
 Money opUnary(string op)() const

@@ -71,7 +71,8 @@ Without it, the compiler refuses:
 Error: cannot implicitly override base class method `A.f` with `B.f`; add `override` attribute
 ```
 
-This catches a method that was meant to replace another, but has a slightly different name or parameters, so it does not.
+This catches a method that replaces another by accident.
+The word also catches the opposite mistake: a method marked `override` whose name or parameters are slightly different replaces nothing, and the compiler says that it `does not override any function`.
 
 Every method of a class can be replaced in a subclass, unless it is `final` or `private`.
 A call goes to the version for the object's real class, not for the type of the variable:

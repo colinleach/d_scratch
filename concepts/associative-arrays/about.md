@@ -117,10 +117,12 @@ The [Arrays concept][concept-arrays] covers arrays.
 `writeln` prints an associative array as `["ada":36, "cy":29]`, in its own order too, so do not compare its output with a fixed string.
 Comparing two associative arrays with `==` is correct: they are equal when they have the same keys with equal values.
 
-## Keys are copied
+## Keys must not change
 
-A key that is a `string` is not copied, since a string cannot change.
-For a key of a type that can change, the array stores its own copy, so changing the original later does not change the key.
+A key must not change while it is in the associative array, or its entry can no longer be found.
+A `string` is safe, since its contents cannot change.
+The compiler refuses to add an entry with a key of a type such as `int[]`, whose elements can change.
+It does not notice an `int[]` inside a struct that is used as a key, so do not change one there.
 
 [concept-arrays]: https://exercism.org/tracks/d/concepts/arrays
 [concept-pointers]: https://exercism.org/tracks/d/concepts/pointers

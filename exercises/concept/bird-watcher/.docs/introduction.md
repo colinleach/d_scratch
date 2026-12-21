@@ -71,9 +71,25 @@ foreach (ref score; scores)
 }
 ```
 
-The index `i` and the `.length` of an array are not of type `int`, but of an unsigned type called `size_t`.
-Assigning one to an `int` variable is a compile error, so use `auto`.
-Unsigned means that it is never negative: subtracting a larger number from a length gives a huge number instead, so compare by adding rather than subtracting.
+The two can be combined, as in `foreach (i, ref score; scores)`.
+
+The index `i` and the `.length` of a dynamic array are not of type `int`, but of a type called `size_t`.
+Assigning one to an `int` variable is a compile error, so use `auto`, or convert it with a `cast`:
+
+```d
+auto length = scores.length;
+int count = cast(int) scores.length; // => 3
+```
+
+`size_t` is *unsigned*, which means that it is never negative.
+Subtracting a larger number from a length gives a huge number instead, so compare by adding rather than subtracting:
+
+```d
+int n = 1;
+
+n + 5 > scores.length // => true, as 6 is more than 3
+n > scores.length - 5 // => false, as the right side is not -2, but a huge number
+```
 
 ### Static arrays
 

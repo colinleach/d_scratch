@@ -52,7 +52,7 @@ unittest
     }
     else
     {
-        assert(false, "Please add the fields and the constructor of Car");
+        assert(false, "Please add the fields speed, batteryDrain, battery and distance, and the constructor, to Car");
     }
 }
 
@@ -80,7 +80,7 @@ unittest
     }
     else
     {
-        assert(false, "Please add the field of Track");
+        assert(false, "Please add the field distance to Track");
     }
 }
 

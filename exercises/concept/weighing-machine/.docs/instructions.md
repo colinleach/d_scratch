@@ -4,7 +4,7 @@ In this exercise you will model a weighing machine that works in kilograms.
 
 The file declares the class `WeighingMachine` with the headers of its properties.
 The fields and the constructor are for you to write.
-The tests check for the constructor with `static if`, and stop with the message `Please add the fields and the constructor of WeighingMachine` while it is missing.
+Until you have written them, the tests stop with the message `Please add the fields and the constructor of WeighingMachine`.
 
 ## 1. Set the precision
 

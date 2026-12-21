@@ -6,7 +6,21 @@
 
 A function whose return type is `void` gives no result.
 It is called for what it does, such as changing something that it was given.
-`return;`, with no value, leaves it early.
+`return;`, with no value, leaves it early:
+
+```d
+import std.stdio : writeln;
+
+void report(int minutes)
+{
+    if (minutes < 0)
+    {
+        return; // nothing is printed
+    }
+
+    writeln("Minutes: ", minutes);
+}
+```
 
 ### Storage classes of parameters
 
@@ -69,7 +83,8 @@ A `const` or `in` array parameter, as in `int total(in int[] values)`, promises 
 
 ### Nested functions
 
-A function can be declared inside another one, and can use its variables:
+A function can be declared inside another one, and can use its variables.
+This suits a small step that only one function needs, though the exercise can be solved without it:
 
 ```d
 int scaled(int n, int factor)
@@ -86,8 +101,3 @@ int scaled(int n, int factor)
 ```d
 scaled(3, 4) // => 16
 ```
-
-### Returning early
-
-A `return` ends the function at once, wherever it is.
-It is often clearer to deal with the simple cases first, and return from them early.

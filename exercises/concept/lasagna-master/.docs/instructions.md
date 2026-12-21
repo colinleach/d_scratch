@@ -2,8 +2,8 @@
 
 In this exercise you will write some more code to help you prepare a brilliant lasagna from your favorite cookbook.
 
-A lasagna is made of layers, and here each layer is named by a `string`, a value that holds text, such as `"sauce"` or `"noodles"`.
-The layers are an array of them, a `string[]`, and strings can be compared with `==`, like numbers.
+A lasagna is made of layers, and here each layer is named by a `string`, such as `"sauce"` or `"noodles"`.
+The layers are an array of them, a `string[]`.
 
 ## 1. Estimate the preparation time
 
@@ -13,6 +13,7 @@ Complete the `preparationTime` function, which takes two parameters:
 - `averageTime`: the average number of minutes to prepare one layer, an `int`.
 
 It returns, as an `int`, the preparation time in minutes.
+The length of an array is not an `int`, so it has to be converted.
 
 ```d
 preparationTime(["sauce", "noodles", "sauce", "meat"], 3) // => 12

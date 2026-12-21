@@ -1,7 +1,5 @@
 # Introduction
 
-## Interfaces
-
 An `interface` says what a class can do, without saying how.
 It has method declarations, with no bodies and no fields:
 
@@ -64,7 +62,31 @@ class Score
     override int opCmp(Object other)
     {
         Score score = cast(Score) other;
-        return points - score.points;
+
+        if (points < score.points)
+        {
+            return -1;
+        }
+
+        return points > score.points ? 1 : 0;
     }
 }
 ```
+
+`sort`, from `std.algorithm.sorting`, puts an array in order, from the smallest, using `opCmp`.
+It changes the array that it is given, so copy the array with `.dup` first if it has to stay as it is.
+The [Slices concept][concept-slices] describes `.dup`, which here copies the references, but not the objects:
+
+```d
+import std.algorithm.sorting : sort;
+
+Score high = new Score;
+Score low = new Score;
+high.points = 5;
+
+Score[] scores = [high, low];
+Score[] sorted = scores.dup;
+sort(sorted); // sorted is [low, high], and scores is still [high, low]
+```
+
+[concept-slices]: https://exercism.org/tracks/d/concepts/slices

@@ -28,26 +28,10 @@ unittest
 }
 
 // These check for the templates that you write, which the tests use
-enum chestIsDeclared = __traits(compiles, {
-    auto coins = TreasureChest!int("pw", 1);
-    auto map = TreasureChest!string("pw", "X");
-});
-
-enum unlockIsDeclared = __traits(compiles, {
-    int treasure;
-    bool opened = unlock(TreasureChest!int("pw", 1), "pw", treasure);
-    string text;
-    opened = unlock(TreasureChest!string("pw", "X"), "pw", text);
-});
-
-enum countCopiesIsDeclared = __traits(compiles, {
-    int count = countCopies([1], 1) + countCopies(["a"], "a");
-});
-
-enum totalValueIsDeclared = __traits(compiles, {
-    int whole = totalValue([1]);
-    double fraction = totalValue([1.5]);
-});
+enum chestIsDeclared = __traits(compiles, __traits(identifier, TreasureChest));
+enum unlockIsDeclared = __traits(compiles, __traits(identifier, unlock));
+enum countCopiesIsDeclared = __traits(compiles, __traits(identifier, countCopies));
+enum totalValueIsDeclared = __traits(compiles, __traits(identifier, totalValue));
 
 unittest
 {
@@ -127,6 +111,9 @@ unittest
 
         // Strings cannot be added up
         assert(!__traits(compiles, totalValue(["gem"])));
+
+        // Characters are not numbers
+        assert(!__traits(compiles, totalValue(['a', 'b'])));
     }
     else
     {

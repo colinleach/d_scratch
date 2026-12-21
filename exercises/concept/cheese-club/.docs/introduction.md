@@ -64,9 +64,10 @@ addFive(1) // => 6
 
 ### Named functions
 
-`&name` gives a *function pointer* to a named function, of a different type, written `ReturnType function(Parameters)`.
+For a function declared at the top level of a module, `&name` gives a *function pointer*, of a different type, written `ReturnType function(Parameters)`.
 A function pointer cannot be given where a `delegate` is expected.
-To pass on a named function there, call it from a lambda:
+For a nested function, `&name` gives a `delegate`, which can be passed on directly.
+To pass on a top-level function where a `delegate` is expected, call it from a lambda:
 
 ```d
 int twice(int x)

@@ -22,6 +22,7 @@ Complete `spareCapacity`, which takes an `int`, `load`, and returns, as an `int`
 
 The load must not be negative, and must not be over the limit: state both in `in` contracts.
 The result is never negative: state that in an `out` contract.
+The tests cannot check an `out` contract, since a correct body never breaks it.
 
 ```d
 Harness(120).spareCapacity(40) // => 80
@@ -31,7 +32,7 @@ Harness(120).spareCapacity(40) // => 80
 
 Complete `percentUsed`, which takes an `int`, `load`, and returns, as an `int`, the load as a percentage of the limit, rounded down.
 
-The load must not be negative, and the result is never negative.
+The load must not be negative, and the result is never negative: state each in a contract.
 A load over the limit is allowed here.
 
 ```d
@@ -42,7 +43,8 @@ Harness(120).percentUsed(60) // => 50
 
 Worn harnesses have their rating reduced.
 
-Complete `derate`, which takes an `int`, `amount`, not negative, takes it from the rating, and returns nothing.
+Complete `derate`, which takes an `int`, `amount`, takes it from the rating, and returns nothing.
+The amount must not be negative: state that in an `in` contract.
 
 The rating must be above zero for as long as the harness exists.
 That is a rule of the whole struct, so state it once, in an `invariant`.

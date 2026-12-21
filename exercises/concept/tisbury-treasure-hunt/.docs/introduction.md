@@ -2,8 +2,6 @@
 
 ## Tuples
 
-### Tuples
-
 A *tuple* groups a fixed number of values, which may have different types, into one value.
 D's tuple is the `Tuple` type from `std.typecons`, and the function `tuple` makes a value.
 The types of the elements are given after a `!`:
@@ -39,7 +37,8 @@ ann[0]   // => "Ann"
 ```
 
 Here `Person("Ann", 36)` makes a tuple of that type, giving the elements in order.
-A variable declared as `Person empty;`, or the value `Person.init`, has each element at its initial value.
+To return a tuple whose fields have names, use the name of its type in this way: `tuple("Ann", 36)` is of a different type, without names, and does not compile there.
+A variable declared as `Person empty;`, or the value `Person.init`, has each element at its initial value, such as `""` for a `string` and 0 for an `int`.
 
 ### Comparing
 

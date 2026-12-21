@@ -10,7 +10,7 @@ string report(int first, int second, string operation)
     assert(false, "Please implement the report function");
 }
 
-string countedCalculate(int first, int second, string operation, ref int attempts)
+string countedCalculate(int first, int second, string operation, ref int failures)
 {
     assert(false, "Please implement the countedCalculate function");
 }
@@ -51,7 +51,7 @@ unittest
     // An empty operation
     assertThrown!Exception(calculate(8, 2, ""));
 
-    // Its own message
+    // The message for an empty operation
     assert(collectExceptionMsg(calculate(8, 2, ""))
         == "The operation is empty");
 }
@@ -65,7 +65,7 @@ unittest
     // Dividing by zero
     assertThrown!Exception(calculate(512, 0, "/"));
 
-    // The message
+    // The message for dividing by zero
     assert(collectExceptionMsg(calculate(512, 0, "/"))
         == "Division by zero is not allowed");
 
@@ -95,21 +95,26 @@ unittest
 
 unittest
 {
-    // Task 5: Count the attempts
+    // Task 5: Count the failures
 
     import std.exception : assertThrown;
 
-    int attempts = 0;
+    int failures = 0;
 
     // The result
-    assert(countedCalculate(2, 3, "*", attempts) == "2 * 3 = 6");
+    assert(countedCalculate(2, 3, "*", failures) == "2 * 3 = 6");
 
-    // One attempt
-    assert(attempts == 1);
+    // A calculation that works is not counted
+    assert(failures == 0);
 
     // A failure is still thrown
-    assertThrown!Exception(countedCalculate(2, 0, "/", attempts));
+    assertThrown!Exception(countedCalculate(2, 0, "/", failures));
 
-    // A failed attempt counts too
-    assert(attempts == 2);
+    // A failure is counted
+    assert(failures == 1);
+
+    assertThrown!Exception(countedCalculate(2, 3, "?", failures));
+
+    // Every kind of failure counts
+    assert(failures == 2);
 }

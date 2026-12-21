@@ -5,7 +5,7 @@ Your job is to describe the game world to the players.
 
 The file declares the structs `Character` and `Destination`, and the enum `TravelMethod`.
 The functions are for you to declare as well as to write, and most of them share the name `describe`.
-The tests check for each one with `static if`, and stop with a message such as `Please write a describe function that takes a Destination and returns a string` while it is missing.
+Until you have written each one, the tests stop with a message such as `Please write a describe function that takes a Destination and returns a string`.
 
 ## 1. Describe a character
 

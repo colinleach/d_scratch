@@ -2,13 +2,11 @@
 
 ## Learning D
 
-In general, exercism assumes you already know the syntax and mechanisms
-of a language in a particular track.  However, knowing the syntax of a
-language is merely the first step in gaining expertise in a language.
-Exercism allows you to practice solving problems and share discussion
-with other programmers who have solved the same problem.  It is from
-the shared discussion that we gain expertise and insight into becoming
-better programmers.
+If you are new to D, start with the concepts on this track.
+Each one introduces a part of the language, and has an exercise to practice it.
+They assume that you can already program in another language, such as Python, JavaScript or Java.
+
+If you already know D, the practice exercises let you solve larger problems, and discuss your solutions with other programmers.
 
 Here are a couple of resources to get you started:
 
@@ -17,14 +15,12 @@ Here are a couple of resources to get you started:
 * [D Tutorials](https://wiki.dlang.org/Tutorials)
 * [Overview of D's unique features](http://dlang.org/overview.html)
 * [Common questions about D](http://dlang.org/faq.html)
-* [DConf](http://dconf.org/2016/index.html) presentations and videos on YouTube
+* [DConf](https://dconf.org/) presentations and videos on YouTube
 
 To get more help:
 
-* Ask questions in the [#d](irc://irc.freenode.net/d) IRC channel on freenode ([web
-  interface](https://kiwiirc.com/client/irc.freenode.net/d))
 * Get help at [D.learn](http://forum.dlang.org/group/learn)
-* Open an issue at the [D bugtracker](https://issues.dlang.org/)
+* Open an issue at the [issue tracker of the D compiler](https://github.com/dlang/dmd/issues)
 
 ## Test-Driven Development
 

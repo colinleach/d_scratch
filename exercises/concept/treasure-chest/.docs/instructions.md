@@ -3,7 +3,7 @@
 In this exercise you are going to make a treasure chest that can hold a treasure of any type, and some tools for piles of treasure.
 
 The file is nearly empty: the struct and the functions are all templates that you write.
-The tests check for each one with `static if`, and stop with a message such as `Please write the unlock function template` while it is missing.
+Until you have written each one, the tests stop with a message such as `Please write the unlock function template`.
 
 ## 1. Define the treasure chest
 
@@ -40,7 +40,7 @@ countCopies([1, 2, 1, 1], 1) // => 3
 ## 4. Add up the value of a pile
 
 Write a function template `totalValue`, which takes an array of numbers, `pile`, and returns their total, of the same type as the elements.
-It only accepts numbers: a call with an array of strings does not compile.
+It only accepts numbers: a call with an array of strings, or of characters, does not compile.
 
 ```d
 totalValue([10, 20, 30]) // => 60

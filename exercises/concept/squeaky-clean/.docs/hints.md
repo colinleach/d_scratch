@@ -4,6 +4,7 @@
 
 - The book *Programming in D* has a chapter about [characters][ref-book-characters].
 - The module [`std.uni`][ref-phobos-std-uni] has functions for all Unicode characters, and [`std.ascii`][ref-phobos-std-ascii] for ASCII ones.
+- The [Loops concept][concept-loops] describes `foreach` and `continue`.
 
 ## 1. Replace hyphens with underscores
 
@@ -29,6 +30,7 @@
 - Append to the result what each character turns into, using your earlier functions.
 - Think about the order of the functions, so that the hyphen added before a small letter is kept.
 
+[concept-loops]: https://exercism.org/tracks/d/concepts/loops
 [ref-book-characters]: https://ddili.org/ders/d.en/characters.html
 [ref-phobos-std-ascii]: https://dlang.org/phobos/std_ascii.html
 [ref-phobos-std-uni]: https://dlang.org/phobos/std_uni.html

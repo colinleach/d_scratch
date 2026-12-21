@@ -46,6 +46,7 @@ arrays -->|slices| slices["elyses-enchantments"]
 style slices fill:#0f0
 
 arrays -->|functions| functions["lasagna-master"]
+strings -->|functions| functions["lasagna-master"]
 style functions fill:#0f0
 
 functions -->|default-parameters| default-parameters["lillys-lasagna-leftovers"]
@@ -72,8 +73,7 @@ style operator-overloading fill:#0f0
 strings -->|string-formatting| string-formatting["party-robot"]
 style string-formatting fill:#0f0
 
-arrays -->|type-conversion| type-conversion["lucky-numbers"]
-strings -->|type-conversion| type-conversion["lucky-numbers"]
+functions -->|type-conversion| type-conversion["lucky-numbers"]
 style type-conversion fill:#0f0
 
 strings -->|integer-types| integer-types["hyperinflation-hits-hyperia"]
@@ -85,8 +85,7 @@ style bitwise-operations fill:#0f0
 conditionals -->|recursion| recursion["pipers-pie"]
 style recursion fill:#0f0
 
-loops -->|associative-arrays| associative-arrays["gross-store"]
-strings -->|associative-arrays| associative-arrays["gross-store"]
+functions -->|associative-arrays| associative-arrays["gross-store"]
 style associative-arrays fill:#0f0
 
 string-formatting -->|tuples| tuples["tisbury-treasure-hunt"]
@@ -94,9 +93,9 @@ arrays -->|tuples| tuples["tisbury-treasure-hunt"]
 style tuples fill:#0f0
 
 slices -->|multi-dimensional-arrays| multi-dimensional-arrays["exercism-matrix"]
+functions -->|multi-dimensional-arrays| multi-dimensional-arrays["exercism-matrix"]
 style multi-dimensional-arrays fill:#0f0
 
-functions -->|higher-order-functions| higher-order-functions["cheese-club"]
 multi-dimensional-arrays -->|higher-order-functions| higher-order-functions["cheese-club"]
 style higher-order-functions fill:#0f0
 
@@ -110,6 +109,7 @@ string-formatting -->|nullable| nullable["name-badges"]
 structs -->|nullable| nullable["name-badges"]
 style nullable fill:#0f0
 
+functions -->|exceptions| exceptions["calculator-conundrum"]
 string-formatting -->|exceptions| exceptions["calculator-conundrum"]
 switch-statements -->|exceptions| exceptions["calculator-conundrum"]
 style exceptions fill:#0f0
@@ -125,6 +125,7 @@ classes -->|inheritance| inheritance["wizards-and-warriors"]
 style inheritance fill:#0f0
 
 inheritance -->|interfaces| interfaces["remote-control-competition"]
+slices -->|interfaces| interfaces["remote-control-competition"]
 style interfaces fill:#0f0
 
 overloading -->|templates| templates["treasure-chest"]
@@ -141,8 +142,9 @@ style contracts fill:#0f0
 ranges -->|regular-expressions| regular-expressions["regular-chatbot"]
 style regular-expressions fill:#0f0
 
+functions -->|randomness| randomness["captains-log"]
+slices -->|randomness| randomness["captains-log"]
 string-formatting -->|randomness| randomness["captains-log"]
-arrays -->|randomness| randomness["captains-log"]
 style randomness fill:#0f0
 
 exceptions -->|dates-times| dates-times["booking-up-for-beauty"]

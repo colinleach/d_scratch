@@ -36,6 +36,7 @@ struct Harness
     }
 
     void derate(int amount)
+    in (amount >= 0)
     {
         rating -= amount;
     }

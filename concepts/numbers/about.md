@@ -17,7 +17,7 @@ int.max + 1 // => -2147483648
 
 ### Literals
 
-An integer literal is an `int` if it fits, and a `long` if it does not.
+A decimal integer literal is an `int` if it fits, and a `long` if it does not.
 Underscores can separate the digits of a long number, to make it easier to read, and they do not change its value:
 
 ```d
@@ -31,7 +31,9 @@ Underscores can separate the digits of a long number, to make it easier to read,
 
 `/` on two integers is *integer division*: the result is an integer, with the fractional part discarded, which rounds towards zero.
 `%` gives the remainder, which has the sign of the left operand.
-This is the same in C, Java, JavaScript and C#, but not in Python.
+C, Java and C# do the same.
+In JavaScript, `%` works this way, but `/` keeps the fractional part.
+In Python, `//` rounds down, and `%` takes the sign of the right operand.
 
 ```d
 7 / 2   // => 3
@@ -87,7 +89,8 @@ price // => nan
 ```
 
 `nan` is a deliberately obvious wrong answer, which spreads through any calculation that uses it: `price * 2` is also `nan`.
-A comparison with `nan` is never true, not even `nan == nan`, so [`isNaN`][ref-phobos-isnan], from `std.math`, is the way to check for it.
+Every comparison with `nan` is false, even `nan == nan`, except `!=`, which is always true.
+[`isNaN`][ref-phobos-isnan], from `std.math`, is the way to check for it.
 
 ### Rounding errors
 
@@ -105,6 +108,8 @@ x + y == 0.3        // => false
 isClose(x + y, 0.3) // => true
 ```
 
+With literals, `0.1 + 0.2 == 0.3` is `true`, because the compiler works it out itself, with more digits than a `double` has.
+
 By default `isClose` allows a relative difference of one part in a billion (`1e-9`).
 When the expected value is 0, a relative difference means nothing, so give an absolute tolerance too: `isClose(result, 0.0, 0.0, 1e-9)`.
 
@@ -120,7 +125,8 @@ When an operation has an `int` and a `double`, the `int` is converted to a `doub
 So `7 / 2` is `3`, but `7 / 2.0` is `3.5`.
 
 D converts an integer to a larger integer type, such as a `long`, or to a `double`, without being asked, though a very large integer may lose its last digits as a `double`.
-It refuses to convert to a smaller type, because information could be lost:
+It refuses to convert a `double` to an integer type, or a `long` to an `int`, because information could be lost.
+It does allow a `double` to become a `float`, which has fewer digits:
 
 ```d
 double d = 2.9;

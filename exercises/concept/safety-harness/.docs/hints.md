@@ -3,6 +3,7 @@
 ## General
 
 - The book *Programming in D* has chapters about [contracts][ref-book-contracts] and [invariants][ref-book-invariant].
+- The [Structs concept][concept-structs] describes constructors and member functions.
 
 ## 1. Rig a harness
 
@@ -21,5 +22,6 @@
 
 - The `invariant` block goes inside the struct, and uses `assert`.
 
+[concept-structs]: https://exercism.org/tracks/d/concepts/structs
 [ref-book-contracts]: https://ddili.org/ders/d.en/contracts.html
 [ref-book-invariant]: https://ddili.org/ders/d.en/invariant.html

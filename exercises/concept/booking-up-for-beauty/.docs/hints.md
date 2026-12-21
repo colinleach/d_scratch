@@ -28,7 +28,7 @@
 ## 6. Describe the appointment
 
 - [`format`][ref-phobos-format] can pad a number with zeros.
-- The month is a member of an enum, which can be converted to a number with `cast(int)`.
+- `%d` shows a month as its number, and `%s` as its short name.
 
 ## 7. Find the anniversary
 

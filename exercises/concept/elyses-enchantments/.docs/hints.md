@@ -4,6 +4,7 @@
 
 - The book *Programming in D* has a chapter about [slices and other array features][ref-book-slices].
 - `$` stands for the length of the array inside square brackets.
+- The [Arrays concept][concept-arrays] describes indexing, `.length` and joining with `~`.
 
 ## 1. Retrieve a card from a stack
 
@@ -39,4 +40,5 @@
 
 - The array knows how many elements it has.
 
+[concept-arrays]: https://exercism.org/tracks/d/concepts/arrays
 [ref-book-slices]: https://ddili.org/ders/d.en/slices.html

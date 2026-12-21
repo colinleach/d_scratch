@@ -7,7 +7,7 @@ Production cars are also doing well, and the team wants to publish a ranking of 
 
 The file declares the interfaces `RemoteControlCar` and `Named`, which are empty, and the classes `ProductionCar` and `ExperimentalCar` with the headers of their methods.
 The methods of the interfaces, the fields of the classes, and the lists of the interfaces that the classes implement are for you to write.
-The tests check for them with `static if`, and stop with a message that says what is missing.
+Until you have written them, the tests stop with a message that says what is missing.
 
 ## 1. Share an interface
 
@@ -28,9 +28,23 @@ car.distanceTravelled() // => 10
 Complete the `race` function, which takes a `RemoteControlCar`, `car`, and an `int`, `times`, and returns nothing.
 It drives the car that many times.
 
+```d
+RemoteControlCar car = new ProductionCar;
+race(car, 3);
+car.distanceTravelled() // => 30
+```
+
 ## 3. Add up the distances
 
 Complete the `totalDistance` function, which takes a `RemoteControlCar[]`, `cars`, and returns, as an `int`, the distance that all of them have travelled.
+
+```d
+RemoteControlCar slow = new ProductionCar;
+RemoteControlCar fast = new ExperimentalCar;
+slow.drive();
+fast.drive();
+totalDistance([slow, fast]) // => 30
+```
 
 ## 4. Rank the production cars
 

@@ -52,7 +52,7 @@ unittest
 
 unittest
 {
-    // Task 2: Format a coordinate
+    // Task 2: Convert a coordinate
 
     // The number comes first
     assert(convertCoordinate("2A").number == '2');

@@ -16,5 +16,6 @@
   "forked_from": [
     "sather/safety-harness"
   ],
+  "icon": "last-will",
   "blurb": "Learn about contracts by checking the loads on a circus safety harness."
 }

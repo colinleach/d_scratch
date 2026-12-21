@@ -81,7 +81,8 @@ named is null // => false, as a Car implements Named
 ## Ordering objects
 
 Classes can be compared with `<`, `>` and the rest, but have to say how.
-Two methods, from `Object`, are overridden for this, and take the other object as an `Object`, which is cast to the class:
+Two methods of `Object` can be overridden, and take the other object as an `Object`, which is cast to the class.
+`opCmp` serves `<`, `<=`, `>` and `>=`, and `sort`, while `opEquals` serves `==` and `!=`:
 
 ```d
 class Version
@@ -102,13 +103,19 @@ class Version
     override int opCmp(Object other) const
     {
         auto v = cast(Version) other;
-        return number - v.number;
+
+        if (number < v.number)
+        {
+            return -1;
+        }
+
+        return number > v.number ? 1 : 0;
     }
 }
 ```
 
 `opCmp` returns a negative number, 0 or a positive number, as the [Operator Overloading concept][concept-operator-overloading] describes for structs.
-Subtracting the numbers is fine for small values, but can overflow for large ones.
+`return number - v.number;` is shorter, but can overflow for large numbers.
 
 ## Interface or base class
 

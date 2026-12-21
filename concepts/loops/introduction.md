@@ -70,5 +70,25 @@ for (int i = 0; i < 4; i++)
 }
 ```
 
-Inside any loop, `break` leaves the loop at once, and `continue` goes straight on to the next run.
+Inside any loop, `break` leaves the loop at once, and `continue` goes straight on to the next run:
+
+```d
+int sum = 0;
+
+foreach (i; 0 .. 10)
+{
+    if (i == 2)
+    {
+        continue; // leave out 2
+    }
+    if (i > 4)
+    {
+        break; // stop for good
+    }
+    sum += i;
+}
+
+sum // => 8, as 0 + 1 + 3 + 4
+```
+
 A `return` inside a loop ends the whole function.

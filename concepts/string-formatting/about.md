@@ -27,7 +27,7 @@ format("%s has %d items costing %.2f", "Ann", 3, 4.5)
 It shows an array as `[1, 2]`, a `bool` as `true`, and a `double` as `writeln` does, with six significant digits.
 
 A specifier that does not fit its value, such as `%d` with a string, stops the program with a `FormatException`.
-So does a format string that has more specifiers than there are values.
+So does a format string that has more specifiers than there are values, or fewer.
 `format!"..."`, with the format string after the `!`, makes the compiler check them instead:
 
 ```d

@@ -32,7 +32,8 @@ count = 5;
 count.get // => 5
 ```
 
-Calling `get` on an empty `Nullable` stops the program with an error.
+Calling `get` on an empty `Nullable` stops the program with the error ``Called `get' on null Nullable!int``.
+The line number in that message is in the library, not in your file.
 So test with `isNull` first, or give `get` a fallback, which it returns when there is no value:
 
 ```d

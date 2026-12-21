@@ -34,50 +34,58 @@ unittest
 {
     // Task 1: Generate a random planet class
 
-    bool[string] seen;
+    import std.algorithm.searching : canFind;
+
+    const classes = ["D", "H", "J", "K", "L", "M", "N", "R", "T", "Y"];
+    string[] seen; // each class that has come up
 
     foreach (i; 0 .. 1000)
     {
-        seen[randomPlanetClass()] = true;
+        string name = randomPlanetClass();
+
+        // It is one of the ten classes
+        assert(canFind(classes, name));
+
+        if (!canFind(seen, name))
+        {
+            seen ~= name;
+        }
     }
 
     // Every class comes up
     assert(seen.length == 10);
-
-    // Each of them is one of the ten classes
-    foreach (name; ["D", "H", "J", "K", "L", "M", "N", "R", "T", "Y"])
-    {
-        assert(name in seen);
-    }
 }
 
 unittest
 {
     // Task 2: Generate a registry number
 
-    import std.conv : to;
-
-    int lowest = 9999;
-    int highest = 1000;
+    // Texts of the same length are in the same order as the numbers in them
+    string lowest = "NCC-9999";
+    string highest = "NCC-1000";
 
     foreach (i; 0 .. 1000)
     {
         immutable registry = randomShipRegistryNumber();
 
-        // The form is NCC- and four digits
+        // The form is NCC- and four more characters
         assert(registry.length == 8 && registry[0 .. 4] == "NCC-");
 
-        immutable number = registry[4 .. $].to!int;
+        foreach (c; registry[4 .. $])
+        {
+            // Each of the four is a digit
+            assert(c >= '0' && c <= '9');
+        }
 
-        // The number is from 1000 to 9999
-        assert(number >= 1000 && number <= 9999);
+        // The number is 1000 or more
+        assert(registry[4] != '0');
 
-        lowest = number < lowest ? number : lowest;
-        highest = number > highest ? number : highest;
+        lowest = registry < lowest ? registry : lowest;
+        highest = registry > highest ? registry : highest;
     }
 
     // The numbers are spread out
-    assert(lowest < 2000 && highest > 9000);
+    assert(lowest < "NCC-2000" && highest > "NCC-9000");
 }
 
 unittest
@@ -91,7 +99,7 @@ unittest
     {
         immutable date = randomStardate();
 
-        // The stardate is in the first season
+        // The stardate is from 41000 up to 42000
         assert(date >= 41_000 && date < 42_000);
 
         lowest = date < lowest ? date : lowest;
@@ -115,7 +123,7 @@ unittest
     {
         immutable date = roundedStardate();
 
-        // The stardate is in the first season
+        // The stardate is from 41000 to 42000
         assert(date >= 41_000 && date <= 42_000);
 
         // There is at most one decimal place
@@ -136,7 +144,7 @@ unittest
     import std.algorithm.searching : canFind;
 
     const ships = ["NCC-5011", "NCC-1228", "NCC-7039", "NCC-3978", "NCC-1476"];
-    bool[string] seen;
+    string[] seen; // each ship that has been picked first
 
     foreach (i; 0 .. 200)
     {
@@ -149,9 +157,12 @@ unittest
         assert(picked[0] != picked[1]);
 
         // They come from the list
-        assert(ships.canFind(picked[0]) && ships.canFind(picked[1]));
+        assert(canFind(ships, picked[0]) && canFind(ships, picked[1]));
 
-        seen[picked[0]] = true;
+        if (!canFind(seen, picked[0]))
+        {
+            seen ~= picked[0];
+        }
     }
 
     // Every ship can be picked
@@ -168,6 +179,8 @@ unittest
 {
     // Task 6: Roll dice that can be repeated
 
+    import std.algorithm.searching : canFind;
+
     const rolls = rollDice(1000, 7);
 
     // The number of dice asked for
@@ -177,6 +190,12 @@ unittest
     {
         // Each die shows 1 to 6
         assert(roll >= 1 && roll <= 6);
+    }
+
+    foreach (face; 1 .. 7)
+    {
+        // Every face from 1 to 6 comes up
+        assert(canFind(rolls, face));
     }
 
     // The same seed gives the same rolls

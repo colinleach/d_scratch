@@ -50,6 +50,9 @@ unittest
 
         // Another precision
         assert(fine.precision == 5);
+
+        // The precision is read-only
+        assert(!__traits(compiles, machine.precision = 4));
     }
     else
     {
@@ -146,5 +149,8 @@ unittest
 
         // The result may be negative
         assert(coarse.displayWeight == "-3.0 kg");
+
+        // The text is read-only
+        assert(!__traits(compiles, coarse.displayWeight = "1.0 kg"));
     }
 }

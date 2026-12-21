@@ -34,7 +34,7 @@ When a function has no other arguments, the parentheses may be left out:
 n.twice // => 8
 ```
 
-Use this for functions that read like a property of the value, such as `s.length`, and keep the parentheses for those that do something, as in `s.strip()`.
+Use this for functions that read like a property of the value, such as `n.twice`, and keep the parentheses for those that do something, as in `s.strip()`.
 
 ## Chaining
 
@@ -68,10 +68,12 @@ This is the style of most D code that uses the standard library, which the [Rang
 A function that is a *member* of a type, the way the [Structs concept][concept-structs] describes, takes precedence over a free function with the same name:
 if `x` has its own member `f`, `x.f(y)` calls it, and never the free function.
 
-## Not a way to reach private members
+## No extra access
 
-UFCS is only a different way to write the call.
-A free function cannot use anything of a type's that the type keeps private to itself.
+UFCS is only a different way to write the call, and gives no extra access to a type.
+A free function in another module cannot use the members that a type marks `private`.
+In the same module it can, as any code there can, which the [Classes concept][concept-classes] explains.
 
+[concept-classes]: https://exercism.org/tracks/d/concepts/classes
 [concept-ranges]: https://exercism.org/tracks/d/concepts/ranges
 [concept-structs]: https://exercism.org/tracks/d/concepts/structs

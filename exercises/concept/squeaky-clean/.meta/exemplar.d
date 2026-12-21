@@ -20,8 +20,12 @@ string toKebabCase(dchar c)
     if (isUpper(c))
     {
         result ~= '-';
+        result ~= toLower(c);
     }
-    result ~= toLower(c);
+    else
+    {
+        result ~= c;
+    }
 
     return result;
 }

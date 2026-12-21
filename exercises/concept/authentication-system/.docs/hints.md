@@ -3,6 +3,7 @@
 ## General
 
 - The book *Programming in D* has a chapter about [`const` and `immutable`][ref-book-const].
+- The [Associative Arrays concept][concept-associative-arrays] describes `.keys`, and how to sort them.
 
 ## 1. Allow reading a const system
 
@@ -21,5 +22,6 @@
 - Get the keys, sort them, and then make an `immutable` copy.
 - [`sort`][ref-phobos-sort] changes the array that it is given.
 
+[concept-associative-arrays]: https://exercism.org/tracks/d/concepts/associative-arrays
 [ref-book-const]: https://ddili.org/ders/d.en/const_and_immutable.html
 [ref-phobos-sort]: https://dlang.org/phobos/std_algorithm_sorting.html#sort

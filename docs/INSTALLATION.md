@@ -2,7 +2,7 @@
 
 The D language track requires that you have the following software installed on your system:
 
-* a D version 2 compiler
+* a D version 2 compiler, DMD 2.113 or later if possible, since the website tests solutions with DMD 2.113
 * (optional but recommended) DUB
 
 ## Prerequisite: D version 2 Compiler

@@ -5,7 +5,7 @@ Solve each task with a regular expression.
 
 ## 1. Recognize a command
 
-A message is a command when it begins with the word "Chatbot", in any mixture of capitals and small letters.
+A message is a command when it begins with "Chatbot", in any mixture of capitals and small letters.
 
 Complete the `isValidCommand` function, which takes a `string`, `message`, and returns a `bool`.
 

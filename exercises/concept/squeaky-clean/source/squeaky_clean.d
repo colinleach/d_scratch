@@ -136,6 +136,9 @@ unittest
     // Greek letters
     assert(clean("xαω") == "x??");
 
+    // A Greek capital letter
+    assert(clean("aΩ") == "a-ω");
+
     // Characters with accents
     assert(clean("àḃç") == "àḃç");
 

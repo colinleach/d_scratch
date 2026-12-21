@@ -1,6 +1,6 @@
 # Instructions
 
-You have been tempted back to Hyperia, with its high inflation, by a very large daily rate.
+You have been tempted to Hyperia, a country with very high inflation, by a very large daily rate.
 The Central Bank now allows US dollars as a second currency, so the accounting system needs amounts of money that know their currency.
 
 The file declares the struct `CurrencyAmount`, with these fields:
@@ -10,7 +10,8 @@ The file declares the struct `CurrencyAmount`, with these fields:
 - `memo`, a `string`, a note about what the money is for.
 
 The operator functions are for you to declare as well as to write.
-The tests check for each one, and stop with a message such as `Please write opCmp` while it is missing.
+Until you have written each one, the tests stop with a message such as `Please write opCmp`.
+Tasks 3 and 4 both use `opBinary`, so in task 4 the message also appears when the function is there, but does not compile.
 
 In tasks 2, 3 and 6, the two amounts are always in the same currency.
 

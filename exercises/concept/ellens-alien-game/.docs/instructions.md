@@ -4,7 +4,7 @@ Ellen is making a game in which the player fights aliens, and has asked you to p
 
 The file declares the class `Alien` with the headers of its methods, and the header of the function `hitAll`.
 The fields and the constructor of `Alien` are for you to write.
-The tests check for them with `static if`, and stop with a message such as `Please add the fields and the constructor of Alien` while they are missing.
+Until you have written them, the tests stop with the message `Please add the fields and the constructor of Alien`.
 
 ## 1. Create the Alien class
 
@@ -55,6 +55,7 @@ alien.xCoordinate     // => 5
 Complete the `collisionDetection` method, which takes an `Alien`, `other`.
 It returns `true` if the two aliens are at the same place, and `false` otherwise.
 If `other` is `null`, there is no collision.
+Using a `null` reference crashes the tests, and the message is then only `Program exited with code -11`, with no line number.
 
 ```d
 new Alien(3, 6).collisionDetection(new Alien(3, 6)) // => true

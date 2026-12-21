@@ -3,6 +3,7 @@
 ## General
 
 - The book *Programming in D* has a chapter about [inheritance][ref-book-inheritance].
+- The [Classes concept][concept-classes] describes constructors, and how a variable refers to an object.
 
 ## 1. Create the Warrior class
 
@@ -22,4 +23,5 @@
 
 - A `cast` to a subclass gives `null` for an object of another class.
 
+[concept-classes]: https://exercism.org/tracks/d/concepts/classes
 [ref-book-inheritance]: https://ddili.org/ders/d.en/inheritance.html

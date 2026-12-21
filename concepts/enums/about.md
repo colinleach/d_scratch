@@ -121,7 +121,8 @@ string describe(Color c)
 If a member is missing, the code does not compile:
 
 ```text
-Error: missing cases for `enum` members in `final switch`: `Color.blue`
+Error: missing cases for `enum` members in `final switch`:
+       `blue`
 ```
 
 So when a member is added to the enum, the compiler points to every `final switch` that needs a new case.
@@ -138,7 +139,10 @@ enum maxSpeed = 100;
 This is not a new type: `maxSpeed` is an `int`.
 The name is camelCase, as for any other value.
 
+The value of such a constant is worked out by the compiler, even when it comes from a function, as the [Compile-time concept][concept-compile-time] shows.
+
 [concept-basics]: https://exercism.org/tracks/d/concepts/basics
+[concept-compile-time]: https://exercism.org/tracks/d/concepts/compile-time
 [concept-integer-types]: https://exercism.org/tracks/d/concepts/integer-types
 [concept-loops]: https://exercism.org/tracks/d/concepts/loops
 [concept-switch-statements]: https://exercism.org/tracks/d/concepts/switch-statements

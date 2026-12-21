@@ -28,6 +28,9 @@ Conversions go one way:
 - an `immutable` value converts to `const` without a cast;
 - `const` does not convert to mutable or to `immutable`, as that would break the promise.
 
+The last rule is for data that is shared, such as arrays and class objects.
+A plain value, such as an `int`, is simply copied, so a `const int` can be assigned to an `int`.
+
 ```d
 int[] mutable = [1];
 const int[] c = mutable;  // fine
@@ -93,7 +96,7 @@ The [Classes concept][concept-classes] describes classes and methods.
 ## In parameters
 
 A parameter marked `in`, from the [Functions concept][concept-functions], is `const`, with a promise not to keep the value after the function returns, which the compiler checks only with an extra option.
-A parameter marked `const` accepts a mutable, a `const` and an `immutable` argument alike, which a parameter of an `immutable` type does not.
+A parameter marked `const` accepts a mutable, a `const` and an `immutable` argument alike, which a parameter of an `immutable` array type does not.
 
 ## Constants
 
@@ -115,7 +118,10 @@ A promise is only a promise if breaking it is an error.
 static assert(!__traits(compiles, { const int[] z = [1]; z[0] = 2; }));
 ```
 
+The [Compile-time concept][concept-compile-time] shows how the value of an `enum` is worked out.
+
 [concept-classes]: https://exercism.org/tracks/d/concepts/classes
+[concept-compile-time]: https://exercism.org/tracks/d/concepts/compile-time
 [concept-enums]: https://exercism.org/tracks/d/concepts/enums
 [concept-functions]: https://exercism.org/tracks/d/concepts/functions
 [concept-slices]: https://exercism.org/tracks/d/concepts/slices

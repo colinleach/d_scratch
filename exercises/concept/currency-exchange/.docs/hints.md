@@ -4,6 +4,7 @@
 
 - The book *Programming in D* has chapters about [arithmetic][ref-book-arithmetic] and [floating-point types][ref-book-floating-point].
 - A function that you wrote for an earlier task can be called in a later one.
+- The [Booleans concept][concept-booleans] describes the values that comparisons give.
 
 ## 1. Estimate the value after exchange
 
@@ -33,6 +34,7 @@
 - A percentage is a number of hundredths: be careful when you divide an `int` by another `int`.
 - Then your functions from tasks 1, 4 and 3 do the rest, one after another.
 
+[concept-booleans]: https://exercism.org/tracks/d/concepts/booleans
 [ref-book-arithmetic]: https://ddili.org/ders/d.en/arithmetic.html
 [ref-book-cast]: https://ddili.org/ders/d.en/cast.html
 [ref-book-floating-point]: https://ddili.org/ders/d.en/floating_point.html

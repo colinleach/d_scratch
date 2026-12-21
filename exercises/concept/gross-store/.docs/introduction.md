@@ -2,8 +2,6 @@
 
 ## Associative Arrays
 
-### Associative arrays
-
 An *associative array* holds values that are looked up by a key, instead of by a position.
 Other languages call it a dictionary or a map.
 Its type is written `ValueType[KeyType]`, so `int[string]` maps `string` keys to `int` values:
@@ -33,9 +31,22 @@ ages.remove("bob");
 ### Missing keys
 
 Reading a key that is not there stops the program with a `RangeError`.
-The `in` operator tells whether a key is present.
-It gives a *pointer* to the value, or `null` when there is none.
-A pointer says where a value is kept, and `*` reads the value there:
+The `in` operator tests whether a key is present, and `!in` whether it is missing:
+
+```d
+if ("ada" in ages)
+{
+    // the key is there
+}
+
+if ("zed" !in ages)
+{
+    // the key is not there
+}
+```
+
+`in` does not give a `bool`, but a *pointer* to the value, or `null` when there is none, so `return key in ages;` does not compile in a function that returns a `bool`.
+A pointer says where a value is kept, and `*` reads the value there, which saves looking it up again:
 
 ```d
 if (auto age = "ada" in ages)
@@ -77,4 +88,11 @@ sort(names); // names is ["ada", "cy"]
 
 ### Passing to functions
 
-Declare a parameter `ref` when a function is to add to or remove from the caller's associative array.
+Declare a parameter `ref` when a function is to add to or remove from the caller's associative array:
+
+```d
+void addPerson(ref int[string] ages, string name)
+{
+    ages[name] = 0;
+}
+```

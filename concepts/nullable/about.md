@@ -54,8 +54,8 @@ count.nullify();
 count.get(0) // => 0, the fallback
 ```
 
-A `Nullable` also acts as the value inside it, where that is unambiguous: `count == 5` compares the value.
-Arithmetic needs `get`: `count + 1` does not compile, `count.get + 1` does.
+`==` can compare a `Nullable` with a plain value, as in `count == 5`.
+Anything else needs `get`: `count + 1` and `count < 6` do not compile, but `count.get + 1` does.
 
 `writeln` shows the value of a `Nullable`, or `Nullable.null` when it is empty.
 
@@ -91,7 +91,8 @@ firstEven([3, 5]).isNull     // => true
 D has a built-in `null`, but only some types can be null:
 
 - a *class reference*, which the [Classes concept][concept-classes] covers, is null when it refers to no object;
-- an array or a slice that has not been given a value is null, with length 0, and `"x" in aa` for an [associative array][concept-associative-arrays] gives null when there is no such key;
+- an array or a slice that has not been given a value is null, with length 0;
+- `"x" in aa` for an [associative array][concept-associative-arrays] gives null when there is no such key;
 - a *pointer* can be null.
 
 Test for `null` with `is`, not `==`:
@@ -103,7 +104,10 @@ items is null  // => true
 
 An `int`, a `double` or a struct cannot be `null`, which is why `Nullable` exists.
 
+The [Pointers concept][concept-pointers] says more about pointers.
+
 [concept-associative-arrays]: https://exercism.org/tracks/d/concepts/associative-arrays
 [concept-classes]: https://exercism.org/tracks/d/concepts/classes
+[concept-pointers]: https://exercism.org/tracks/d/concepts/pointers
 [concept-templates]: https://exercism.org/tracks/d/concepts/templates
 [ref-phobos-nullable]: https://dlang.org/phobos/std_typecons.html#Nullable

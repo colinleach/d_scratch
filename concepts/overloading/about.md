@@ -102,7 +102,8 @@ An enum member, from the [Enums concept][concept-enums], is a different type fro
 
 ## Names from several modules
 
-Overloads defined in different modules do not mix by themselves: when a name is imported from two modules, the compiler reports a conflict.
+Functions with the same name can be imported from different modules.
+If functions from more than one module fit a call, the compiler reports a conflict, even if one of them fits better.
 This is a more advanced matter, which this syllabus does not cover.
 
 [concept-default-parameters]: https://exercism.org/tracks/d/concepts/default-parameters

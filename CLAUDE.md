@@ -53,7 +53,7 @@ bin/configlet fmt -e <slug>
 bin/configlet generate
 
 # After changing prerequisites: check config.json against the roadmap, the concept- link rules,
-# and (heuristically, once it has patterns) that each exemplar uses only concepts up its chain
+# and (heuristically) that each exemplar uses only concepts up its chain
 bin/check-prerequisites [--strict] [--quiet]
 
 # Regenerate the Mermaid concept tree from the syllabus roadmap, once there is one (the `flowchart` skill)
@@ -210,7 +210,5 @@ Before finishing, look at `git status` and `git diff`, and run the checks that f
 
 ## Stale material: don't trust
 
-- `docs/TESTS.md` and `exercises/shared/.docs/tests.md` describe the practice exercises' `allTestsEnabled` workflow, and `exercises/shared/.docs/tests.md` names it `all_tests_enabled`.
-  Neither says that the test runner enables every test, or that the first failure stops the rest.
 - Some practice stubs have functions with only a `// implement this function` comment, which does not compile; others have no stub code at all.
   Neither is a model for concept exercise stubs (see the `add-concept-exercise` skill).

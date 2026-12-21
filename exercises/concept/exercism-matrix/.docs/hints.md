@@ -3,6 +3,7 @@
 ## General
 
 - The book *Programming in D* has a chapter about [arrays][ref-book-arrays], which includes arrays of arrays.
+- The rows that you are given are `const`, so make a copy of a row with `.dup` before you put it into a new image.
 
 ## 1. Make a blank image
 
@@ -22,7 +23,7 @@
 
 - Two arrays can be joined with `~`, as in the [Arrays concept][concept-arrays].
 - The index of a row finds its partner.
-- The rows that you are given are `const`, so start each new row with a copy made by `.dup`, then append to it.
+- Start each new row with a copy of the left one, then append to it.
 
 ## 5. Count the dots in each column
 

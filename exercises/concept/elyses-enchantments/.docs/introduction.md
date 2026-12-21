@@ -54,6 +54,7 @@ int[] d = [1, 2, 3, 4, 5];
 
 d[2 .. $] ~ d[0 .. 2] // => [3, 4, 5, 1, 2]
 d[0 .. 2] ~ 9         // => [1, 2, 9]
+9 ~ d[0 .. 2]         // => [9, 1, 2]
 ```
 
 ### Removing with the standard library
@@ -65,5 +66,8 @@ It does so by moving the later elements forward in the same memory, so it change
 import std.algorithm.mutation : remove;
 
 int[] e = [10, 20, 30, 40];
-int[] f = remove(e, 1); // f is [10, 30, 40], and the elements of e have changed
+int[] f = remove(e, 1);
+
+f // => [10, 30, 40]
+e // => [10, 30, 40, 40], as its elements have been moved
 ```

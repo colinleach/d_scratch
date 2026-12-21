@@ -56,7 +56,13 @@ date - days(15)  // => Date(2024, 2, 29)
 ```
 
 `add!"months"(n)` changes a date in place by whole months.
-When the day does not exist in the new month, the date rolls over to the next: adding a month to 31 January 2024 gives 2 March.
+When the day does not exist in the new month, the date rolls over to the next: adding a month to 31 January 2024 gives 2 March:
+
+```d
+auto end = Date(2024, 1, 31);
+end.add!"months"(1);
+end // => Date(2024, 3, 2)
+```
 
 ## `TimeOfDay` and `DateTime`
 
@@ -81,7 +87,7 @@ d.total!"minutes"  // => 150
 d.total!"seconds"  // => 9000
 ```
 
-`total!"unit"` gives the whole duration in the unit, rounded down.
+`total!"unit"` gives the whole duration in the unit, with any fraction discarded.
 Durations are compared and added like numbers.
 
 ## `SysTime`
@@ -91,8 +97,18 @@ A [`SysTime`][ref-phobos-systime] is a moment in time, with a time zone.
 Give such code the time as an argument, so that a test can supply a fixed one:
 
 ```d
-auto moment = SysTime(DateTime(2024, 3, 15, 10, 30, 0), UTC());
-moment.toISOExtString() // => "2024-03-15T10:30:00Z"
+bool isOver(SysTime end, SysTime now)
+{
+    return now > end;
+}
+```
+
+```d
+auto end = SysTime(DateTime(2024, 3, 15, 10, 30, 0), UTC());
+
+end.toISOExtString()          // => "2024-03-15T10:30:00Z"
+isOver(end, end + minutes(1)) // => true
+isOver(end, Clock.currTime)   // => true, as that day has passed
 ```
 
 ## Time zones

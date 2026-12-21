@@ -11,14 +11,14 @@ import std.format : format;
 format("%s has %d cats", "Ann", 3) // => "Ann has 3 cats"
 ```
 
-| Specifier | Shows the value as                                |
-| --------- | ------------------------------------------------- |
-| `%s`      | text, as `writeln` would show it, whatever it is  |
-| `%d`      | a whole number                                    |
-| `%f`      | a number with a decimal point                     |
-| `%%`      | a percent sign, and uses no value                 |
+| Specifier | Shows the value as                |
+| --------- | --------------------------------- |
+| `%s`      | text, whatever its type           |
+| `%d`      | a whole number                    |
+| `%f`      | a number with a decimal point     |
+| `%%`      | a percent sign, and uses no value |
 
-A specifier that does not fit its value, such as `%d` with a string, is an error when the program runs.
+A specifier that does not fit its value, such as `%d` with a string or a `double`, is an error when the program runs.
 
 ## Width and precision
 
@@ -30,6 +30,7 @@ A `0` pads a number with zeros:
 format("%5d|", 42)    // => "   42|"
 format("%-5d|", 42)   // => "42   |"
 format("%05d|", 42)   // => "00042|"
+format("%-6s|", "ab") // => "ab    |"
 ```
 
 For a floating-point number, a `.` and a number give the *precision*, the number of digits after the decimal point, and the value is rounded:

@@ -120,8 +120,11 @@ The collector decides when to run, which is why objects are best used for values
 `writeln` prints an object as its type name, such as `module.Car`.
 The class can define its own text with a method `override string toString() const`, which the [Inheritance concept][concept-inheritance] explains.
 
+A class reference is much like a pointer to the object, and the [Pointers concept][concept-pointers] describes those.
+
 [concept-inheritance]: https://exercism.org/tracks/d/concepts/inheritance
 [concept-nullable]: https://exercism.org/tracks/d/concepts/nullable
+[concept-pointers]: https://exercism.org/tracks/d/concepts/pointers
 [concept-properties]: https://exercism.org/tracks/d/concepts/properties
 [concept-structs]: https://exercism.org/tracks/d/concepts/structs
 [ref-spec-class]: https://dlang.org/spec/class.html

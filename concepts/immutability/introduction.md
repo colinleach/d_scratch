@@ -51,15 +51,38 @@ class Counter
 
 ## Return types
 
-A return type with parentheses stops the caller from changing what it is given:
+A return type with parentheses stops the caller from changing what it is given.
+A method can also return a `ref`, a reference to a field instead of a copy, and `ref const(...)` lets the caller read the field, but not change it:
 
 ```d
-const(int[]) scores() const
+struct Point
+{
+    int x;
+    int y;
+}
+
+class Shape
+{
+    private Point start;
+    private int[] sizes = [3, 4];
+
+    const(int[]) allSizes() const
+    {
+        return sizes;
+    }
+
+    ref const(Point) origin() const
+    {
+        return start;
+    }
+}
 ```
 
-A method can return a `ref`, a reference to a field instead of a copy.
-`ref const(...)` lets the caller read it, but not change it:
-
 ```d
-ref const(Point) origin() const
+Shape shape = new Shape;
+
+shape.allSizes()[1]        // => 4
+shape.origin().x           // => 0
+// shape.allSizes()[1] = 9; // Error
+// shape.origin().x = 1;    // Error
 ```

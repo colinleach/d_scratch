@@ -152,10 +152,11 @@ unittest
         assert(names == ["Anders", "Bertrand"]);
 
         // The list is of immutable strings
-        assert(is(typeof(names[0]) == immutable));
+        assert(is(typeof(names[0]) == immutable), "The names are not immutable");
 
         // A name cannot be overwritten
-        assert(!__traits(compiles, names[0] = "Eve"));
+        assert(!__traits(compiles, names[0] = "Eve"),
+            "A name can still be overwritten");
 
         names ~= "Eve";
 
