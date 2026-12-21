@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "source/party_robot.d"
+    ],
+    "test": [
+      "source/party_robot.d"
+    ],
+    "exemplar": [
+      ".meta/exemplar.d"
+    ]
+  },
+  "forked_from": [
+    "go/party-robot"
+  ],
+  "blurb": "Learn about string formatting by writing the messages of a party robot."
+}

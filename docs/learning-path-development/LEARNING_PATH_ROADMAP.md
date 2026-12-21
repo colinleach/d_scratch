@@ -150,7 +150,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Hyperia Forex* (`hyperia-forex`, existing story, from `csharp/hyperia-forex`, as on the Fortran and Free Pascal tracks): compare, add and scale currency amounts.
 - **Note**: The `if (op == "+")` pattern needs `static if`, explained in a sentence here and properly in `compile-time`.
 
-### `string-formatting`
+### `string-formatting` ✅
 
 - **Prerequisites**: `strings`
 - **Teaches**: `std.format`'s `format`, format specifiers (`%s`, `%d`, `%f` with width and precision, `%,d`), `std.conv.text`, and `writefln` in brief.

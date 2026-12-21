@@ -239,6 +239,18 @@
           "overloading"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "party-robot",
+        "name": "Party Robot",
+        "uuid": "c4305e59-0fa7-4504-b5a2-42ff487f8e13",
+        "concepts": [
+          "string-formatting"
+        ],
+        "prerequisites": [
+          "strings"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

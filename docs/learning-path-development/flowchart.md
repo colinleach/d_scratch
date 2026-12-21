@@ -70,6 +70,7 @@ overloading -->|operator-overloading| operator-overloading["hyperia-forex"]
 style operator-overloading fill:#0f0
 
 strings -->|string-formatting| string-formatting["party-robot"]
+style string-formatting fill:#0f0
 
 arrays -->|type-conversion| type-conversion["lucky-numbers"]
 strings -->|type-conversion| type-conversion["lucky-numbers"]
