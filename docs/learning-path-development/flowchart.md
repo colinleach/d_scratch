@@ -83,6 +83,7 @@ conditionals -->|bitwise-operations| bitwise-operations["secrets"]
 style bitwise-operations fill:#0f0
 
 conditionals -->|recursion| recursion["pipers-pie"]
+style recursion fill:#0f0
 
 loops -->|associative-arrays| associative-arrays["gross-store"]
 strings -->|associative-arrays| associative-arrays["gross-store"]

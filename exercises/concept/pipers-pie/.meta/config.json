@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "source/pipers_pie.d"
+    ],
+    "test": [
+      "source/pipers_pie.d"
+    ],
+    "exemplar": [
+      ".meta/exemplar.d"
+    ]
+  },
+  "forked_from": [
+    "elm/pipers-pie"
+  ],
+  "blurb": "Learn about recursion by approximating pi for a perfectly round pie."
+}

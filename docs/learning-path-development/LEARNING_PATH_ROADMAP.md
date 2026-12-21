@@ -175,7 +175,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: `&`, `|`, `^`, `~`, `<<`, `>>` and `>>>`, hexadecimal and binary literals, and setting, clearing, flipping and testing bits.
 - **Concept Exercise**: *Secrets* (`secrets`, existing story, from `julia/secrets`): shift, set, flip and clear bits.
 
-### `recursion`
+### `recursion` ✅
 
 - **Prerequisites**: `conditionals`
 - **Teaches**: Recursive functions, base cases, and deep recursion overflowing the stack.

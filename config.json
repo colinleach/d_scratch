@@ -288,6 +288,18 @@
           "conditionals"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "pipers-pie",
+        "name": "Piper's Pie",
+        "uuid": "d0150475-d04a-4386-8017-a88b7f72c622",
+        "concepts": [
+          "recursion"
+        ],
+        "prerequisites": [
+          "conditionals"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
