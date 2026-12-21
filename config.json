@@ -405,6 +405,18 @@
           "exceptions"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "weighing-machine",
+        "name": "Weighing Machine",
+        "uuid": "3402c175-09c5-43d4-8b38-d39f8f656bf9",
+        "concepts": [
+          "properties"
+        ],
+        "prerequisites": [
+          "classes"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

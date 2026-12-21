@@ -1,0 +1,2 @@
+name "weighing-machine"
+buildRequirements "disallowDeprecations"

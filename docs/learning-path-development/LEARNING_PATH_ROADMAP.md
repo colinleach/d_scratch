@@ -230,7 +230,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: `class` declarations, `new`, constructors, fields and methods, `private` and `public`, classes as reference types, `null` references, and the garbage collector.
 - **Concept Exercise**: *Ellen's Alien Game* (`ellens-alien-game`, existing story, from `cpp/ellens-alien-game`, as on the Fortran and Free Pascal tracks): model aliens that can be hit, teleport and collide.
 
-### `properties`
+### `properties` ✅
 
 - **Prerequisites**: `classes`
 - **Teaches**: Getter and setter functions called with property syntax, `@property` in brief, read-only properties, and validation in setters.
