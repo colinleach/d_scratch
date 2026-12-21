@@ -1,0 +1,2 @@
+name "currency-exchange"
+buildRequirements "disallowDeprecations"

@@ -1,0 +1,21 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "source/currency_exchange.d"
+    ],
+    "test": [
+      "source/currency_exchange.d"
+    ],
+    "exemplar": [
+      ".meta/exemplar.d"
+    ]
+  },
+  "forked_from": [
+    "julia/currency-exchange"
+  ],
+  "icon": "hyperia-forex",
+  "blurb": "Learn about numbers by writing a currency calculator."
+}

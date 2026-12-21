@@ -9,12 +9,14 @@ It was started on 2026-12-20.
 - The fork has its `CLAUDE.md`, skills and `bin/check-prerequisites`, adapted from the Free Pascal fork, which adapted them from the Ballerina fork.
 - `LEARNING_PATH_ROADMAP.md` plans 41 concepts (39 with an exercise; `compile-time` and `pointers` docs only), agreed on 2026-12-20, with its flowchart in `flowchart.md`.
 - All 41 concepts have an `about.md`, `links.json` and `.meta/config.json`, written on 2026-12-20, and an entry in `config.json`; the docs-only `compile-time` and `pointers` are marked ✅ in the roadmap.
-  Each `introduction.md` is only a `# Introduction` heading, to be written with the concept's exercise, except those of `basics` and `booleans`.
+  Each `introduction.md` is only a `# Introduction` heading, to be written with the concept's exercise, except those of `basics`, `booleans` and `numbers`.
   The examples in each `about.md` were compiled and run with DMD 2.114 and `-debug -w -de`, and the links were checked; apart from `booleans`, the docs have not yet been through `review-concept-docs`.
 - The first concept exercise, `lasagna`, was written on 2026-12-21, with `status` `wip`.
   It passes in the Docker test runner.
   It was reviewed with `review-concept-exercise` the same day, and the findings applied; it has not yet been tried on the website.
 - The second, `annalyns-infiltration`, was written, reviewed and revised on 2026-12-21, with `status` `wip`; the `booleans` docs were reviewed first.
+- The third, `currency-exchange`, was written, reviewed and revised on 2026-12-21, with `status` `wip`.
+  The `numbers` `about.md` covers `%` only for integers, so task 5 is meant to be solved by subtraction.
 - Where an `about.md` differs from the roadmap's **Teaches** list: `toUpper` and `toLower` are imported from `std.uni` and `startsWith` from `std.algorithm.searching` (`std.string` also accepts them, but is not where they are defined), and `isDigit` is in `std.ascii` only.
   `default-parameters` also mentions named arguments, which DMD 2.113 supports.
 

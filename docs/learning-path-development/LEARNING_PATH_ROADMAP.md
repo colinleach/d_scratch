@@ -57,7 +57,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Annalyn's Infiltration* (`annalyns-infiltration`, existing story, from `julia/annalyns-infiltration`): decide which rescue actions are possible from boolean flags.
 - **Note**: No comparisons yet, so the tasks use only `bool` parameters.
 
-### `numbers`
+### `numbers` ✅
 
 - **Prerequisites**: `booleans`
 - **Teaches**: `int` and `double` (with `long` and `float` in brief), number literals with `_` separators, `/` on integers truncating towards zero, `%`, mixed arithmetic converting `int` to `double`, `cast(int)` truncating, `std.math` (`floor`, `round`, `abs`, `^^`), `double.init` being `nan`, and comparison operators returning `bool`.
