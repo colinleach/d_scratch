@@ -1,12 +1,16 @@
 ---
 name: concept-cycle
-description: Run the whole cycle for the next concept in the D syllabus without stopping between steps - write the concept, review its docs, apply every finding, write its concept exercise, review the exercise, apply every finding - then stop for the user to commit. Use when asked to do the next concept, run the cycle, or do a concept end to end.
+description: Add the concept exercise for the next concept in the D syllabus without stopping between steps - write the exercise and the concept's introduction.md, review them, apply every finding - then stop for the user to commit. The concepts' other docs are already written. Use when asked to do the next concept, run the cycle, or do a concept end to end.
 ---
 
 # Concept cycle
 
 This skill chains the existing skills, so that the user is out of the loop until the end.
 It doesn't replace them: each step loads its own skill and follows it, and each skill can still be used on its own.
+
+The concepts are already written: every one has its `about.md`, `links.json`, `.meta/config.json` and entry in `config.json`.
+The cycle only adds the concept exercise, along with the concept's `introduction.md`, which is a stub until then.
+Do not run `add-concept` or `review-concept-docs`, and do not change `about.md` or the concept's other files unless the user asks.
 
 ## Before starting
 
@@ -20,27 +24,26 @@ It doesn't replace them: each step loads its own skill and follows it, and each 
 3. Read the entry, and stop to ask the user if any of these is true:
    - it has no **Concept Exercise** line, or offers a choice of source exercises ("X, or Y");
    - its **Note** or **Open questions** leaves a decision to the user;
-   - its **Teaches** list looks too big for one exercise (see `add-concept`).
-4. Tell the user in one line which concept and exercise the cycle will do, or that the concept is docs only, then start without waiting.
+   - its **Teaches** list looks too big for one exercise.
+4. Tell the user in one line which concept and exercise the cycle will do, then start without waiting.
+   A *docs-only* concept, whose **Concept Exercise** line says "None: docs only", has nothing to do: say so and stop.
 
 ## The steps
 
 Run these in order, each with the Skill tool, and follow that skill's instructions in full, including its checks:
 
-1. `add-concept <concept>`
-2. `review-concept-docs <concept>`
+1. `add-concept-exercise <concept> <exercise>`, which writes the concept's `introduction.md` first.
+   Check the introduction's examples and links as **Checking examples** and the link checks in the `add-concept` skill describe.
+2. `review-concept-exercise <exercise>`.
+   Review `concepts/<concept>/introduction.md` too, as the `review-concept-docs` skill would (its **The learner** and **Collect findings** sections), since no other step reviews it.
 3. Apply every finding from step 2.
-4. `add-concept-exercise <concept> <exercise>`
-5. `review-concept-exercise <exercise>`
-6. Apply every finding from step 5.
+   After changing `introduction.md`, run `bin/configlet generate -e <exercise> -u -y`.
 
-A *docs-only* concept, whose **Concept Exercise** line says "None: docs only", has no exercise: run only steps 1 to 3, then mark its roadmap entry ✅.
-
-The review skills are read-only and end by asking which findings to apply.
+The review skill is read-only and ends by asking which findings to apply.
 In this cycle the user has already answered: apply all of them.
-So don't stop after a review; go straight on to applying its findings.
+So don't stop after the review; go straight on to applying its findings.
 
-Where a review offers a choice, take the option the review recommends, and list it under **Decisions made for you** in the final report, so the user can reverse it.
+Where the review offers a choice, take the option it recommends, and list it under **Decisions made for you** in the final report, so the user can reverse it.
 
 After applying findings, rerun the checks they affect: the exemplar check, the stub check, the accretive check and the wrong-solution check for exercise changes, `bin/verify-exercises-in-docker <exercise>` where Docker is available, and `bin/configlet lint`, `bin/configlet generate` and `bin/check-prerequisites` for any change.
 
@@ -51,19 +54,20 @@ Don't write a full report for each step: the user reads one report at the end.
 
 Stop, report what has been done so far, and ask the user, if:
 
-- a step needs a decision the roadmap and the reviews don't settle;
+- a step needs a decision the roadmap and the review don't settle;
 - a check still fails after fixing, or a Must Fix finding can't be fixed;
 - the work needs a change to a concept or exercise already marked ✅;
-- the exercise needs something the concept's introduction doesn't teach, and changing the introduction would change what the concept covers.
+- the exercise needs something the concept's `about.md` or **Teaches** list doesn't cover;
+- something in `about.md` or the concept's other files looks wrong: report it, and leave the file as it is.
 
 ## Finish
 
 1. Run the `flowchart` skill, to regenerate `docs/learning-path-development/flowchart.md` from the roadmap.
-2. Update the progress note in memory: the concept and exercise are written, reviewed and findings applied, uncommitted; and the next concept in the roadmap.
+2. Update the progress note in memory: the exercise is written, reviewed and findings applied, uncommitted; and the next concept in the roadmap.
 3. Write one report with these sections:
-   - **Concept**: what `about.md` and `introduction.md` cover, and anything that depends on the compiler version, its flags or the test runner.
-   - **Exercise**: the tasks, the source it was adapted from, and what changed from the source; leave this section out for a docs-only concept.
-   - **Review findings applied**: for each review, the findings in one line each, with their severity.
+   - **Concept**: what `introduction.md` covers, and anything that depends on the compiler version, its flags or the test runner.
+   - **Exercise**: the tasks, the source it was adapted from, and what changed from the source.
+   - **Review findings applied**: the findings in one line each, with their severity.
    - **Decisions made for you**: every choice taken without asking, with how to reverse it.
    - **Checks**: each check that ran and its result, and any that could not run.
    - **Files changed**: all uncommitted, for the user to review.
