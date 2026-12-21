@@ -79,6 +79,18 @@
           "numbers"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "log-levels",
+        "name": "Log Levels",
+        "uuid": "e771c783-1e8e-43f3-8167-095e6cf7a6ef",
+        "concepts": [
+          "strings"
+        ],
+        "prerequisites": [
+          "conditionals"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

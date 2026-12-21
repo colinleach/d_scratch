@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "source/log_levels.d"
+    ],
+    "test": [
+      "source/log_levels.d"
+    ],
+    "exemplar": [
+      ".meta/exemplar.d"
+    ]
+  },
+  "forked_from": [
+    "julia/log-levels"
+  ],
+  "blurb": "Learn about strings by processing the lines of a log file."
+}

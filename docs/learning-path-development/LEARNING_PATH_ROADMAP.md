@@ -70,7 +70,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: `if`, `else if` and `else`, blocks with `{ }`, comparisons combined with `&&` and `||`, and the conditional operator `? :`.
 - **Concept Exercise**: *Cars, Assemble!* (`cars-assemble`, existing story, from `julia/cars-assemble`): compute success rates and production by speed band.
 
-### `strings`
+### `strings` ✅
 
 - **Prerequisites**: `conditionals`
 - **Teaches**: The `string` type as an immutable array of UTF-8 code units, string literals and escapes, `~` and `~=`, `.length`, indexing and slicing with `s[a .. b]` and `$`, `==` and `<` on strings, and `std.string` functions (`indexOf`, `strip`, `toUpper`, `toLower`, `startsWith`).
