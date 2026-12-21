@@ -300,6 +300,19 @@
           "conditionals"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "gross-store",
+        "name": "Gross Store",
+        "uuid": "a5789bbe-146d-4b39-84f9-7a61b00c0725",
+        "concepts": [
+          "associative-arrays"
+        ],
+        "prerequisites": [
+          "loops",
+          "strings"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

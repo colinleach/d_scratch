@@ -87,6 +87,7 @@ style recursion fill:#0f0
 
 loops -->|associative-arrays| associative-arrays["gross-store"]
 strings -->|associative-arrays| associative-arrays["gross-store"]
+style associative-arrays fill:#0f0
 
 string-formatting -->|tuples| tuples["tisbury-treasure-hunt"]
 arrays -->|tuples| tuples["tisbury-treasure-hunt"]

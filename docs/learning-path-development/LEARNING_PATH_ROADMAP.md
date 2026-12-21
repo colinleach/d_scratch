@@ -181,7 +181,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: Recursive functions, base cases, and deep recursion overflowing the stack.
 - **Concept Exercise**: *Piper's Pie* (`pipers-pie`, existing story, from `elm/pipers-pie`, as on the Fortran, Ballerina and Free Pascal tracks): compute factorials, double factorials and more.
 
-### `associative-arrays`
+### `associative-arrays` ✅
 
 - **Prerequisites**: `loops`, `strings`
 - **Teaches**: Built-in associative arrays (`int[string]`), literals, adding, changing and `remove`, `in` returning a pointer or `null`, `.get` with a default, `.keys`, `.values` and `.length`, `foreach` over keys and values, and their unspecified order.
