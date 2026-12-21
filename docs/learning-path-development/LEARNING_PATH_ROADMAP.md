@@ -169,7 +169,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: `byte`, `short`, `int`, `long` and their unsigned counterparts with their fixed sizes, `size_t`, `.min` and `.max`, silent overflow and wrapping, integer promotion, and `core.checkedint` in brief.
 - **Concept Exercise**: *Hyperinflation Hits Hyperia* (`hyperinflation-hits-hyperia`, existing story, from `csharp/hyperinflation-hits-hyperia`, as on the Free Pascal track): show very large prices, and detect overflow.
 
-### `bitwise-operations`
+### `bitwise-operations` ✅
 
 - **Prerequisites**: `conditionals`
 - **Teaches**: `&`, `|`, `^`, `~`, `<<`, `>>` and `>>>`, hexadecimal and binary literals, and setting, clearing, flipping and testing bits.
