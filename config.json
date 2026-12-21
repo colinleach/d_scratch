@@ -164,6 +164,18 @@
           "arrays"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "lillys-lasagna-leftovers",
+        "name": "Lilly's Lasagna Leftovers",
+        "uuid": "5d6a3b46-17db-47d0-af67-a97d9632fba8",
+        "concepts": [
+          "default-parameters"
+        ],
+        "prerequisites": [
+          "functions"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

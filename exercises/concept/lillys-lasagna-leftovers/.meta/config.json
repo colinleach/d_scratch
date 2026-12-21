@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "source/lillys_lasagna_leftovers.d"
+    ],
+    "test": [
+      "source/lillys_lasagna_leftovers.d"
+    ],
+    "exemplar": [
+      ".meta/exemplar.d"
+    ]
+  },
+  "forked_from": [
+    "common-lisp/lillys-lasagna-leftovers"
+  ],
+  "blurb": "Learn about default parameters by sharing out the leftover lasagna."
+}

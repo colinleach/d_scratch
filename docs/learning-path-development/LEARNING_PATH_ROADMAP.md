@@ -113,7 +113,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: `void` functions, parameter storage classes `ref`, `out`, `in` and `const`, how arrays and slices are passed, nested functions, and early `return`.
 - **Concept Exercise**: *Lasagna Master* (`lasagna-master`, existing story, from `go/lasagna-master`): estimate preparation time, quantities and scaling for a recipe, returning several values through `out` parameters.
 
-### `default-parameters`
+### `default-parameters` ✅
 
 - **Prerequisites**: `functions`
 - **Teaches**: Default argument values, which parameters can have them, and how calls leave them out.

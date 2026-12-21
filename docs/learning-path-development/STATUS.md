@@ -27,6 +27,7 @@ It was started on 2026-12-20.
 - `elyses-enchantments` (`slices`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
 - `lasagna-master` (`functions`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
   It adds a task for `ref` that the Go source does not have, and explains `string` in passing, since `strings` is not a prerequisite.
+- `lillys-lasagna-leftovers` (`default-parameters`) was written, reviewed and revised on 2026-12-21, with `status` `wip`.
 - Where an `about.md` differs from the roadmap's **Teaches** list: `toUpper` and `toLower` are imported from `std.uni` and `startsWith` from `std.algorithm.searching` (`std.string` also accepts them, but is not where they are defined), and `isDigit` is in `std.ascii` only.
   `default-parameters` also mentions named arguments, which DMD 2.113 supports.
 
@@ -43,6 +44,10 @@ These were made on 2026-12-20, when the skills were adapted, and are provisional
 - **Tests**: one `unittest` block per task, starting with a `// Task N: Title` comment, with a comment above each `assert` that says what it checks.
   No `allTestsEnabled` or `static if`: every test is enabled, as the runner would enable them anyway, and a student working task by task is stopped by the stub's message, not by a failing test.
   The alternative is the practice exercises' `allTestsEnabled` workflow; revisit this if the first exercises show a need.
+
+- **Parts of a declaration that the exercise teaches** (decided by the user, 2026-12-21, for `lillys-lasagna-leftovers`): the student writes the default values, so the stubs leave them out.
+  A test that would then not compile goes inside `static if (__traits(compiles, ...))`, with an `else` branch of `assert(false, "Please give <name> a default value");`.
+  This is an exception to the rule of no `static if` above.
 
 ## The test runner
 

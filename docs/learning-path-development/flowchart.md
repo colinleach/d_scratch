@@ -49,6 +49,7 @@ arrays -->|functions| functions["lasagna-master"]
 style functions fill:#0f0
 
 functions -->|default-parameters| default-parameters["lillys-lasagna-leftovers"]
+style default-parameters fill:#0f0
 
 functions -->|ufcs| ufcs["high-school-sweetheart"]
 chars -->|ufcs| ufcs["high-school-sweetheart"]
