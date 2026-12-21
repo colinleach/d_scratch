@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "source/interest_is_interesting.d"
+    ],
+    "test": [
+      "source/interest_is_interesting.d"
+    ],
+    "exemplar": [
+      ".meta/exemplar.d"
+    ]
+  },
+  "forked_from": [
+    "csharp/interest-is-interesting"
+  ],
+  "blurb": "Learn about loops by working out how a savings account grows."
+}

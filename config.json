@@ -91,6 +91,18 @@
           "conditionals"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "interest-is-interesting",
+        "name": "Interest is Interesting",
+        "uuid": "fc1e5c32-e00a-4f79-a91e-05a67d161837",
+        "concepts": [
+          "loops"
+        ],
+        "prerequisites": [
+          "conditionals"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

@@ -76,7 +76,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: The `string` type as an immutable array of UTF-8 code units, string literals and escapes, `~` and `~=`, `.length`, indexing and slicing with `s[a .. b]` and `$`, `==` and `<` on strings, and `std.string` functions (`indexOf`, `strip`, `toUpper`, `toLower`, `startsWith`).
 - **Concept Exercise**: *Log Levels* (`log-levels`, existing story, from `julia/log-levels`, adapted as on the Scheme, Ballerina and Free Pascal tracks): extract the level and message from log lines, and reformat them.
 
-### `loops`
+### `loops` ✅
 
 - **Prerequisites**: `conditionals`
 - **Teaches**: `while`, `do ... while`, `for`, `foreach` over a numeric range `a .. b`, `break` and `continue`, and `++`, `--`, `+=` and similar operators.
